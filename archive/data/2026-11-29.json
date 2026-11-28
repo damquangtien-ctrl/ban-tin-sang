@@ -1,0 +1,122 @@
+{
+ "date": "2026-11-29",
+ "dividends": [],
+ "edition": "sunday",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Số liệu việc làm Mỹ ổn định, Fed tiếp tục ưu tiên kiểm soát lạm phát trong các quyết sách lãi suất tới."
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Houthi tuyên bố tấn công nhà máy lọc dầu Jazan của Saudi Arabia, dấy lên lo ngại về nguồn cung dầu khu vực Vịnh."
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Một tàu chở dầu bốc cháy sau khi trúng mìn gần Eo biển Hormuz, tuyến vận chuyển dầu then chốt toàn cầu."
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Mỹ ghi nhận cuối tuần mua sắm mùa lễ nhộn nhịp nhất, phản ánh sức mua tiêu dùng vẫn mạnh."
+  }
+ ],
+ "legal": [],
+ "market_data": {
+  "domestic": [
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (Vietcombank)",
+    "value": "Mua CK 25.650 · Bán 26.030"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   }
+  ],
+  "summary": "Ấn bản Chủ Nhật rút gọn, chỉ tổng hợp tin thế giới; chứng khoán Mỹ tăng mạnh phiên cuối tuần trong khi giá dầu giảm và vàng tăng theo số liệu máy đọc tự động, không có dữ liệu thị trường trong nước.",
+  "tiles": [
+   {
+    "change_pct": 1.6,
+    "label": "S&P 500",
+    "value": "7.297,5"
+   },
+   {
+    "change_pct": 1.18,
+    "label": "Dow Jones",
+    "value": "50.774,9"
+   },
+   {
+    "change_pct": 2.31,
+    "label": "Nasdaq",
+    "value": "24.129,5"
+   },
+   {
+    "change_pct": -0.72,
+    "label": "Dầu WTI",
+    "value": "83,1 USD"
+   },
+   {
+    "change_pct": -3.98,
+    "label": "Dầu Brent",
+    "value": "90,8 USD"
+   },
+   {
+    "change_pct": 3.75,
+    "label": "Vàng thế giới",
+    "value": "3.668 USD"
+   },
+   {
+    "change_pct": -0.87,
+    "label": "Bitcoin",
+    "value": "59.345 USD"
+   },
+   {
+    "change_pct": 0.35,
+    "label": "DXY",
+    "value": "104,03"
+   }
+  ]
+ },
+ "vietnam": [],
+ "world": [
+  {
+   "ref": "bloomberg:4776cf8696",
+   "title": "Số liệu việc làm Mỹ vẫn vững, Fed tiếp tục ưu tiên kiểm soát lạm phát",
+   "translated": true,
+   "original_title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation"
+  },
+  {
+   "ref": "bloomberg:e575831d2a",
+   "title": "Mỹ ghi nhận cuối tuần mua sắm mùa lễ nhộn nhịp nhất",
+   "translated": true,
+   "original_title": "Busiest Weekend For Holiday Shopping",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video"
+  },
+  {
+   "ref": "tg-marketfeed:1086698",
+   "title": "Houthi tuyên bố tấn công nhà máy lọc dầu Jazan của Saudi Arabia",
+   "translated": true,
+   "original_title": "YEMEN'S HOUTHIS SAY THEY STRUCK SAUDI ARABIA'S JAZAN REFINERY ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1086715",
+   "title": "Tàu chở dầu Iran bốc cháy sau khi trúng mìn gần Eo biển Hormuz",
+   "translated": true,
+   "original_title": "IRANIAN ARMY NAVY: A NON-COMPLIANT OIL TANKER CAUGHT FIRE AFTER STRIKING A MINE EAST OF THE STRAIT OF HORMUZ, WHILE TWO TANKERS RETURNED TO THE GULF. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1086677",
+   "title": "Nga tấn công trạm biến áp điện và nhà máy nhiệt điện tại Kyiv",
+   "translated": true,
+   "original_title": "RUSSIAN MINISTRY OF DEFENSE: WE TARGETED AN ELECTRICAL SUBSTATION AND A THERMAL POWER PLANT IN KYIV. ...",
+   "link": null
+  }
+ ],
+ "content_sha": "46d00ecb827d5ab12c457d3f4eac596552af81dbdede04e315edbe759ec3900d"
+}
