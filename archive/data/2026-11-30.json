@@ -607,5 +607,44 @@
    "link": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields"
   }
  ],
- "content_sha": "58f96a00b593af274c5d1a7233389cb8144b96219c1bb0450a7056a1ab6a9e07"
+ "content_sha": "58f96a00b593af274c5d1a7233389cb8144b96219c1bb0450a7056a1ab6a9e07",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "bc76f3f99f3cc6a7b60a99dc2af5b74d4caddc23",
+   "published_at": "2026-11-30T06:49:35+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "332",
+   "sent_at": "2026-11-30T06:49:36+07:00",
+   "content_sha": "58f96a00b593af274c5d1a7233389cb8144b96219c1bb0450a7056a1ab6a9e07",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "332",
+     "sent_at": "2026-11-30T06:49:36+07:00",
+     "content_sha": "58f96a00b593af274c5d1a7233389cb8144b96219c1bb0450a7056a1ab6a9e07"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "6acb4528c359ef00b64f",
+   "sent_at": "2026-11-30T06:49:37+07:00",
+   "content_sha": "58f96a00b593af274c5d1a7233389cb8144b96219c1bb0450a7056a1ab6a9e07",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "6acb4528c359ef00b64f",
+     "sent_at": "2026-11-30T06:49:37+07:00",
+     "content_sha": "58f96a00b593af274c5d1a7233389cb8144b96219c1bb0450a7056a1ab6a9e07"
+    }
+   ]
+  }
+ }
 }
