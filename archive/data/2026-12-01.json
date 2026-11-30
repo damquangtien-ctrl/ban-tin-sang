@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-01",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "CafeF",
+   "text": "Thanh khoản thị trường rơi xuống mức thấp nhất 19 tháng, dòng tiền vào chứng khoán mất hút"
+  },
+  {
+   "source": "CafeF",
+   "text": "VinFast chi 370 triệu USD mua nhà máy sản xuất xe của Mercedes-Benz và Nissan tại Mexico"
+  },
+  {
+   "source": "Báo Đầu tư",
+   "text": "Ngân hàng Nhà nước bơm ròng kỷ lục qua kênh OMO, lãi suất liên ngân hàng vẫn neo cao"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Chủ tịch Nvidia Jensen Huang sẽ làm chứng dưới lời thề trước Hạ viện Mỹ về AI"
+  },
+  {
+   "source": "Tiền Phong",
+   "text": "Thủ tướng yêu cầu giảm mặt bằng lãi suất cho vay"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "vietstock:ca67c69382",
+     "title": "The Royal Đà Nẵng và Bất Động Sản Nhật Quang bị phạt vì vi phạm công bố thông tin trái phiếu"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:3c92a16b94",
+     "title": "Shark Thủy khắc phục 2 tỷ đồng trong vụ lừa đảo 8.459 tỷ"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:3bccc7c998",
+     "title": "GIL: Bị truy thu, xử phạt hơn 3,5 tỷ đồng tiền thuế"
+    },
+    {
+     "ref": "google-news-ph-p-l:5139106c88",
+     "title": "REE: Bị truy thu và xử phạt thuế hơn 1,5 tỷ đồng"
+    },
+    {
+     "ref": "google-news-ph-p-l:1bee683732",
+     "title": "Khởi tố 7 bị can trong vụ đấu thầu thiết bị dạy ngoại ngữ liên quan AIC tại Quảng Nam"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-1,26 (-0,08%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.652,64"
+   },
+   {
+    "change": "-1,81 (-0,79%)",
+    "direction": "down",
+    "label": "HNX-Index",
+    "value": "226,3"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "Thanh khoản HOSE",
+    "value": "~8.100 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~630,8 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "26.030"
+   }
+  ],
+  "summary": "Phiên quốc tế đêm qua, S&P 500, Dow Jones và Nasdaq đồng loạt tăng (lần lượt +0,65%, +0,1% và +1,45%), trong khi dầu Brent giảm mạnh 7,8% và dầu WTI giảm 0,79%; vàng thế giới tăng nhẹ 0,52% lên 3.658 USD/ounce, chỉ số DXY tăng 0,4%. Trong nước, VN-Index đóng cửa phiên 30/11 ở 1.652,64 điểm, giảm nhẹ 0,08%, HNX-Index giảm 0,79% xuống 226,3 điểm. Thanh khoản khớp lệnh sàn HOSE chỉ đạt khoảng 8.100 tỷ đồng, mức thấp nhất trong 19 tháng, trong khi khối ngoại tiếp tục bán ròng hơn 630 tỷ đồng. Tỷ giá USD/VND bán ra tại Vietcombank ở mức 26.030 đồng.",
+  "tiles": [
+   {
+    "change_pct": 0.65,
+    "label": "S&P 500",
+    "value": "7.344,7"
+   },
+   {
+    "change_pct": 0.1,
+    "label": "Dow Jones",
+    "value": "50.823,7"
+   },
+   {
+    "change_pct": 1.45,
+    "label": "Nasdaq",
+    "value": "24.479,2"
+   },
+   {
+    "change_pct": -0.79,
+    "label": "Dầu WTI",
+    "value": "82,4 USD"
+   },
+   {
+    "change_pct": -7.8,
+    "label": "Dầu Brent",
+    "value": "88,0 USD"
+   },
+   {
+    "change_pct": 0.52,
+    "label": "Vàng thế giới",
+    "value": "3.658 USD"
+   },
+   {
+    "change_pct": -0.73,
+    "label": "Bitcoin",
+    "value": "59.522 USD"
+   },
+   {
+    "change_pct": 0.4,
+    "label": "DXY",
+    "value": "104,42"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:ec4337cb0e",
+     "title": "VFS: Chi 370 triệu USD mua nhà máy sản xuất xe Mercedes-Benz và Nissan tại Mexico"
+    },
+    {
+     "ref": "cafef:5fd949d054",
+     "title": "PNJ: Các thành viên độc lập HĐQT xin từ nhiệm, sắp đại hội cổ đông bất thường"
+    },
+    {
+     "ref": "cafef:8e3daeabea",
+     "title": "NVL: Bảo lãnh cho hai công ty con vay gần 2.200 tỷ"
+    },
+    {
+     "ref": "cafef:a0c4299037",
+     "title": "PDR: Nói gì về khoản tiền đất nộp thêm 3.600 tỷ đồng tại siêu dự án Lotte Thủ Thiêm?"
+    },
+    {
+     "ref": "cafef:290194f35c",
+     "title": "Một doanh nghiệp chốt trả cổ tức tiền mặt \"khủng\" 254%, cổ phiếu tăng vùn vụt lên đỉnh lịch sử"
+    },
+    {
+     "ref": "cafef:c2d6389f89",
+     "title": "Chuyện gì đây: Một doanh nghiệp gần 60 năm tuổi, cổ phiếu leo đỉnh lịch sử, cổ tức \"đều như vắt tranh\""
+    },
+    {
+     "ref": "cafef:9479fe8806",
+     "title": "Tiền vào chứng khoán mất hút, thanh khoản rơi xuống thấp nhất 19 tháng: Chuyện gì đang xảy ra?"
+    },
+    {
+     "ref": "cafef:7dfd14949b",
+     "title": "Chuyên gia: Đã đến lúc dừng bán cổ phiếu, 3 nhóm ngành đang phát tín hiệu hồi phục"
+    },
+    {
+     "ref": "cafef:b4e1944dc1",
+     "title": "Chứng khoán sắp bước qua \"mùa đông thanh khoản\", CTCK gọi tên 2 nhóm cổ phiếu đón nhịp phục hồi cuối năm"
+    },
+    {
+     "ref": "cafef:674074520f",
+     "title": "Một cổ phiếu HoSE bất ngờ lao dốc gần 44% sau 8 phiên \"lau sàn\", chuyện gì đây?"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:41f76688d1",
+     "title": "Quy định mới về casino: 18 hành vi bị cấm, mức vé cho người Việt lên 50 triệu đồng/tháng"
+    },
+    {
+     "ref": "vietstock:6c8eb541eb",
+     "title": "Ba tuyến cao tốc hơn 162.000 tỷ đồng dự kiến triển khai năm 2027"
+    },
+    {
+     "ref": "vietstock:76693eff33",
+     "title": "EVE: Lãnh đạo từ nhiệm muốn bán toàn bộ cổ phần"
+    },
+    {
+     "ref": "vietstock:8b001c048d",
+     "title": "YBC: Chủ tịch muốn nâng sở hữu lên hơn 23%"
+    },
+    {
+     "ref": "vietstock:b1f30dde8c",
+     "title": "YEG: Nâng sở hữu lên 100% vốn tại 1 công ty thành viên, dự kiến rót vốn vào dự án tại Đà Nẵng"
+    },
+    {
+     "ref": "vietstock:5e491dc729",
+     "title": "Doanh nghiệp quản lý 6 tòa nhà văn phòng phát hành lô trái phiếu đầu tiên với lãi suất 12%/năm"
+    },
+    {
+     "ref": "vietstock:4d9b0b0e10",
+     "title": "RCC: Lại thay Tổng Giám đốc sau chưa đầy 2 tháng"
+    },
+    {
+     "ref": "vietstock:6ccf5165a7",
+     "title": "Lumi Holdings tăng vốn gấp hơn 3 lần, Chủ tịch và VietinBank Capital ngồi ghế cổ đông lớn"
+    },
+    {
+     "ref": "vietstock:742637806b",
+     "title": "Chuyển nhượng The Park Avenue: Chủ đầu tư mới Chấn Phong vừa đón thành viên lớn Địa ốc No Va"
+    },
+    {
+     "ref": "vietstock:e6d90d6f07",
+     "title": "DGT: Việt Hưng Thịnh gom gần 9,2 triệu cổ phiếu trong 2 phiên liên tiếp, tiến sát mục tiêu chi phối"
+    },
+    {
+     "ref": "vietstock:5cf33d58c5",
+     "title": "CC1: Tính bán bớt vốn tại công ty con kinh doanh kém hiệu quả"
+    },
+    {
+     "ref": "vietstock:e363370652",
+     "title": "LOF: Muốn vay 1.800 tỷ đồng từ BIDV và VietinBank"
+    },
+    {
+     "ref": "vietstock:a3b4bb34a5",
+     "title": "Doanh nhân Trần Trọng Kiên lần lượt rời \"ghế nóng\" các công ty hàng không thuộc Thiên Minh Group"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:5572a0cbda",
+     "title": "Blog chứng khoán: Tâm lý ổn định nhanh, thanh khoản cạn kiệt là tốt"
+    },
+    {
+     "ref": "vneconomy:7aacdd8aae",
+     "title": "Quỹ tái cơ cấu không \"cứu\" được thanh khoản"
+    },
+    {
+     "ref": "vneconomy:5746d7f4f7",
+     "title": "Thanh khoản khớp lệnh bình quân dưới 11.000 tỷ/phiên, khối ngoại lại bán ròng hơn 5.600 tỷ tuần qua"
+    },
+    {
+     "ref": "vneconomy:f16df5be89",
+     "title": "Bitcoin \"rung lắc\" đồng pha với thị trường tài chính truyền thống"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:7a2ad3d198",
+     "title": "Thị trường tài chính 24h: Chứng khoán điều chỉnh trong tháng 11"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:fcc08aae6b",
+     "title": "MBS: Tháng 12, thị trường chứng khoán sẽ xuất hiện nhịp sóng nảy"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:f83fac2392",
+     "title": "Thu hơn 9 tỷ USD từ xuất khẩu rau quả, dự báo sắp chạm mốc 10 tỷ USD"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:9f25a067f5",
+     "title": "Thị trường hàng hóa thế giới tuần từ 21-28/11: Dầu lấy lại đà tăng, vàng thoát đáy, cà phê rơi xuống đáy 3 năm"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:b1a8dbb3ed",
+     "title": "Thứ trưởng Bộ Công thương: Xuất nhập khẩu năm nay dự kiến đạt kỷ lục 1.200 tỷ USD"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:019383189d",
+     "title": "FPT: Và phép thử của mô hình tăng trưởng mới"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:3dae41eba9",
+     "title": "Định giá xuống thấp, chọn cổ phiếu đón nhịp phục hồi"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4381f9256a",
+     "title": "PVP: ĐHĐCĐ bất thường dự kiến lợi nhuận trước thuế trên 400 tỷ đồng năm 2026"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:6d13e9bb7a",
+     "title": "EVG: Và áp lực vốn cho nhu cầu đầu tư mới"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:c64c0b93ff",
+     "title": "NHNN bơm ròng kỷ lục qua kênh OMO, lãi suất liên ngân hàng vẫn neo cao"
+    },
+    {
+     "ref": "b-o-u-t:3bbd81f9c7",
+     "title": "Xuất khẩu dệt may năm 2026 sẽ cán đích 48 tỷ USD"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:f3c646c309",
+     "title": "Một công ty cao su sắp chốt quyền thưởng cổ phiếu tỷ lệ 100%"
+    },
+    {
+     "ref": "markettimes:8061fc6e9c",
+     "title": "Một doanh nghiệp vận tải hàng hải muốn vay nước ngoài hơn 121 triệu USD"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:3abbeeb410",
+     "title": "VIMC đổi lợi nhuận ngắn hạn để củng cố năng lực doanh nghiệp"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:1594fe8826",
+     "title": "Đóng thuế chưa cao, kinh tế tư nhân vẫn là bệ đỡ của nền kinh tế"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:939fce03d3",
+     "title": "Quỹ đạo tăng trưởng mới của Việt Nam: Cơ hội đi kèm điều kiện"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:089762d34f",
+     "title": "Chứng khoán Việt Nam: Định giá hấp dẫn, tiền vẫn đứng ngoài"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:f5cc76c8d7",
+     "title": "Nhà đầu tư nội chiếm ưu thế trong các thương vụ M&A năm 2026"
+    },
+    {
+     "ref": "vnbusiness:8bae0da7b6",
+     "title": "[Interactive] Soi lượng tiền mặt và tương đương tiền của các doanh nghiệp bất động sản"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:da78425309",
+     "title": "IPO tăng tốc, cổ phiếu hậu chào bán vẫn gây thất vọng"
+    },
+    {
+     "ref": "ti-n-phong:f51bd76c0d",
+     "title": "Thủ tướng yêu cầu giảm mặt bằng lãi suất cho vay"
+    },
+    {
+     "ref": "ti-n-phong:d362fc1012",
+     "title": "HPG: Dự kiến cung cấp 660.000 tấn thép cuộn cán nóng cho POSCO Việt Nam"
+    },
+    {
+     "ref": "ti-n-phong:b78c6697a4",
+     "title": "Nghịch cảnh xăng dầu miền Tây: Xin hỏi Bộ Công Thương có sốt ruột không?"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:8899eb9d2a",
+     "title": "Lãi suất tiếp tục xu hướng giảm"
+    },
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:d496ab149c",
+     "title": "Dòng tiền sẽ dịch chuyển ra sao giữa các kênh đầu tư?"
+    },
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:c38cabcc27",
+     "title": "Tín dụng bất động sản hướng tới chất"
+    }
+   ],
+   "source": "Thời báo Ngân hàng"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:8561e1cc31",
+     "title": "VNM được khuyến nghị mua, BVH hấp dẫn, VPL chờ mua"
+    },
+    {
+     "ref": "bnews:37288f0f34",
+     "title": "EVN đầu tư gần 3.400 tỷ đồng cho hạ tầng điện tại Bắc Ninh"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:b5e0be3057",
+     "title": "PDR: Thông qua việc nhận chuyển nhượng PVG tại các công ty"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "tg-marketfeed:1087737",
+   "title": "Trump Media bán Bitcoin để trả khoản nợ 1 tỷ USD",
+   "translated": true,
+   "original_title": "JUST IN: TRUMP MEDIA SELLS BITCOIN TO PAY OFF $1,000,000,000 DEBT. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1087731",
+   "title": "Chi tiêu trực tuyến Cyber Monday tại Mỹ dự kiến đạt 48,2-48,6 tỷ USD, tăng 9-10%",
+   "translated": true,
+   "original_title": "ADOBE SAYS CYBER WEEK IS NOW EXPECTED TO DRIVE BETWEEN $48.2 BLN AND $48.6 BLN IN ONLINE SPEND, WITH YOY GROWTH UP ABOUT 9%-10%, AND THAT ON CYBER MONDAY AI TRAFFIC TO U.S. RETAIL SITES IS EXPECTED TO INCREASE BY 1,347% ON A 2-YEAR BASIS AND RISE 88% YOY ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:75aaf24fd2",
+   "title": "S&P Dow Jones loại các cổ phiếu Indonesia bị nắm giữ cô đặc khỏi các chỉ số",
+   "translated": true,
+   "original_title": "S&P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes"
+  },
+  {
+   "ref": "tg-marketfeed:1087703",
+   "title": "Chủ tịch Nvidia Jensen Huang sẽ làm chứng dưới lời thề trước Ủy ban Đối ngoại Hạ viện Mỹ",
+   "translated": true,
+   "original_title": "HOUSE FOREIGN AFFAIRS COMMITTEE SPOKESPERSON SAYS NVIDIA CEO JENSEN HUANG'S INTERVIEW WITH CONGRESSIONAL COMMITTEES TUESDAY WILL BE UNDER OATH ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:5e0413d43a",
+   "title": "Diễn biến mới nhất thị trường dầu ngày 1/12",
+   "translated": true,
+   "original_title": "Latest Oil Market News and Analysis for Dec. 1",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1"
+  },
+  {
+   "ref": "tg-marketfeed:1087716",
+   "title": "S&P Dow Jones và MSCI điều chỉnh chuẩn phân loại ngành GICS từ năm 2028, tách riêng nhóm AI nền tảng và bán dẫn",
+   "translated": true,
+   "original_title": "S&P DOW JONES INDICES SAYS THE GICS CHANGES WILL BE IMPLEMENTED IN GICS DIRECT ON JAN 31, 2028, ON MSCI INDICES ON FEB 29, 2028, AND ON S&P DJI ON MARCH 17, 2028 - S&P DOW JONES INDICES ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1087710",
+   "title": "Ông Trump sẽ phát biểu tại lễ động thổ nhà máy TSMC ở Phoenix ngày 4/12",
+   "translated": true,
+   "original_title": "TRUMP WILL ADDRESS THE TSMC GROUNDBREAKING CEREMONY IN PHOENIX ON DEC. 4 AT 12:10 P.M. MST ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1087708",
+   "title": "Phó Chủ tịch giám sát của Fed Michelle Bowman: sắp hoàn tất đề xuất Basel III",
+   "translated": true,
+   "original_title": "FED VICE CHAIR FOR SUPERVISION BOWMAN EXPECTS TO FINALIZE BASEL III PROPOSAL SHORTLY ...",
+   "link": null
+  }
+ ],
+ "content_sha": "dd3111c2dc05c3e690e9099a34de953a00f6a6a80e72ef2da9e57b8d47d81d4e"
+}
