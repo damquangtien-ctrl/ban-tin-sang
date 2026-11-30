@@ -1,0 +1,45 @@
+
+########## CHAY LUC 2026-12-01 06:46:39 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-01, ban daily)
+   the gioi 16 tin · Viet Nam 56 tin / 12 bao · phap ly 5 tin · chot quyen 0 ma
+   CANH BAO [C9] world[8]: tin lấy từ nguồn trong nước 'Vietstock'
+   CANH BAO [C9] world[9]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[10]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[11]: tin lấy từ nguồn trong nước 'Tiền Phong'
+   CANH BAO [C9] world[12]: tin lấy từ nguồn trong nước 'Thời báo Ngân hàng'
+   CANH BAO [C9] world[13]: tin lấy từ nguồn trong nước 'BNEWS'
+   CANH BAO [C9] world[14]: tin lấy từ nguồn trong nước 'BNEWS'
+   CANH BAO [C9] world[15]: tin lấy từ nguồn trong nước 'BNEWS'
+   CANH BAO [C7] legal[2].items[0] và legal[2].items[1] có thể trùng sự kiện (giống 67%)
+   THAT BAI: 1 loi
+      [C4] world[8]: URL không hợp lệ 'http://vietstock.vn/2026/11/samsung-electronics-va-sk-hynix-' (nguồn web phải https)
+DUNG: kiem dinh that bai (exit 20)
+
+########## CHAY LUC 2026-12-01 06:47:27 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-01, ban daily)
+   the gioi 8 tin · Viet Nam 56 tin / 12 bao · phap ly 5 tin · chot quyen 0 ma
+   CANH BAO [C7] legal[2].items[0] và legal[2].items[1] có thể trùng sự kiện (giống 67%)
+   DAT: khong loi, 1 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-01 · the gioi 8 · Viet Nam 56 · phap ly 5
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-01.html
+
+=== 3/5 XUAT BAN ===
+Trang da phuc vu dung noi dung moi (lan kiem 3/6)
+Da xuat ban 2026-12-01: commit 3156407f1ed2 · sha noi dung 7b715734dff5d43f
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 01/12 | content_sha dd3111c2dc05 | commit 3156407f1ed2
+   telegram user/928f6fc4179d OK message_id=333
+   zalo     user/593dd2adbb87 OK message_id=e0dfef02e15cce05974a
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-01.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-01 06:48:03 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===
