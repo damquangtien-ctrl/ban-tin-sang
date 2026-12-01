@@ -1,0 +1,735 @@
+{
+ "date": "2026-12-02",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Warren Buffett, nhà đầu tư huyền thoại của Berkshire Hathaway, qua đời ở tuổi 96; cổ phiếu BRK giảm nhẹ sau giờ giao dịch"
+  },
+  {
+   "source": "VnEconomy",
+   "text": "VN-Index đóng cửa phiên 1/12 tăng 23,43 điểm (+1,42%) lên 1.676,07 điểm, dòng tiền đổ mạnh vào nhóm ngân hàng"
+  },
+  {
+   "source": "VnExpress",
+   "text": "Chủ tịch BMC bị truy tố vì vay 4.000 tỷ đồng nhờ tác động của bà Trương Mỹ Lan"
+  },
+  {
+   "source": "Tin nhanh Chứng khoán",
+   "text": "Shark Thủy bị cáo buộc chiếm đoạt 8.459 tỷ đồng của nhà đầu tư, mới khắc phục 2 tỷ đồng"
+  },
+  {
+   "source": "Yahoo Finance",
+   "text": "Giá dầu thế giới biến động mạnh: WTI tăng 4,5% lên 86,1 USD/thùng, Brent giảm 3,83% xuống 92 USD/thùng"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:63d8150b0d",
+     "title": "Shark Thủy khai toàn bộ tài sản đã đổ vỡ, hứa tìm cách trả tiền cho 10.123 bị hại trong tương lai"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:936b7ea4ef",
+     "title": "Lập 97 hóa đơn sai thời điểm và khai thiếu thuế, VLA bị xử phạt"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:b55caee81f",
+     "title": "Hai công ty bất động sản bị xử phạt do chậm công bố thông tin tài chính và trái phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:710ac1be7b",
+     "title": "Chiếm đoạt của nhà đầu tư 8.459 tỷ, Shark Thủy nộp 2 tỷ đồng khắc phục"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:b914603bb5",
+     "title": "Em trai, em gái “Shark” Thủy khai về thủ đoạn lừa nhà đầu tư góp vốn"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:a6db549762",
+     "title": "Khai tử 8 người thân để chiếm nhà 77 tỷ ở TP HCM, ba anh em hầu tòa"
+    },
+    {
+     "ref": "vnexpress:aed1e3e9c5",
+     "title": "Nhờ bà Trương Mỹ Lan tác động vay 4.000 tỷ đồng, Chủ tịch BMC bị truy tố"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:0312d8288a",
+     "title": "Khai sai thuế liên tục 7 năm, một doanh nghiệp bị xử phạt và truy thu gần 12,5 tỷ đồng"
+    },
+    {
+     "ref": "google-news-ph-p-l:786fbcda90",
+     "title": "Thanh tra Ngân hàng Nhà nước chỉ ra loạt vi phạm tại Vietbank"
+    },
+    {
+     "ref": "google-news-ph-p-l:fc3d91b74e",
+     "title": "Hải quan khu vực V: Xử phạt 5 doanh nghiệp vi phạm liên quan đến hóa chất, tiền chất"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+23,43 (+1,42%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.676,07"
+   },
+   {
+    "change": "+1,01",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "227,31"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~12.753 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~247 tỷ đồng"
+   },
+   {
+    "change": "-400.000 đ/lượng",
+    "direction": "down",
+    "label": "Vàng SJC",
+    "value": "130,8 - 135,3 triệu đồng/lượng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.170"
+   }
+  ],
+  "summary": "Các chỉ số Mỹ đồng loạt tăng trong phiên qua đêm: S&P 500 tăng 0,81%, Dow Jones tăng 0,22%, Nasdaq tăng 1,31%, trong khi giá dầu biến động mạnh khi WTI tăng 4,5% lên 86,1 USD/thùng còn Brent giảm 3,83% xuống 92 USD/thùng; vàng thế giới giảm 0,97% xuống 3.630 USD/ounce. Trong nước, VN-Index đóng cửa phiên 1/12 tăng 23,43 điểm (+1,42%) lên 1.676,07 điểm nhờ dòng tiền vào nhóm ngân hàng, HNX-Index tăng 1,01 điểm lên 227,31 điểm; khối ngoại trên HOSE bán ròng khoảng 247 tỷ đồng dù mua mạnh TCB và MBB. Giá vàng SJC giảm 400.000 đồng/lượng ở cả hai chiều, còn 130,8 - 135,3 triệu đồng/lượng.",
+  "tiles": [
+   {
+    "change_pct": 0.81,
+    "label": "S&P 500",
+    "value": "7.404,2"
+   },
+   {
+    "change_pct": 0.22,
+    "label": "Dow Jones",
+    "value": "50.935,3"
+   },
+   {
+    "change_pct": 1.31,
+    "label": "Nasdaq",
+    "value": "24.800,0"
+   },
+   {
+    "change_pct": 4.5,
+    "label": "Dầu WTI",
+    "value": "86,1 USD"
+   },
+   {
+    "change_pct": -3.83,
+    "label": "Dầu Brent",
+    "value": "92,0 USD"
+   },
+   {
+    "change_pct": -0.97,
+    "label": "Vàng thế giới",
+    "value": "3.630 USD"
+   },
+   {
+    "change_pct": 0.14,
+    "label": "Bitcoin",
+    "value": "59.621 USD"
+   },
+   {
+    "change_pct": 0.32,
+    "label": "DXY",
+    "value": "104,73"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:56d1e22122",
+     "title": "Loạt cổ phiếu F&B về định giá dưới trung bình lịch sử, CTCK chỉ tên một \"ông lớn\" dự báo tăng trưởng hai chữ số, lợi suất cổ tức trên 10%"
+    },
+    {
+     "ref": "cafef:5f9bb11bbf",
+     "title": "Chân dung 4 doanh nghiệp Việt góp mặt trong hợp đồng 400 triệu USD tại siêu dự án đường sắt tốc độ cao Bắc - Nam: Một công ty có cổ đông lớn nhất đến từ Nhật Bản, lãi quý III tăng hơn 500%"
+    },
+    {
+     "ref": "cafef:389c0417e6",
+     "title": "Một chỉ báo từng xuất hiện tại 4 đáy lớn của chứng khoán trong 10 năm qua đang trở lại"
+    },
+    {
+     "ref": "cafef:bb5374d2ce",
+     "title": "Khối ngoại \"xả\" 133.000 tỷ đồng cổ phiếu Việt Nam từ đầu năm, một phép tính hé lộ nguyên nhân"
+    },
+    {
+     "ref": "cafef:1644d536f6",
+     "title": "CEO SGI Capital Lê Chí Phúc: Thị trường chứng khoán Việt Nam đang gợi nhớ giai đoạn cách đây 15 năm"
+    },
+    {
+     "ref": "cafef:82d687af40",
+     "title": "Mở thủ tục phá sản với công ty thực hiện dự án hydrogen xanh 8.000 tỷ đồng"
+    },
+    {
+     "ref": "cafef:4197506769",
+     "title": "PDR: Muốn chi 3.000 tỷ đồng thâu tóm resort ven biển 40 ha tại TP.HCM từng thuộc đại gia Hoàng Cao Trí"
+    },
+    {
+     "ref": "cafef:a8c3678765",
+     "title": "TLG: Lộ diện 5 lãnh đạo Nhật Bản sắp tiếp quản Thiên Long sau thương vụ 4.700 tỷ đồng"
+    },
+    {
+     "ref": "cafef:0bcf6faf61",
+     "title": "VFS: Giám đốc đầu tư VinFast nói đã xúc tiến mua lại nhà máy ở Mexico kể từ tháng 10/2025"
+    },
+    {
+     "ref": "cafef:9a425d0d86",
+     "title": "Việt Nam sắp có tuyến cáp quang biển 2.500 km hơn 10.000 tỷ đồng: Lần đầu cấp phép cho công ty tư nhân, sử dụng siêu tàu Malaysia thi công"
+    },
+    {
+     "ref": "cafef:cddb281c5c",
+     "title": "Một nhóm cổ phiếu có tới 9/10 năm tăng giá trong tháng 12"
+    },
+    {
+     "ref": "cafef:4c2dc7917a",
+     "title": "Giám đốc Phân tích VNDIRECT lý giải vì sao tiền khó \"rẻ\" trở lại"
+    },
+    {
+     "ref": "cafef:9c7c855cd2",
+     "title": "Quản lý danh mục hơn 400 tỷ USD, Temasek đang đầu tư vào những công ty nào tại TP.HCM?"
+    },
+    {
+     "ref": "cafef:72e70dde2e",
+     "title": "Nỗi buồn của cà phê Việt: 3 công ty Hàn Quốc mua về, dán nhãn riêng rồi lọt top bán chạy trên Amazon"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:05e19186c2",
+     "title": "HPG: Hòa Phát lập công ty 100 tỷ đồng, con trai tỷ phú Trần Đình Long được giao quản lý vốn"
+    },
+    {
+     "ref": "vietstock:ddbada2fb6",
+     "title": "SCB đồng loạt thanh lý tài sản tại 4 chi nhánh, tiếp tục thu hẹp hoạt động"
+    },
+    {
+     "ref": "vietstock:9678c7c7ea",
+     "title": "Bộ Công Thương: Cần gần 135 tỷ USD đầu tư phát triển điện lực giai đoạn 2026-2030"
+    },
+    {
+     "ref": "vietstock:afc24183a1",
+     "title": "14 tỷ giao dịch trong kho dữ liệu ngành thuế: Hết thời 'giấu' doanh thu?"
+    },
+    {
+     "ref": "vietstock:82c11564ea",
+     "title": "SZC: Muốn tăng vốn KCN Châu Đức thêm gần 4.800 tỷ, tách khu đô thị và sân golf"
+    },
+    {
+     "ref": "vietstock:de0dbb3f84",
+     "title": "DXG: Được giao hơn 10ha đất làm khu nhà ở cao tầng tại TP.HCM"
+    },
+    {
+     "ref": "vietstock:53883eea09",
+     "title": "Góc nhìn 02/12: VN-Index còn dư địa hồi phục?"
+    },
+    {
+     "ref": "vietstock:0d5677ecdb",
+     "title": "NNC: Bị phạt và truy thu thuế hơn 18 tỷ đồng trong 10 ngày"
+    },
+    {
+     "ref": "vietstock:88c85e93cf",
+     "title": "Đồng Tháp: Tăng giá trị ngành hàng cá tra từ lợi thế thị trường"
+    },
+    {
+     "ref": "vietstock:c8b6ac3e26",
+     "title": "BSR: Bàn giao mặt bằng dự án nâng cấp, mở rộng NMLD Dung Quất cho nhà thầu EPC"
+    },
+    {
+     "ref": "vietstock:a3c4fa297c",
+     "title": "PCB: PVcomBank phân phối thành công toàn bộ 300 triệu cổ phiếu"
+    },
+    {
+     "ref": "vietstock:291323b544",
+     "title": "DGC: Thoát hạn chế giao dịch, chỉ còn 1 tình trạng cần khắc phục"
+    },
+    {
+     "ref": "vietstock:a1a9b5d659",
+     "title": "Nhịp đập Thị trường 01/12: Nhóm tài chính, bất động sản tích cực, VN-Index bật tăng mạnh"
+    },
+    {
+     "ref": "vietstock:dc98cb9e6d",
+     "title": "SSB: SeABank được Moody's nâng xếp hạng tiền gửi và nhà phát hành lên Ba2, triển vọng ổn định"
+    },
+    {
+     "ref": "vietstock:4e2a204d73",
+     "title": "ACB: Huy động 500 triệu USD từ 20 định chế tài chính quốc tế, liên tiếp được Moody's và Fitch nâng hạng tín nhiệm trong vòng 2 tháng"
+    },
+    {
+     "ref": "vietstock:db68e1d295",
+     "title": "MPC: Cổ phiếu về vùng thấp nhất năm, người thân Chủ tịch đăng ký mua 2 triệu cổ phiếu"
+    },
+    {
+     "ref": "vietstock:38856d1137",
+     "title": "PV OIL Phú Yên cập nhật hồ sơ chào bán 14 triệu cp, dự giảm tiền đầu tư 5 năm tới"
+    },
+    {
+     "ref": "vietstock:b86360c84d",
+     "title": "PNJ: Chuyển sang thu đổi theo giá thị trường với trang sức mua từ 1/12"
+    },
+    {
+     "ref": "vietstock:72b4e8f251",
+     "title": "CNCTech tính mua hơn 14% vốn doanh nghiệp phát triển KCN Yên Lạc hơn 170ha tại Phú Thọ"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:f0e1b65e74",
+     "title": "Các quỹ cổ phiếu toàn cầu ghi nhận dòng vốn chảy ra hàng tuần lớn nhất trong 14 tháng"
+    },
+    {
+     "ref": "vneconomy:3932039afc",
+     "title": "Lãi suất giảm, đàm phán thương mại hỗ trợ thị trường tháng 12, một cổ phiếu được dự báo tăng mạnh 72%"
+    },
+    {
+     "ref": "vneconomy:113282d800",
+     "title": "Thanh khoản tháng 11 xuống thấp nhất một năm, Ngân hàng gây áp lực lên điểm số"
+    },
+    {
+     "ref": "vneconomy:5cd2a31927",
+     "title": "P/E toàn thị trường hiện thấp hơn mức đáy khủng hoảng COVID-19 và thuế quan tháng 4/2025"
+    },
+    {
+     "ref": "vneconomy:2996590916",
+     "title": "VnDirect: VN-Index xác suất cao sẽ tạo đáy trên vùng 1578 điểm"
+    },
+    {
+     "ref": "vneconomy:21e0943da3",
+     "title": "Tiền đổ mạnh vào cổ phiếu ngân hàng"
+    },
+    {
+     "ref": "vneconomy:4858e79cca",
+     "title": "Thị trường bitcoin mất 350 tỷ USD vốn hóa trong tháng 11"
+    },
+    {
+     "ref": "vneconomy:fcf0a9d918",
+     "title": "Người Mỹ đầu tư chứng khoán nhiều chưa từng thấy"
+    },
+    {
+     "ref": "vneconomy:e7b00d0163",
+     "title": "Cơn sốt AI trở thành biến số chi phối từ thị trường vàng đến hàng tiêu dùng"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:36f96130bb",
+     "title": "HHV: Đèo Cả dự kiến chi tối đa 370 tỷ đồng để tăng sở hữu tại ICV Việt Nam"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:6494ccbc1a",
+     "title": "BAF: Tiếp tục phân phối cổ phiếu mà cổ đông hiện hữu không mua hết"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:632ea4ded3",
+     "title": "BID: Chốt quyền chia cổ tức gần 18% bằng cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:eba746c036",
+     "title": "Hạn mức bảo hiểm tiền gửi 350 triệu đồng: Người gửi tiền được bảo vệ như thế nào?"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:200f1d46b0",
+     "title": "TP.HCM giải ngân hơn 87% vốn đầu tư công sau 11 tháng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:308c511cd3",
+     "title": "Chờ lãi suất hạ nhiệt"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:f35a692863",
+     "title": "Tháo gỡ khó khăn, vướng mắc cho Dự án Nhà máy Nhiệt điện Ô Môn II"
+    },
+    {
+     "ref": "b-o-u-t:cb7699ddad",
+     "title": "FPT: Hợp tác với kỳ lân AI Canada phát triển AI có chủ quyền"
+    },
+    {
+     "ref": "b-o-u-t:9077193869",
+     "title": "Tập đoàn Sơn Hải nói gì khi tỉnh Đắk Lắk “chấn chỉnh” tiến độ dự án 890 tỷ đồng?"
+    },
+    {
+     "ref": "b-o-u-t:9b889ca460",
+     "title": "VGT: Vinatex lập kỷ lục lợi nhuận 1.940 tỷ đồng năm 2026, cao nhất sau 31 năm hoạt động"
+    },
+    {
+     "ref": "b-o-u-t:f329800db7",
+     "title": "TP.HCM đẩy nhanh tiến độ tháo gỡ khó khăn, vướng mắc tại 429 dự án tồn đọng"
+    },
+    {
+     "ref": "b-o-u-t:b67ac74489",
+     "title": "Thống nhất giao UBND TP. Hà Nội lập quy hoạch chi tiết Tổ hợp Công nghiệp đường sắt 250 ha"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:838dbe0721",
+     "title": "Sửa đổi, bổ sung Quy chế hoạt động của Trung tâm tài chính quốc tế tại Việt Nam"
+    },
+    {
+     "ref": "markettimes:9d132bb291",
+     "title": "SSB: Cổ phiếu ngân hàng tăng trần 14,29%, nhà đầu tư tranh mua, bên bán gần như biến mất"
+    },
+    {
+     "ref": "markettimes:165bde93af",
+     "title": "Thuế TP Hà Nội gửi thông báo quan trọng liên quan đến việc tạm hoãn xuất cảnh, người nộp thuế cần biết"
+    },
+    {
+     "ref": "markettimes:4538d033da",
+     "title": "NHNN tiếp tục bơm gần 49.000 tỷ đồng vào hệ thống ngân hàng"
+    },
+    {
+     "ref": "markettimes:c9dc79c058",
+     "title": "Tài khoản ngân hàng để không 6 tháng bỗng nhiên có giao dịch từ 400 triệu đồng, cần chú ý quy định mới về phòng, chống rửa tiền"
+    },
+    {
+     "ref": "markettimes:0bc6350d51",
+     "title": "TCB: Thăng hạng tín nhiệm quốc tế, Techcombank tiếp tục khẳng định vai trò ngân hàng dẫn dắt nền kinh tế"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:2b377fe342",
+     "title": "Muốn tăng trưởng, phải chấp nhận rủi ro có kiểm soát"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:9bf1b8489c",
+     "title": "Moody’s nâng hạng Agribank lên ngang mức tín nhiệm quốc gia"
+    },
+    {
+     "ref": "vnbusiness:c32b845514",
+     "title": "Nông sản Việt vướng cảnh báo từ EU, làm gì để giữ thị trường?"
+    },
+    {
+     "ref": "vnbusiness:693dedf879",
+     "title": "3 doanh nghiệp đầu tư khu công nghiệp tại Tây Ninh nợ thuế hơn 134 tỷ đồng"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:f78b317684",
+     "title": "Nhu cầu thép tăng mạnh, liệu giá có leo thang?"
+    },
+    {
+     "ref": "ti-n-phong:fc348fce46",
+     "title": "EVNGENCO1 vượt kế hoạch sản lượng điện, tăng tốc hoàn thành mục tiêu năm 2026"
+    },
+    {
+     "ref": "ti-n-phong:374de2aae5",
+     "title": "Ngân hàng tăng rao bán nợ, từ vài trăm nghìn đến hàng chục tỷ đồng"
+    },
+    {
+     "ref": "ti-n-phong:cd1fb14d9e",
+     "title": "Hàng xuất khẩu nguy cơ mất ưu đãi thuế, Bộ Công Thương cảnh báo khẩn"
+    },
+    {
+     "ref": "ti-n-phong:b70935c03d",
+     "title": "GVR: VRG ban hành Bộ Quy tắc Quản trị theo OECD và tiêu chí ESG hướng tới phát triển bền vững"
+    },
+    {
+     "ref": "ti-n-phong:57e3338962",
+     "title": "Diễn biến mới vụ 200 công nhân may tập trung đòi lương"
+    },
+    {
+     "ref": "ti-n-phong:3fe415983f",
+     "title": "Tiền số của nhà ông Trump mất 97% giá trị, nhà đầu tư 'bốc hơi' hơn 1,8 tỷ USD"
+    },
+    {
+     "ref": "ti-n-phong:14db525a69",
+     "title": "Giá vàng quay đầu giảm mạnh"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:350ef8a72d",
+     "title": "USD ‘nín thở’ chờ điều trần của Nvidia và báo cáo việc làm tại Mỹ"
+    }
+   ],
+   "source": "Thời báo Ngân hàng"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:4337ea924a",
+     "title": "Đóng điện Dự án đường dây 500kV Ô Môn – Thốt Nốt, tăng đảm bảo điện cho Tây Nam Bộ"
+    },
+    {
+     "ref": "bnews:fd5d0dadea",
+     "title": "Triển khai quy định mới về trái phiếu doanh nghiệp với UBND cấp tỉnh"
+    },
+    {
+     "ref": "bnews:2e96476dca",
+     "title": "Nền kinh tế số của ASEAN có thể đạt mốc 2.000 tỷ USD"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:6c2c539156",
+     "title": "TAL: Báo cáo kết quả phát hành cổ phiếu ESOP"
+    },
+    {
+     "ref": "hose:68431b1afa",
+     "title": "SBT: Nghị quyết HĐQT thông qua hồ sơ đăng ký chào bán trái phiếu ra công chúng"
+    },
+    {
+     "ref": "hose:9415a468b1",
+     "title": "MHC: Thông báo đơn xin từ nhiệm của TGĐ"
+    },
+    {
+     "ref": "hose:87118d1e91",
+     "title": "VCB: Nghị quyết HĐQT về việc thông qua giao dịch mua bán ngoại tệ giao ngay giữa VCB và VCB Lào"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:c570bbce80",
+   "title": "Warren Buffett, \"nhà tiên tri\" của nhiều thế hệ nhà đầu tư, qua đời ở tuổi 96",
+   "translated": true,
+   "original_title": "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+  },
+  {
+   "ref": "tg-vnwallstreet:416121",
+   "title": "▫️ Cổ phiếu Berkshire Hathaway (BRK.A, BRK.B) có lúc giảm gần 2% trong phiên giao dịch sau giờ đóng cửa, hiện giảm 0,6%.",
+   "translated": false,
+   "original_title": "▫️ Cổ phiếu Berkshire Hathaway (BRK.A, BRK.B) có lúc giảm gần 2% trong phiên giao dịch sau giờ đóng cửa, hiện giảm 0,6%.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416124",
+   "title": "🔴 Trump ca ngợi Đạo luật Khả năng Chi trả và Việc làm Mỹ 2026 Ông Trump chúc mừng cả đảng Cộng hòa và Dân chủ vì đã thông qua Đạo luật Khả năng Chi trả và Việc làm Mỹ 2026 mang tính lưỡng đảng. Ông gọi cải cách cấp phép là \"việc lớn\" và tốt cho đất nước, dự báo đầu tư sẽ đổ vào…",
+   "translated": false,
+   "original_title": "🔴 Trump ca ngợi Đạo luật Khả năng Chi trả và Việc làm Mỹ 2026 Ông Trump chúc mừng cả đảng Cộng hòa và Dân chủ vì đã thông qua Đạo luật Khả năng Chi trả và Việc làm Mỹ 2026 mang tính lưỡng đảng. Ông gọi cải cách cấp phép là \"việc lớn\" và tốt cho đất nước, dự báo đầu tư sẽ đổ vào và \"hàng triệu\" việc làm cấp cao sẽ được tạo ra. Ông nói nhiều người cho rằng đây là thắng lợi lưỡng đảng quan trọng nhất",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:ddd73eb16f",
+   "title": "Chứng khoán châu Á chuẩn bị tăng nhờ làn sóng AI, yen Nhật suy yếu",
+   "translated": true,
+   "original_title": "Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:51cb18872e",
+   "title": "Lạm phát Hàn Quốc vẫn dai dẳng dù BOK nghiêng về thắt chặt chính sách",
+   "translated": true,
+   "original_title": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-inflation-stays-sticky-despite-bok-s-tightening-bias"
+  },
+  {
+   "ref": "bloomberg:5ec6c67590",
+   "title": "Moody's nâng triển vọng xếp hạng tín nhiệm của General Motors lên Tích cực",
+   "translated": true,
+   "original_title": "Moody’s Revises Outlook on General Motors Ratings to Positive",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/moody-s-revises-outlook-on-general-motors-ratings-to-positive"
+  },
+  {
+   "ref": "bloomberg:5c9b711f9b",
+   "title": "Giao dịch chứng khoán Mỹ xuyên đêm được ưa chuộng ở châu Á hơn tại Wall Street",
+   "translated": true,
+   "original_title": "Overnight US Stock Trading Has More Fans in Asia Than Wall Street",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/overnight-us-stock-trading-has-more-fans-in-asia-than-wall-street"
+  },
+  {
+   "ref": "tg-marketfeed:1088517",
+   "title": "BP ký giấy phép thăm dò dầu khí tại mỏ ngoài khơi Venezuela",
+   "translated": true,
+   "original_title": "#OOTT | BP SIGNS OIL EXPLORATION LICENSE FOR OFFSHORE VENEZUELA FIELD – BBG ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1088529",
+   "title": "Thượng nghị sĩ John Kennedy: Bộ trưởng Thương mại Lutnick từ chối ra điều trần trước Ủy ban Ngân hàng Thượng viện về kiểm soát xuất khẩu sang Trung Quốc",
+   "translated": true,
+   "original_title": "SENATOR JOHN KENNEDY SAYS COMMERCE SECRETARY LUTNICK HAS TURNED DOWN A SENATE BANKING COMMITTEE APPEARANCE NEXT WEEK ON CHINA EXPORT CONTROLS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1088515",
+   "title": "Bannon: Lutnick phải giải trình nhiều vấn đề, trong đó có Nvidia, tuyên bố \"không ưa\" Howard Lutnick",
+   "translated": true,
+   "original_title": "BANNON SAYS LUTNICK MUST ANSWER FOR MULTIPLE ISSUES, INCLUDING NVIDIA, ADDING \"I AM NOT A FAN OF HOWARD LUTNICK\" ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416109",
+   "title": "Ủy ban Chứng khoán và Giao dịch Hoa Kỳ (SEC) đã cáo buộc một thực thể liên quan đến Morgan Stanley (MS.N) vi phạm các quy định về báo cáo hoán đổi dựa trên chứng khoán.",
+   "translated": false,
+   "original_title": "Ủy ban Chứng khoán và Giao dịch Hoa Kỳ (SEC) đã cáo buộc một thực thể liên quan đến Morgan Stanley (MS.N) vi phạm các quy định về báo cáo hoán đổi dựa trên chứng khoán.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416116",
+   "title": "▫️ ExxonMobil cho biết dự kiến sản lượng thượng nguồn sẽ đạt 5 triệu thùng/ngày vào năm 2027, trong đó 2 triệu thùng/ngày đến từ lưu vực Permian.",
+   "translated": false,
+   "original_title": "▫️ ExxonMobil cho biết dự kiến sản lượng thượng nguồn sẽ đạt 5 triệu thùng/ngày vào năm 2027, trong đó 2 triệu thùng/ngày đến từ lưu vực Permian.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416115",
+   "title": "Exxon Mobil (XOM.N): Dự kiến mua lại 20 tỷ USD cổ phiếu vào năm 2027.",
+   "translated": false,
+   "original_title": "Exxon Mobil (XOM.N): Dự kiến mua lại 20 tỷ USD cổ phiếu vào năm 2027.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416114",
+   "title": "Exxon Mobil (XOM.N) dự kiến chi tiêu vốn bằng tiền năm 2027 ở mức 28-30 tỷ USD.",
+   "translated": false,
+   "original_title": "Exxon Mobil (XOM.N) dự kiến chi tiêu vốn bằng tiền năm 2027 ở mức 28-30 tỷ USD.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1088512",
+   "title": "Emirates Global Aluminum dự kiến phục hồi toàn bộ công suất nhà máy luyện nhôm trong quý I/2027",
+   "translated": true,
+   "original_title": "EMIRATES GLOBAL ALUMINUM ANTICIPATES FULL OPERATIONAL CAPACITY RESTORATION AT SMELTER DURING Q1 2027 - EMIRATI STATE NEWS AGENCY ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1088507",
+   "title": "Các quỹ đòn bẩy giảm 96% vị thế bán khống ròng hợp đồng tương lai Bitcoin và 93% với Ether trên CME khi phần bù giá hạ nhiệt",
+   "translated": true,
+   "original_title": "LEVERAGED FUNDS HAVE CUT THEIR NET SHORTS IN CME BITCOIN AND ETHER FUTURES BY 96% AND 93% FROM THEIR RECORDS AS THE FUTURES PREMIUM FADED, SO THE BASIS TRADE HAS MOSTLY UNWOUND. ETHER IS THE ODD ONE OUT: ASSET MANAGERS ARE STILL NET LONG BITCOIN, BUT HAVE BEEN NET SHORT ETHER FOR 29 STRAIGHT WEEKS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1088505",
+   "title": "Tồn kho sản phẩm chưng cất (distillate) của Mỹ theo API tăng 1,6 triệu thùng",
+   "translated": true,
+   "original_title": "US API DISTILLATE STOCK CHANGE ACTUAL 1.6M (FORECAST -, PREVIOUS 1.647M) $MACRO ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1088506",
+   "title": "Tồn kho dầu tại Cushing (Mỹ) theo API giảm 0,8 triệu thùng",
+   "translated": true,
+   "original_title": "US API CUSHING STOCK CHANGE ACTUAL -0.8M (FORECAST -, PREVIOUS -0.666M) $MACRO ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416126",
+   "title": "▫️ Theo thông tin thị trường, Samsung Electronics đang cân nhắc cắt giảm 10.000 nhân sự thuộc mảng trải nghiệm thiết bị.",
+   "translated": false,
+   "original_title": "▫️ Theo thông tin thị trường, Samsung Electronics đang cân nhắc cắt giảm 10.000 nhân sự thuộc mảng trải nghiệm thiết bị.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416128",
+   "title": "🔴 Quỹ giao dịch hoán đổi vàng lớn nhất thế giới SPDR Gold Trust cho biết lượng vàng nắm giữ đã giảm 0,855 tấn so với ngày trước đó, xuống còn 1.031,584 tấn.",
+   "translated": false,
+   "original_title": "🔴 Quỹ giao dịch hoán đổi vàng lớn nhất thế giới SPDR Gold Trust cho biết lượng vàng nắm giữ đã giảm 0,855 tấn so với ngày trước đó, xuống còn 1.031,584 tấn.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416117",
+   "title": "▫️ Chỉ số S&P/ASX 200 của Australia mở cửa ngày 2/12 (thứ Tư) tăng 48,30 điểm, tương đương 0,54%, lên 9.046,50 điểm.",
+   "translated": false,
+   "original_title": "▫️ Chỉ số S&P/ASX 200 của Australia mở cửa ngày 2/12 (thứ Tư) tăng 48,30 điểm, tương đương 0,54%, lên 9.046,50 điểm.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416110",
+   "title": "▫️ Theo thông tin thị trường, Hàn Quốc đang cân nhắc lấy mức tỷ lệ giá trên giá trị sổ sách (P/B) 0,85 lần làm ngưỡng khởi động quỹ giải cứu thị trường chứng khoán.",
+   "translated": false,
+   "original_title": "▫️ Theo thông tin thị trường, Hàn Quốc đang cân nhắc lấy mức tỷ lệ giá trên giá trị sổ sách (P/B) 0,85 lần làm ngưỡng khởi động quỹ giải cứu thị trường chứng khoán.",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110209",
+   "title": "(Tiêu điểm) Dữ liệu lao động Mỹ khả quan khiến phe mua USD kỳ vọng bảng lương phi nông nghiệp vượt dự báo Chi tiết xem tại: https://dubaotiente.net/tieu-diem/du-lieu-lao-dong-my-kha-quan-khien-phe-mua-usd-ky-vong-bang-luong-phi-nong-nghiep-vuot-du-bao-114935.html",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Dữ liệu lao động Mỹ khả quan khiến phe mua USD kỳ vọng bảng lương phi nông nghiệp vượt dự báo Chi tiết xem tại: https://dubaotiente.net/tieu-diem/du-lieu-lao-dong-my-kha-quan-khien-phe-mua-usd-ky-vong-bang-luong-phi-nong-nghiep-vuot-du-bao-114935.html",
+   "link": null
+  },
+  {
+   "ref": "bnews:73ebe46708",
+   "title": "OPEC+ chưa đạt đồng thuận về hạn ngạch sản lượng dầu năm 2027",
+   "translated": false,
+   "original_title": "OPEC+ chưa đạt đồng thuận về hạn ngạch sản lượng dầu năm 2027 - media.bnews.vn",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWNZNDF5Mkt5aFBreFAtWHE5VDN1VG5oUF83WnU5ckE2V0g1djFOS0lJdlJ0bkk0alBDZDd2blRDVzdnVTVTcWRweDhjSVVrdUptY2hGaEdnUjJhbVNYTlhZUVFLNE5icTZWT1NEalJrUjFHN1RjZGhDeVQ2UlN6cHJkMlJMWHRUUVFSbElvU0M3QUsxOVNNZw?oc=5"
+  }
+ ],
+ "content_sha": "03a593cb156dc869dea0a02f6e8afd2555169f9ef2e2cfc90d52863a12de4850"
+}
