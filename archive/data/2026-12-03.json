@@ -1,0 +1,638 @@
+{
+ "date": "2026-12-03",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Thị trường",
+   "text": "VN-Index giảm 6,33 điểm (-0,38%) về 1.669,74 điểm, khối ngoại bán ròng gần 1.500 tỷ đồng phiên 2/12"
+  },
+  {
+   "source": "CafeF",
+   "text": "PNJ: CEO cảnh báo công ty không còn đủ tiền đáp ứng yêu cầu mua lại vàng, kim cương, khả năng mất thanh toán hiện hữu"
+  },
+  {
+   "source": "Bloomberg Businessweek VN",
+   "text": "Warren Buffett, nhà đầu tư huyền thoại, qua đời ở tuổi 96"
+  },
+  {
+   "source": "Tin nhanh chứng khoán",
+   "text": "Ngân hàng Nhà nước sắp bơm gần 50.000 tỷ đồng hỗ trợ thanh khoản cuối năm"
+  },
+  {
+   "source": "CafeF",
+   "text": "Shark Bình bị truy tố thêm 3 tội danh trong vụ án tiền số Antex"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:4f50f4e718",
+     "title": "Vụ án tiền số Antex, \"Shark\" Bình tiếp tục bị truy tố về 3 tội danh"
+    },
+    {
+     "ref": "cafef:0eb7243a2f",
+     "title": "Gánh hơn 6.600 tỷ đồng nợ, doanh nghiệp nước sạch của Shark Liên tiếp tục bị xử phạt 85 triệu đồng"
+    },
+    {
+     "ref": "cafef:162ccd36b6",
+     "title": "Y tế Việt Nhật bị xử phạt và truy thu thuế hơn 5,5 tỷ đồng"
+    },
+    {
+     "ref": "cafef:afbb50075e",
+     "title": "PAN: PAN lên tiếng về sai phạm thuế"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:dac410d0c4",
+     "title": "Cơ quan Thuế thông báo: Toàn bộ cá nhân có tên trong danh sách sau đây đã bị tạm hoãn xuất cảnh"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:13eaf5931c",
+     "title": "BMC: Cựu Chủ tịch BMC lấy tiền công ty mua 14 lô đất, trả nợ 18 biệt thự, lo cho con riêng"
+    },
+    {
+     "ref": "vnexpress:76ba8e5495",
+     "title": "Nhóm thanh niên gây \"vụ án lớn hiếm có\" khi thu 315 tỷ đồng từ phát phim lậu"
+    },
+    {
+     "ref": "vnexpress:da72901e53",
+     "title": "Vì sao tập đoàn giáo dục của Shark Thủy ghi nhận 70% doanh thu từ bán thẻ điện thoại?"
+    },
+    {
+     "ref": "vnexpress:9cb98756e1",
+     "title": "Ông chủ xăng dầu Thanh Bình bị khởi tố"
+    },
+    {
+     "ref": "vnexpress:0befb364e0",
+     "title": "Sổ đỏ điện tử có giá trị pháp lý như sổ giấy từ 2027"
+    }
+   ],
+   "source": "VnExpress"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-6,33 (-0,38%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.669,74"
+   },
+   {
+    "change": "-1,95 (-0,86%)",
+    "direction": "down",
+    "label": "HNX-Index",
+    "value": "225,36"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "13.727 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng 1.496,2 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "130,4 – 134,9 triệu/lượng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.370"
+   }
+  ],
+  "summary": "Đêm qua, chứng khoán Mỹ diễn biến trái chiều: Dow Jones tăng 0,63% trong khi Nasdaq giảm 0,45% do nhóm công nghệ chịu áp lực; giá dầu WTI và vàng thế giới đều tăng hơn 1%. Tại thị trường trong nước, VN-Index đóng cửa phiên 2/12 giảm 6,33 điểm (-0,38%) về 1.669,74 điểm, HNX-Index giảm 1,95 điểm (-0,86%) về 225,36 điểm, thanh khoản khớp lệnh HOSE đạt 13.727 tỷ đồng. Khối ngoại tiếp tục bán ròng gần 1.500 tỷ đồng trên HOSE, nhóm cổ phiếu ngân hàng là áp lực chính khiến VN-Index đảo chiều giảm điểm.",
+  "tiles": [
+   {
+    "change_pct": -0.04,
+    "label": "S&P 500",
+    "value": "7.401,3"
+   },
+   {
+    "change_pct": 0.63,
+    "label": "Dow Jones",
+    "value": "51.257,3"
+   },
+   {
+    "change_pct": -0.45,
+    "label": "Nasdaq",
+    "value": "24.689,0"
+   },
+   {
+    "change_pct": 1.06,
+    "label": "Dầu WTI",
+    "value": "87,3 USD"
+   },
+   {
+    "change_pct": -1.88,
+    "label": "Dầu Brent",
+    "value": "93,0 USD"
+   },
+   {
+    "change_pct": 1.47,
+    "label": "Vàng thế giới",
+    "value": "3.681 USD"
+   },
+   {
+    "change_pct": -1.16,
+    "label": "Bitcoin",
+    "value": "58.932 USD"
+   },
+   {
+    "change_pct": 0.12,
+    "label": "DXY",
+    "value": "104,84"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:31a7db9e5b",
+     "title": "Reuters: Quỹ đầu tư gần 1.000 tỷ USD của Singapore muốn hợp nhất hai chuỗi y tế tại Việt Nam, định giá 13.000 tỷ đồng cho 200 phòng khám và 4 bệnh viện"
+    },
+    {
+     "ref": "cafef:ec9d7733ba",
+     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng"
+    },
+    {
+     "ref": "cafef:263303fbd2",
+     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm"
+    },
+    {
+     "ref": "cafef:4d5c43c3f4",
+     "title": "PNJ: CEO Phan Quốc Công nói không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu"
+    },
+    {
+     "ref": "cafef:10928e5d36",
+     "title": "VFS: VinFast báo doanh thu quý 3/2026 cao nhất từ đầu năm"
+    },
+    {
+     "ref": "cafef:732e479d65",
+     "title": "UBCKNN đưa AI vào hệ thống giám sát thị trường chứng khoán"
+    },
+    {
+     "ref": "cafef:eb5f901b8d",
+     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ"
+    },
+    {
+     "ref": "cafef:d5ceec7fd3",
+     "title": "10 thương vụ M&A \"đình đám\" nhất trong năm vừa qua"
+    },
+    {
+     "ref": "cafef:8869d7677e",
+     "title": "Nhà đầu tư trong nước ra tay mạnh nhất khi M&A, thương vụ \"xuống tiền\" của ông Phạm Nhật Vượng xếp thứ ba"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:9f03c380af",
+     "title": "Quy mô thật của thị trường M&A Việt Nam"
+    },
+    {
+     "ref": "vietstock:67991f3cd7",
+     "title": "Tiến Phước – Trần Thái và Denver Power chia đôi 40% vốn của Keppel tại chủ tòa tháp 88 tầng Empire City"
+    },
+    {
+     "ref": "vietstock:844ea4258c",
+     "title": "Hàng hóa nhập khẩu dưới 1 triệu đồng được miễn thuế nhập khẩu từ tháng 3/2027"
+    },
+    {
+     "ref": "vietstock:ed599beb26",
+     "title": "TCB: Techcombank huy động thành công khoản vay hợp vốn quốc tế 1,45 tỷ USD, lớn nhất thị trường Việt Nam năm 2026"
+    },
+    {
+     "ref": "vietstock:4eb8d5f0fe",
+     "title": "IDC: Nhóm Dragon Capital xây đủ vị thế cổ đông lớn tại IDICO"
+    },
+    {
+     "ref": "vietstock:79b9068ee7",
+     "title": "Việt Nam giữ nguyên sức hút dài hạn giữa lúc dòng vốn toàn cầu tái định hình vì chi phí vốn đắt đỏ"
+    },
+    {
+     "ref": "vietstock:ba63589828",
+     "title": "Xóa bỏ \"ốc đảo số\" để mở khóa thương mại và tài trợ tín dụng ứng dụng AI"
+    },
+    {
+     "ref": "vietstock:bb921cc854",
+     "title": "Vốn nội chi phối cuộc chơi M&A bất động sản Việt Nam, Thủ Thiêm hút thương vụ lớn"
+    },
+    {
+     "ref": "vietstock:4ced0c10f1",
+     "title": "VGT: Vinatex ước đạt lợi nhuận cao kỷ lục trong 31 năm hoạt động"
+    },
+    {
+     "ref": "vietstock:56fe2fa5b0",
+     "title": "Chủ tịch KPMG Việt Nam: 2026 là năm thị trường \"tiêu hóa\" cải cách, M&A kỳ vọng trở lại quỹ đạo từ 2027"
+    },
+    {
+     "ref": "vietstock:fcfd3877af",
+     "title": "SHB: Tổng Giám đốc SHB đánh cồng tại SGX, ghi dấu thương vụ phát hành trái phiếu quốc tế tại Singapore"
+    },
+    {
+     "ref": "vietstock:17597d88c5",
+     "title": "Lãi suất cho vay mua nhà cuối năm thế nào?"
+    },
+    {
+     "ref": "vietstock:25e03ee44c",
+     "title": "Ông Macaire Alexandre – Giám đốc tài chính tập đoàn Techcombank sẽ làm Tổng Giám đốc ngân hàng mới tại VIFC"
+    },
+    {
+     "ref": "vietstock:9d4987f92a",
+     "title": "NHNN sẽ theo dõi sát diễn biến thị trường quốc tế và trong nước để điều hành tỷ giá cho phù hợp"
+    },
+    {
+     "ref": "vietstock:0ade8daf8b",
+     "title": "CAR: Lộ diện 4 nhà đầu tư chuyên nghiệp mua 10 triệu cp chào bán riêng lẻ"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:8436b28530",
+     "title": "Quỹ ngoại: Một số doanh nghiệp kết quả kinh doanh tốt nhất lại có định giá khiêm tốn đến ngạc nhiên"
+    },
+    {
+     "ref": "vneconomy:8d8fa7b874",
+     "title": "Áp lực thanh khoản có thể gia tăng trong tháng 12"
+    },
+    {
+     "ref": "vneconomy:91185c56a7",
+     "title": "Khối ngoại bán ròng 133.000 tỷ từ đầu năm"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:91585c1635",
+     "title": "Cơ quan thuế gửi thông báo tạm hoãn xuất cảnh qua tin nhắn SMS"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e3c4fee657",
+     "title": "Việt Nam lọt top 10 thị trường có tốc độ tăng giá thuê mặt bằng bán lẻ đắc địa cao nhất thế giới"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:7352238dd7",
+     "title": "Chính phủ không còn nợ đọng văn bản, cần ban hành hơn 120 văn bản hướng dẫn luật"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:36fcd6e5e6",
+     "title": "Ngân hàng Nhà nước sắp \"bơm\" gần 50.000 tỷ đồng hỗ trợ thanh khoản cuối năm"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:c7993dda64",
+     "title": "Hết tháng 11, đã có 20/34 địa phương đạt tăng trưởng hai con số"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:cbe220478d",
+     "title": "DIG: DIC Corp biến động nhân sự cấp cao"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:ccfe6c49bc",
+     "title": "SGP: Cảng Sài Gòn cho phép 5 công ty con tham gia chào giá thuê kho bãi Nhà Rồng Khánh Hội"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:d8da17df12",
+     "title": "Đảm bảo duy trì ổn định liên tục thị trường cổ phiếu trong giai đoạn chuyển tiếp"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:3f6e1ccd0c",
+     "title": "Hàng chục triệu bản ghi mỗi ngày: Viettel Solutions đang xây dựng hệ thống gì cho ngành chứng khoán Việt Nam?"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:04fdcdd98e",
+     "title": "Tỷ giá bớt áp lực, lãi suất khó giảm sâu"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:98c6084cb3",
+     "title": "DGC: Đón tin vui từ HoSE, cổ phiếu Hóa chất Đức Giang tăng kịch trần giữa phiên thị trường rực lửa"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:6bddf3cb4a",
+     "title": "Tăng trưởng hai con số: Lấy vốn từ đâu?"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:adf78178ed",
+     "title": "Rau quả Việt trước thách thức giữ đơn hàng xuất khẩu"
+    },
+    {
+     "ref": "vnbusiness:77bd6f8e0c",
+     "title": "Xuất khẩu nông, lâm, thủy sản vượt 70 tỷ USD, rau quả bứt tốc"
+    },
+    {
+     "ref": "vnbusiness:8c9bfd9b8c",
+     "title": "Tỷ giá lên 25.700 đồng/USD, NHNN phát tín hiệu điều hành"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:d9522c3e47",
+     "title": "Bộ Tài chính nghiên cứu cơ chế bảo lãnh cho người bị hoãn xuất cảnh"
+    },
+    {
+     "ref": "ti-n-phong:2a3c178178",
+     "title": "Điều gì giúp xuất nhập khẩu tiến sát mốc kỷ lục 1.200 tỷ USD?"
+    },
+    {
+     "ref": "ti-n-phong:df9b7479cb",
+     "title": "Thu ngân sách 11 tháng vượt dự toán, đạt hơn 2,67 triệu tỷ đồng"
+    },
+    {
+     "ref": "ti-n-phong:6a94bd6f15",
+     "title": "Đề xuất bỏ loạt quy định điều kiện kinh doanh dịch vụ ngoại hối"
+    },
+    {
+     "ref": "ti-n-phong:d1684d654b",
+     "title": "Nhiều hãng hàng không đề xuất lùi khai thác thương mại sân bay Long Thành"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:db8906cec2",
+     "title": "TIN: VietCredit thông báo thay đổi vốn điều lệ trong Giấy phép thành lập và hoạt động"
+    },
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:483ce91927",
+     "title": "SSB: SeABank được Moody's nâng xếp hạng tiền gửi và nhà phát hành lên Ba2, triển vọng Ổn định"
+    },
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:49726cd449",
+     "title": "Điều hành tiền tệ trước triển vọng lãi suất Mỹ duy trì ở mức cao"
+    }
+   ],
+   "source": "Thời báo Ngân hàng"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:6a7cef9631",
+     "title": "NVL: Nghị quyết HĐQT số 50/2026, 51/2026 ngày 01/12/2026"
+    },
+    {
+     "ref": "hose:9d0c166066",
+     "title": "TNI: Báo cáo về ngày trở thành cổ đông lớn Trần Văn Trường"
+    },
+    {
+     "ref": "hose:5b616c0131",
+     "title": "MDG: Nghị quyết HĐQT về việc phát hành cổ phiếu theo chương trình lựa chọn cho người lao động năm 2026"
+    },
+    {
+     "ref": "hose:90f0ef6e22",
+     "title": "LIX: Nghị quyết HĐQT về việc thông qua tài liệu họp ĐHĐCĐ bất thường năm 2026"
+    },
+    {
+     "ref": "hose:024d66633b",
+     "title": "EVG: Nghị quyết HĐQT về việc thoái vốn tại CTCP Everland An Giang"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg-businessweek-vn:92ce026353",
+   "title": "Warren Buffett qua đời ở tuổi 96",
+   "translated": false,
+   "original_title": "Warren Buffett qua đời ở tuổi 96",
+   "link": "https://bbw.vn/warren-buffett-qua-doi-o-tuoi-96-61929.html"
+  },
+  {
+   "ref": "bloomberg:37d134c57c",
+   "title": "AI sẽ tạo ra hàng triệu việc làm nhưng nhiều người lao động có thể bị bỏ lại, theo WEF",
+   "translated": true,
+   "original_title": "AI to Create Millions of Jobs, But Many Workers Risk Losing Out, WEF Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/ai-to-create-millions-of-jobs-but-many-workers-risk-losing-out-wef-says"
+  },
+  {
+   "ref": "bloomberg:9e5e15e758",
+   "title": "Giá điện Australia có thể tăng 20% vào năm 2036 nếu năng lượng tái tạo bị đình trệ",
+   "translated": true,
+   "original_title": "Australia Power Prices May Rise 20% by 2036 If Renewables Stall",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/australia-power-prices-may-rise-20-by-2036-if-renewables-stall"
+  },
+  {
+   "ref": "bloomberg:dfa8d027c5",
+   "title": "UAE và Saudi Arabia vẫn đầu tư hàng tỷ USD vào các siêu dự án dù rủi ro chiến tranh Iran",
+   "translated": true,
+   "original_title": "UAE, Saudi Arabia Invest Billions in Mega Projects Despite Iran War Risks",
+   "link": "https://www.bloomberg.com/news/features/2026-12-02/uae-saudi-arabia-invest-billions-in-mega-projects-despite-iran-war-risks"
+  },
+  {
+   "ref": "bloomberg:6800270071",
+   "title": "Chứng khoán châu Á tăng nhẹ, dầu thô đi lên: Tổng quan thị trường",
+   "translated": true,
+   "original_title": "Asian Stocks Set for Modest Gains, Crude Oil Rises: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:1eabaa2ac0",
+   "title": "Northern Star đang xem xét đề nghị thâu tóm mới từ Gold Fields",
+   "translated": true,
+   "original_title": "Northern Star Assessing New Takeover Bid From Gold Fields",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-says-hasn-t-formed-view-on-latest-gold-fields-bid"
+  },
+  {
+   "ref": "tg-vnwallstreet:416577",
+   "title": "Quỹ vàng SPDR Gold Trust giảm nắm giữ 1,71 tấn vàng so với ngày trước đó, còn 1.029,874 tấn",
+   "translated": false,
+   "original_title": "🔴 Quỹ giao dịch hoán đổi vàng lớn nhất thế giới SPDR Gold Trust cho biết lượng vàng nắm giữ đã giảm 1,71 tấn so với ngày trước đó, hiện ở mức 1.029,874 tấn.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416572",
+   "title": "Chevron công bố ngân sách đầu tư vốn năm 2027 ở mức 18,5-19,5 tỷ USD, trong đó 5 tỷ USD cho tài sản dầu đá phiến Mỹ và khoảng 1/5 cho Venezuela",
+   "translated": false,
+   "original_title": "Chevron (CVX.N) đã công bố ngân sách đầu tư vốn cho năm 2027 ở mức 18,5 tỷ đến 19,5 tỷ USD.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089324",
+   "title": "Nhân chứng cho biết nghe thấy tiếng nổ lớn tại Riyadh - Reuters",
+   "translated": true,
+   "original_title": "A LOUD BOOM WAS HEARD IN RIYADH, WITNESSES SAY, REUTERS REPORTS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416570",
+   "title": "Tổng thống Trump tham vấn nhân sự để cân nhắc người thay thế Bộ trưởng Quốc phòng Hegseth",
+   "translated": false,
+   "original_title": "▫️ Theo thông tin thị trường, Tổng thống Mỹ Trump đang tham vấn các nhân sự để cân nhắc ai sẽ thay thế Bộ trưởng Quốc phòng Mỹ Hegseth.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089320",
+   "title": "Tổng thống Trump xem xét giảm thuế lợi nhuận vốn để điều chỉnh theo lạm phát",
+   "translated": true,
+   "original_title": "JUST IN: 🇺🇸 PRESIDENT TRUMP CONSIDERS CUTTING CAPITAL GAINS TAXES TO ADJUST FOR INFLATION. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:416569",
+   "title": "Truyền thông Mỹ: OpenAI đàm phán thâu tóm startup chợ AI agent Cowboy Labs",
+   "translated": false,
+   "original_title": "▫️ Truyền thông Mỹ: OpenAI cân nhắc thâu tóm startup AI agent Cowboy Labs Theo The Information, các nguồn tin thân cận cho biết OpenAI đã đàm phán với startup Cowboy Labs về khả năng thâu tóm. Cowboy Labs vận hành một nền tảng chợ cho phép nhà phát triển mua bán các agent (tác tử AI) do mình phát triển. Hiện chưa rõ tiến triển mới nhất của đàm phán. Một nguồn tin cho hay hai bên vẫn tiếp tục liên ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089318",
+   "title": "Bank of America: Việc Mỹ bù lại dự trữ dầu chiến lược đã cạn có thể đẩy giá dầu thêm 10-20 USD/thùng trong năm tới",
+   "translated": true,
+   "original_title": "BANK OF AMERICA ESTIMATES GOVERNMENT REFILLING OF DEPLETED STRATEGIC RESERVES COULD ADD $10-$20 PER BARREL NEXT YEAR, WITH THIN YEAR-END LIQUIDITY AND BEARISH POSITIONING AMPLIFYING PRICE SWINGS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089316",
+   "title": "Dầu biến động khi các vụ tấn công ở Trung Đông làm tăng rủi ro cung ứng, Brent gần 95 USD, WTI gần 86,86 USD/thùng",
+   "translated": true,
+   "original_title": "OIL SWINGS AS MIDDLE EAST ATTACKS RAISE SUPPLY RISKS, WITH BRENT NEAR $95 A BARREL AND WTI NEAR $86.86 AMID TANKER ATTACKS AROUND THE STRAIT OF HORMUZ AND REPEATED HOUTHI STRIKES ON SAUDI ARABIA. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089317",
+   "title": "EIA: Dự trữ dầu thô Mỹ tăng 3,3 triệu thùng, dự trữ dầu chiến lược xuống thấp nhất kể từ năm 1982",
+   "translated": true,
+   "original_title": "EIA REPORTS A 3.3 MILLION-BARREL RISE IN US CRUDE INVENTORIES, FEEDING GLUT EXPECTATIONS, BUT THE US STRATEGIC PETROLEUM RESERVE HAS FALLEN TO ITS LOWEST LEVEL SINCE RECORDS BEGAN IN 1982. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089315",
+   "title": "Chủ tịch Ủy ban Tình báo Hạ viện Mỹ yêu cầu CEO Nvidia Jensen Huang tham dự phiên nghe kín",
+   "translated": true,
+   "original_title": "HOUSE PERMANENT SELECT COMMITTEE ON INTELLIGENCE CHAIR ASKS NVIDIA'S HUANG TO ATTEND CLASSIFIED HEARING ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089305",
+   "title": "Cố vấn cấp cao Nhà Trắng Hassett sẽ họp vào thứ Sáu để thảo luận về lạm phát",
+   "translated": true,
+   "original_title": "WH SENIOR ADVISER HASSETT TO HOLD A MEETING ON FRIDAY TO DISCUSS INFLATION, DC EXAMINER SAYS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089299",
+   "title": "BlackRock lên kế hoạch lập siêu quỹ hưu trí tại Anh, đang chờ phê duyệt của cơ quan quản lý",
+   "translated": true,
+   "original_title": "BLACKROCK PLANS UK PENSION SUPERFUND, PENDING REGULATORY APPROVAL – FT ...",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110250",
+   "title": "Chứng khoán Mỹ đóng cửa trái chiều: Dow tăng, Nasdaq giảm",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Chứng khoán Mỹ đóng cửa trái chiều: Dow tăng, Nasdaq giảm Chi tiết xem tại: https://dubaotiente.net/tieu-diem/chung-khoan-my-dong-cua-trai-chieu-dow-tang-nasdaq-giam-114973.html",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089298",
+   "title": "Nhà đầu tư Mỹ rút khỏi cổ phiếu công nghệ, Nvidia chịu áp lực sau khi CEO Jensen Huang xác nhận chip AI bị chuyển sang Trung Quốc",
+   "translated": true,
+   "original_title": "US MARKETS: INVESTORS ROTATE OUT OF TECH INTO OTHER SECTORS - INVESTORS SHIFT FROM CHIPMAKERS TOWARDS OTHER SECTORS, BETTING ON STRONG US ECONOMIC GROWTH AND CORPORATE EARNINGS. - NVIDIA UNDER PRESSURE AFTER CEO JENSEN HUANG ACKNOWLEDGED THAT AI CHIPS WERE DIVERTED INTO CHINA. - US LAWMAKERS ARE SCRUTINISING NVIDIA'S COMPLIANCE WITH EXPORT CONTROLS. - COMMERCE SECRETARY HOWARD LUTNICK TO MEET SENA",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089297",
+   "title": "Thượng nghị sĩ Dân chủ Mỹ yêu cầu Nvidia giải trình về thay đổi cách báo cáo doanh thu tại Singapore",
+   "translated": true,
+   "original_title": "$NVDA - SENATE DEMOCRATS DEMAND ANSWERS ON SINGAPORE REVENUE DISCLOSURES SENATORS ELIZABETH WARREN AND RON WYDEN ARE PRESSING NVIDIA OVER CHANGES TO ITS REPORTING OF REVENUE FROM SINGAPORE-BASED ENTITIES, ACCORDING TO BLOOMBERG. THE LAWMAKERS QUESTIONED WHETHER THE CHANGES OBSCURED NVIDIA’S TIES TO MEGASPEED INTERNATIONAL, WHICH FACES SCRUTINY OVER POTENTIAL CHIP DIVERSION TO CHINA. THEY ARE SEEKI",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089296",
+   "title": "Doanh số trái phiếu chính phủ bán lẻ của Nhật Bản tăng vọt khi thị trường chuẩn bị mở rộng",
+   "translated": true,
+   "original_title": "JAPAN'S RETAIL GOVERNMENT BOND SALES SOAR AS MARKET SET TO WIDEN – BBG ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1089295",
+   "title": "Nhật Bản lên kế hoạch tăng gấp đôi quy mô thị trường trái phiếu doanh nghiệp lên 300.000 tỷ yên để bổ sung cho vay ngân hàng",
+   "translated": true,
+   "original_title": "JAPAN PLANS TO DOUBLE ITS CORPORATE BOND MARKET TO ¥300T TO COMPLEMENT BANK LENDING, NIKKEI REPORTS. ...",
+   "link": null
+  },
+  {
+   "ref": "vneconomy:f477b92b4c",
+   "title": "Tình trạng gián đoạn chuỗi cung ứng toàn cầu hiện vẫn cao hơn thời kỳ đại dịch năm 2022",
+   "translated": false,
+   "original_title": "Tình trạng gián đoạn chuỗi cung ứng toàn cầu hiện vẫn cao hơn thời kỳ đại dịch năm 2022",
+   "link": "https://vneconomy.vn/tinh-trang-gian-doan-chuoi-cung-ung-toan-cau-hien-van-cao-hon-thoi-ky-dai-dich-nam-2022.htm"
+  },
+  {
+   "ref": "vneconomy:50a2659c46",
+   "title": "Thị trường trái phiếu Mỹ phát tín hiệu cảnh báo mới về cơn sốt AI",
+   "translated": false,
+   "original_title": "Thị trường trái phiếu Mỹ phát tín hiệu cảnh báo mới về cơn sốt AI",
+   "link": "https://vneconomy.vn/thi-truong-trai-phieu-my-phat-tin-hieu-canh-bao-moi-ve-con-sot-ai.htm"
+  },
+  {
+   "ref": "vneconomy:0cd18547f3",
+   "title": "Các ETF tại Mỹ tiếp tục hút ròng 27,48 tỷ USD trong tuần qua",
+   "translated": false,
+   "original_title": "Các ETF tại Mỹ tiếp tục hút ròng 27,48 tỷ USD trong tuần qua",
+   "link": "https://vneconomy.vn/cac-etf-tai-my-tiep-tuc-hut-rong-2748-ty-usd-trong-tuan-qua.htm"
+  },
+  {
+   "ref": "vneconomy:f57dc15b7a",
+   "title": "Hàn Quốc có thể tăng gấp đôi quy mô quỹ bình ổn thị trường chứng khoán",
+   "translated": false,
+   "original_title": "Hàn Quốc có thể tăng gấp đôi quy mô quỹ bình ổn thị trường chứng khoán",
+   "link": "https://vneconomy.vn/han-quoc-co-the-tang-gap-doi-quy-mo-quy-binh-on-thi-truong-chung-khoan.htm"
+  },
+  {
+   "ref": "th-i-b-o-ng-n-h-ng:bb65b2c618",
+   "title": "USD lên cao nhất 21 tháng nhờ kỳ vọng Fed tăng lãi suất, yên Nhật đứng trước nguy cơ bị can thiệp",
+   "translated": false,
+   "original_title": "USD cao nhất 21 tháng nhờ kỳ vọng Fed tăng lãi suất, yên Nhật trước nguy cơ can thiệp - Thời Báo Ngân Hàng",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ0ZmVU80eG1XTE53M0lxZTFyV1VEZHlONG1kVUVoa05ieF9hZ2JhaHhOSWxSZnM0X0dWQjItOEVxZzFfajg0Q1R6UThPUFVIUXk5N0o2RFB4MGdXZDItTk1aaWVHZzJ2RDUtSUpJLXNKcmxnZ1ZpU29yVF9kR3NJTlJHdXNrbFJPVWNBd1R5SDNHNXNCR29tNVR2MG5PNDZqdlhSanJVZExzSjVUR19icXRtQmo2clVEQTJ1MkJKX2E?oc=5"
+  }
+ ],
+ "content_sha": "42c4c539508887a7a67c074427c51df4008e0c199866b48a9b4a84bf188148ab"
+}
