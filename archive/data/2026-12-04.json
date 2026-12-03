@@ -1,0 +1,655 @@
+{
+ "date": "2026-12-04",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Tổng hợp thị trường",
+   "text": "VN-Index giảm khoảng 20 điểm về 1.649,74 điểm phiên 3/12, thanh khoản HOSE ~12.900 tỷ đồng, khối ngoại bán ròng gần 1.000 tỷ đồng."
+  },
+  {
+   "source": "CafeF",
+   "text": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, thị trường kỳ vọng đón sóng tiền mới."
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Nvidia đối mặt giám sát lưỡng đảng về xuất khẩu chip sang Trung Quốc khi CEO Jensen Huang ra điều trần trước Quốc hội Mỹ."
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Bitcoin rơi xuống đáy hai năm giữa làn sóng bán tháo do lo ngại AI và máy tính lượng tử, hơn 1,1 tỷ USD vị thế đòn bẩy bị thanh lý."
+  },
+  {
+   "source": "Báo Đầu tư",
+   "text": "Chính phủ khẳng định sẵn sàng đồng hành cùng các nhà đầu tư vào ngành công nghiệp bán dẫn."
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:11cc718376",
+     "title": "Bị hại đề nghị truy tìm dòng tiền, không tin Shark Thủy chỉ còn 2 tỷ đồng"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:4bfb37b700",
+     "title": "BMV: Bị xử phạt và truy thu thuế hơn 1 tỷ đồng"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:b89e0e1e1a",
+     "title": "Nhận diện nhóm hàng xuất khẩu có nguy cơ bị điều tra tại các thị trường lớn"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:cc359bc41d",
+     "title": "Giám đốc Công ty Xăng dầu Thanh Bình và 5 đồng phạm bị khởi tố"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:79b4265406",
+     "title": "Thủ đoạn \"né\" thuế TNCN của \"Shark\" Bình khi nhận hơn 655 tỷ đồng cổ tức"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:4844b0d5d2",
+     "title": "Trương Ngọc Ánh khắc phục 10,5 tỷ đồng, được tại ngoại"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:2d7b6b67c0",
+     "title": "KAFI bị xử phạt vì không công bố thông tin về phương án sử dụng vốn"
+    },
+    {
+     "ref": "google-news-ph-p-l:380593adce",
+     "title": "Hà Nội tăng cường thanh tra phòng, chống tham nhũng ở doanh nghiệp ngoài Nhà nước"
+    },
+    {
+     "ref": "google-news-ph-p-l:9f1a27f9f4",
+     "title": "Khởi tố lãnh đạo cấp cao, doanh nghiệp quy mô gần 4.000 tỷ đồng công bố thông tin bất thường"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-20 điểm (-1,2%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.649,74 điểm"
+   },
+   {
+    "change": "-0,52 điểm (-0,23%)",
+    "direction": "down",
+    "label": "HNX-Index",
+    "value": "224,84 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~12.900 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~1.000 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "Vàng SJC",
+    "value": "Mua 132 - Bán 136 triệu đồng/lượng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "26.490"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ đêm qua phân hoá trong phiên biến động mạnh: S&P 500 gần như đi ngang (+0,06%), Dow Jones giảm nhẹ (-0,2%) còn Nasdaq tăng 0,34%, trong khi lo ngại về chip và máy tính lượng tử khiến Bitcoin bị bán tháo mạnh (-10,42%, xuống đáy hai năm). Giá dầu giảm sâu (WTI -3%, Brent -5,43%) trong khi vàng thế giới tăng mạnh (+2,1%). Trong nước, VN-Index phiên 3/12 giảm khoảng 20 điểm về 1.649,74 điểm, HNX-Index giảm nhẹ, thanh khoản HOSE khoảng 12.900 tỷ đồng và khối ngoại bán ròng gần 1.000 tỷ đồng.",
+  "tiles": [
+   {
+    "change_pct": 0.06,
+    "label": "S&P 500",
+    "value": "7.406,0"
+   },
+   {
+    "change_pct": -0.2,
+    "label": "Dow Jones",
+    "value": "51.156,9"
+   },
+   {
+    "change_pct": 0.34,
+    "label": "Nasdaq",
+    "value": "24.773,0"
+   },
+   {
+    "change_pct": -3.0,
+    "label": "Dầu WTI",
+    "value": "84,4 USD"
+   },
+   {
+    "change_pct": -5.43,
+    "label": "Dầu Brent",
+    "value": "90,2 USD"
+   },
+   {
+    "change_pct": 2.1,
+    "label": "Vàng thế giới",
+    "value": "3.757 USD"
+   },
+   {
+    "change_pct": -10.42,
+    "label": "Bitcoin",
+    "value": "52.733 USD"
+   },
+   {
+    "change_pct": 0.2,
+    "label": "DXY",
+    "value": "105,05"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:fd99b3b091",
+     "title": "VHM: Vinhomes thực sự đang có bao nhiêu tiền?"
+    },
+    {
+     "ref": "cafef:b2a9256264",
+     "title": "Chủ tịch EuroCham: Giá điện Việt Nam quá rẻ, chưa bằng 1/3 mức một công ty Hà Lan đang trả, đây có thể là thời điểm vàng để đầu tư điện tái tạo"
+    },
+    {
+     "ref": "cafef:af13e9cff1",
+     "title": "HPG: Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm"
+    },
+    {
+     "ref": "cafef:1ffffe22fa",
+     "title": "Con trai tỷ phú Phạm Nhật Vượng: VinMetal tham vọng trở thành một trong những nhà sản xuất thép hàng đầu thế giới"
+    },
+    {
+     "ref": "cafef:8095248fc5",
+     "title": "Doanh nghiệp bất động sản sắp đối diện \"phép thử\" lớn trong năm 2027"
+    },
+    {
+     "ref": "cafef:168a5eda8b",
+     "title": "Đón đầu chu kỳ tăng trưởng mới của ngành thép, Maybank gọi tên \"cổ phiếu ưa thích nhất\" năm 2027"
+    },
+    {
+     "ref": "cafef:7f636099f9",
+     "title": "Bất ngờ tại FPT và CMC"
+    },
+    {
+     "ref": "cafef:358ba603ca",
+     "title": "Chứng khoán Việt Nam hội tụ nhiều yếu tố tích cực nhưng không tăng: Điều gì đang níu chân thị trường?"
+    },
+    {
+     "ref": "cafef:a92ed67097",
+     "title": "HVN: Cổ phiếu Vietnam Airlines bất ngờ \"nằm sàn\", vốn hoá bốc hơi 5.000 tỷ sau 1 ngày"
+    },
+    {
+     "ref": "cafef:f008465663",
+     "title": "Từ nâng hạng thị trường đến cuộc đua hút vốn tại ASEAN: HĐQT doanh nghiệp Việt Nam cần thay đổi gì?"
+    },
+    {
+     "ref": "cafef:55f2c640ad",
+     "title": "Thị trường vốn Việt Nam: Nâng hạng thôi chưa đủ, cần củng cố niềm tin"
+    },
+    {
+     "ref": "cafef:4e6cfd0e6a",
+     "title": "Dự án lớn nhất thế giới của tỷ phú Phạm Nhật Vượng hoàn thành 8 siêu trụ chịu lực cao 72m, thi công liên tục 24/24 giờ"
+    },
+    {
+     "ref": "cafef:d3292fc404",
+     "title": "Công ty bảo hiểm liên quan ông Nguyễn Đức Thụy bổ nhiệm nữ Chủ tịch sinh năm 1990 kiêm nhiệm Tổng giám đốc"
+    },
+    {
+     "ref": "cafef:5e28d73859",
+     "title": "Thị trường ảm đạm, một cổ phiếu ngân hàng tăng 7 phiên liên tiếp"
+    },
+    {
+     "ref": "cafef:4775dfe9c0",
+     "title": "VHM: Lãnh đạo Vinhomes nói gì về tin đồn giãn tiến độ hàng loạt dự án vì thiếu tiền?"
+    },
+    {
+     "ref": "cafef:3db46f3392",
+     "title": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, chứng khoán Việt Nam sắp đón sóng tiền?"
+    },
+    {
+     "ref": "cafef:d0e07ada4b",
+     "title": "Vietravel Airlines tăng vốn điều lệ lên 4.250 tỷ đồng, củng cố nền tảng cho chu kỳ tăng trưởng mới"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:64f3f4a96d",
+     "title": "DRH: ĐHĐCĐ đổi mục tiêu từ lỗ sang lãi, hẹn trả hết nợ trái phiếu vào tháng 1/2027"
+    },
+    {
+     "ref": "vietstock:b8c7847bb9",
+     "title": "Gia Lai chấp thuận điều chỉnh dự án chăn nuôi bò Thaco Agri, tổng vốn 7.355 tỷ đồng"
+    },
+    {
+     "ref": "vietstock:f3ee3c9475",
+     "title": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn: Vốn Nhà nước cần đóng vai trò vốn mồi hút dòng tiền tư nhân vào hạ tầng"
+    },
+    {
+     "ref": "vietstock:02266bb3fa",
+     "title": "GMS thông qua danh mục 113 dự án với tổng vốn ước tính 27,31 tỷ USD"
+    },
+    {
+     "ref": "vietstock:67a5beda80",
+     "title": "Triết lý đầu tư giá trị của Warren Buffett có còn phù hợp trong thời đại biến động?"
+    },
+    {
+     "ref": "vietstock:6c496c8a19",
+     "title": "Vietstock Daily 04/12/2026: Áp lực chưa vơi?"
+    },
+    {
+     "ref": "vietstock:e6f9916df7",
+     "title": "Sửa quy định cho vay margin theo hướng tăng cường kiểm soát rủi ro"
+    },
+    {
+     "ref": "vietstock:c70b659906",
+     "title": "Hút cam kết 7 tỷ USD vào VIFC, Việt Nam vẫn cần giải bài toán quy mô để đón \"tiền lớn\" từ quốc tế"
+    },
+    {
+     "ref": "vietstock:66ea632182",
+     "title": "NLG: Sắp chi hơn 121 tỷ đồng tạm ứng cổ tức"
+    },
+    {
+     "ref": "vietstock:11e1a0d635",
+     "title": "CMX: Gia đình Chủ tịch Bùi Sĩ Tuấn nắm gần 35% vốn Camimex"
+    },
+    {
+     "ref": "vietstock:31b76e99a4",
+     "title": "Kinh tế trưởng VinaCapital: Mặt bằng lãi suất có thể bắt đầu hạ nhiệt từ giữa năm 2027"
+    },
+    {
+     "ref": "vietstock:ee98a564fd",
+     "title": "VNS: Nhóm ông Đặng Thành Duy dự kiến nắm 51,48% vốn Vinasun sau thương vụ thỏa thuận hơn 6 triệu cổ phiếu"
+    },
+    {
+     "ref": "vietstock:b78a72b6ca",
+     "title": "Reuters: Quỹ ngoại tính hợp nhất hai hệ thống y tế lớn tại Việt Nam, định giá 500 triệu USD?"
+    },
+    {
+     "ref": "vietstock:af8c4ba803",
+     "title": "BMS: ĐHĐCĐ trả lời lý do hoãn niêm yết, khả năng hoàn thành kế hoạch năm"
+    },
+    {
+     "ref": "vietstock:30ac170089",
+     "title": "USD-Index vượt 105 điểm, giá USD ngân hàng tăng mạnh"
+    },
+    {
+     "ref": "vietstock:d833eb9ee8",
+     "title": "OGC: Ocean Group thay đổi 2 vị trí lãnh đạo cấp cao"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:0627b4d433",
+     "title": "Chứng khoán Yuanta: Định giá hiện tại chưa phản ánh đúng nền tảng cơ bản của nhiều ngân hàng"
+    },
+    {
+     "ref": "vneconomy:afa91f2d33",
+     "title": "Định giá cổ phiếu điện hấp dẫn, nhiệt điện tiếp tục được huy động cao trong quý 4/2026"
+    },
+    {
+     "ref": "vneconomy:9068265bdf",
+     "title": "Ba cổ phiếu dự kiến bị loại khỏi rổ MarketVector Vietnam Local Index"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:ce9e568db2",
+     "title": "Savills chỉ ra những yếu tố quyết định sức cạnh tranh của bất động sản công nghiệp Việt Nam"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:aac878e8e8",
+     "title": "ADB và Việt Nam ký khoản vay 500 triệu USD nhằm thúc đẩy năng lực cạnh tranh và tăng trưởng của khu vực tư nhân"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:7b098828cd",
+     "title": "HQC: Địa ốc Hoàng Quân miễn nhiệm Giám đốc tài chính sau hơn 8 tháng bổ nhiệm"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:09defcef25",
+     "title": "TCBS: Lợi nhuận quý III/2026 ngành điện tăng gấp đôi, POW và PGV chiếm 66,5%"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:b007a8aec1",
+     "title": "Huy động 5,4 triệu tỷ đồng qua chứng khoán: Doanh nghiệp phải giải áp lực nợ ngắn hạn bằng xếp hạng tín nhiệm và quản trị"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:acacf1fd4d",
+     "title": "Tập đoàn TTC và J-POWER ký hợp tác chiến lược, mở ra cơ hội phát triển hệ sinh thái năng lượng xanh tại Việt Nam"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:d928b2046a",
+     "title": "Áp lực bán chưa hạ nhiệt trong tháng 11, TCBS đưa ra 4 kịch bản cho dòng vốn ngoại"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4fbb6351e1",
+     "title": "Asahi Life bắt đầu chặng đường mới tại Việt Nam"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:b7a4ff7d6e",
+     "title": "Doanh nghiệp ưu tiên hải quan: Khi \"củ cà rốt\" ưu đãi đi cùng \"cây gậy\" giám sát"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:8604b28acb",
+     "title": "Vốn FDI vào Việt Nam duy trì đà tăng tốc, 11 tháng đạt 58,11 tỷ USD"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:afc3acfad7",
+     "title": "Chính phủ sẵn sàng đồng hành cùng các nhà đầu tư vào ngành công nghiệp bán dẫn"
+    },
+    {
+     "ref": "b-o-u-t:25651e8b03",
+     "title": "Triển khai Luật Bảo hiểm tiền gửi: Hạn mức chi trả tăng gần 3 lần, người gửi tiền được bảo vệ tốt hơn"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:bab3b46705",
+     "title": "DCL: 11 phiên trắng bên mua, cổ phiếu mất hơn 67% so với đỉnh"
+    },
+    {
+     "ref": "markettimes:03ff38aa57",
+     "title": "El Niño đẩy lợi nhuận ngành điện tăng gấp đôi, cổ phiếu nhiệt điện hưởng lợi ra sao?"
+    },
+    {
+     "ref": "markettimes:9a0ba0c9c6",
+     "title": "Nợ xấu tăng, dự phòng suy giảm: Ngân hàng đối mặt áp lực lớn trong năm 2027"
+    },
+    {
+     "ref": "markettimes:78e9ce5c4e",
+     "title": "KLB: Cổ phiếu KienlongBank tăng trần, \"cháy hàng\" giữa phiên VN-Index lao dốc 20 điểm"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:4f6bfbefe9",
+     "title": "Việt Nam cần làm gì hôm nay để bắt kịp tương lai?"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:f0011d52d8",
+     "title": "Muốn hút vốn dài hạn, Việt Nam cần sản phẩm đầu tư nào?"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:4aad0a6a2c",
+     "title": "Robot Việt giải bài toán khó nhất ở \"sân nhà\" để đi ra thế giới"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:f309b099ce",
+     "title": "Ngành siêu thị Việt đang tối ưu từng mét vuông cửa hàng như thế nào"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:992215e981",
+     "title": "ACB: Standard Chartered thu xếp khoản vay 500 triệu USD, vượt xa quy mô chào ban đầu"
+    },
+    {
+     "ref": "vnbusiness:b878246089",
+     "title": "[Interactive] Toàn cảnh bức tranh kinh tế Việt Nam 11 tháng năm 2026"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:cf883ec88e",
+     "title": "MBS lựa chọn cổ phiếu tiềm năng cho tháng 12, tại sao lại là FPT, TCB và POW?"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:7213e64202",
+     "title": "TCO: Báo cáo kết quả giao dịch cổ phiếu của người nội bộ Phan Thế Quân"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "tg-vnwallstreet:417053",
+   "title": "SPDR Gold Trust – quỹ ETF vàng lớn nhất thế giới – tăng nắm giữ thêm 2,85 tấn vàng so với phiên trước, nâng tổng khối lượng lên 1.032,724 tấn.",
+   "original_title": "🔴 Quỹ hoán đổi danh mục vàng lớn nhất thế giới SPDR Gold Trust cho biết lượng vàng nắm giữ đã tăng 2,85 tấn so với phiên trước, nâng tổng khối lượng nắm giữ hiện tại lên 1.032,724 tấn.",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:7023810ed4",
+   "title": "Trung Quốc chuẩn bị vạch kế hoạch kinh tế năm 2027 trước áp lực công nghệ từ Mỹ",
+   "translated": true,
+   "original_title": "China Set to Map Out 2027 Economic Plans Under US Tech Pressure",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure"
+  },
+  {
+   "ref": "tg-marketfeed:1090222",
+   "title": "Giá đồng trên sàn LME phục hồi, tăng 0,5% lên 12.424 USD/tấn sau khi dao động giữa mức tăng 1,7% và giảm 0,5%, trong lúc nhà đầu tư cân nhắc nhu cầu từ AI, triển vọng lãi suất Mỹ và quyết định thuế quan đồng tinh luyện còn treo của Tổng thống Trump.",
+   "translated": true,
+   "original_title": "COPPER EXTENDS ITS RECOVERY, SETTLING 0.5% HIGHER AT $12,424 PER TON ON THE LME AFTER SWINGING BETWEEN A 1.7% GAIN AND A 0.5% LOSS, AS TRADERS WEIGH AI DEMAND SUSTAINABILITY, US RATE PROSPECTS AND TRUMP'S PENDING DECISION ON REFINED COPPER TARIFFS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090221",
+   "title": "Nvidia trao thưởng cổ phiếu một lần cho một số nhân viên sau đợt lao dốc của cổ phiếu công ty trên thị trường.",
+   "translated": true,
+   "original_title": "NVIDIA OFFERING ONE-TIME STOCK AWARDS TO SOME EMPLOYEES AFTER MARKET SLUMP ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:87f6bd2b91",
+   "title": "Các nhà sản xuất LNG đặt cược vào nhà máy xuất khẩu nổi để nhanh chóng ra thị trường",
+   "translated": true,
+   "original_title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/lng-producers-bet-on-floating-export-plants-in-rush-to-market"
+  },
+  {
+   "ref": "bloomberg:640bf1b36d",
+   "title": "Các hiệp hội ngân hàng Mỹ rút đơn kiện Fed về bài kiểm tra sức chịu đựng (stress test)",
+   "translated": true,
+   "original_title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes"
+  },
+  {
+   "ref": "bloomberg:717a6dfca9",
+   "title": "Chứng khoán châu Á dự báo bám sát đà tăng của cổ phiếu chip Mỹ, Bitcoin lao dốc: Tổng quan thị trường",
+   "translated": true,
+   "original_title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:7e0a72d4d0",
+   "title": "Giám đốc phụ trách 'thống lĩnh năng lượng' của Nhà Trắng nói về dự luật cấp phép năng lượng",
+   "translated": true,
+   "original_title": "White House Energy Dominance Director on Permitting Bill",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/white-house-energy-dominance-director-on-permitting-bill-video"
+  },
+  {
+   "ref": "tg-marketfeed:1090216",
+   "title": "Đặc phái viên Mỹ Witkoff cho biết đã có cuộc gặp hiệu quả với các cố vấn an ninh quốc gia châu Âu.",
+   "translated": true,
+   "original_title": "US ENVOY WITKOFF: HAD PRODUCTIVE MEETING WITH EUROPEAN NATIONAL SECURITY ADVISERS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090215",
+   "title": "Biến động dữ dội quét qua Wall Street khi cổ phiếu Nvidia dao động mạnh và lo ngại về máy tính lượng tử gây ra làn sóng bán tháo tiền số, khiến S&P 500 gần như đi ngang lúc đóng cửa dù đã hồi phục từ đáy phiên, trong khi Bitcoin rơi xuống mức thấp nhất hai năm.",
+   "translated": true,
+   "original_title": "VOLATILITY SWEPT WALL STREET AS NVIDIA SHARES SWUNG SHARPLY AND QUANTUM COMPUTING WARNINGS TRIGGERED A CRYPTO SELLOFF, LEAVING THE S&P 500 LITTLE CHANGED AT THE CLOSE DESPITE A RECOVERY FROM SESSION LOWS, WITH BITCOIN SINKING TO A TWO-YEAR LOW. ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:fe73110521",
+   "title": "Doanh nghiệp Nhật Bản phát hành trái phiếu ngoại tệ đạt 130 tỷ USD",
+   "translated": true,
+   "original_title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion"
+  },
+  {
+   "ref": "bloomberg:fd5ca1b531",
+   "title": "Các sở giao dịch chứng khoán Mỹ chuẩn bị giao dịch 23 giờ mỗi ngày, Wall Street cảnh báo rủi ro",
+   "translated": true,
+   "original_title": "US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
+   "link": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks"
+  },
+  {
+   "ref": "tg-vnwallstreet:417044",
+   "title": "Chủ tịch Tesla: Đàm phán sáp nhập với SpaceX chưa đạt thỏa thuận. Tại đại hội cổ đông thường niên thứ Năm, Chủ tịch Denholm cho biết bà đang dẫn dắt ủy ban đặc biệt đánh giá khả năng sáp nhập Tesla - SpaceX, nhưng các cuộc thảo luận chưa đạt thỏa thuận cụ thể.",
+   "original_title": "Chủ tịch Tesla: Đàm phán sáp nhập với SpaceX chưa đạt thỏa thuận Tại đại hội cổ đông thường niên diễn ra thứ Năm, Chủ tịch Tesla, bà Denholm, cho biết bà đang dẫn dắt ủy ban đặc biệt đánh giá khả năng sáp nhập giữa Tesla (TSLA.O) và SpaceX (SPCX.O). Các cuộc thảo luận đang có tiến triển, song hai bên chưa đạt được thỏa thuận và không thể đảm bảo sẽ đi đến kết quả cuối cùng. Bà từ chối cung cấp thê",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:1d9a563bb1",
+   "title": "Vì sao Ukraine đang chuẩn bị cho mùa đông khắc nghiệt nhất",
+   "translated": true,
+   "original_title": "Why Ukraine Is Bracing For Its Toughest Winter",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video"
+  },
+  {
+   "ref": "tg-marketfeed:1090213",
+   "title": "CEO Tesla Elon Musk: nhiều khả năng hệ thống lái tự động hoàn toàn (FSD) sẽ được cấp phép tại EU và Trung Quốc ngay trong tháng này.",
+   "translated": true,
+   "original_title": "TESLA CEO MUSK: WILL PROBABLY GET FULL SELF-DRIVING APPROVAL IN EU AND CHINA THIS MONTH ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:fa463d9eb9",
+   "title": "Energy Transfer thúc chính quyền Mỹ thông qua đường ống dẫn khí phục vụ trung tâm AI của Oracle",
+   "translated": true,
+   "original_title": "Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline"
+  },
+  {
+   "ref": "tg-vnwallstreet:417043",
+   "title": "Bộ Tư pháp Mỹ công bố hướng dẫn tuân thủ AI cho doanh nghiệp, làm căn cứ để công tố viên đánh giá các chương trình AI của công ty, đồng thời khẳng định sẽ không đóng vai trò là cơ quan quản lý chung về AI.",
+   "original_title": "▫️ Lực lượng đặc nhiệm siêu trí tuệ của Bộ Tư pháp Mỹ công bố hướng dẫn tuân thủ cho doanh nghiệp Bộ Tư pháp Mỹ thông báo sẽ phối hợp với lực lượng đặc nhiệm siêu trí tuệ của bộ để xây dựng hướng dẫn tuân thủ cho doanh nghiệp, làm căn cứ để công tố viên đánh giá các chương trình tuân thủ của doanh nghiệp liên quan. Hướng dẫn áp dụng cho doanh nghiệp phát triển, triển khai hoặc sử dụng công nghệ si",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090209",
+   "title": "Tỷ phú Bill Gates cho rằng Elon Musk, OpenAI và Anthropic đang có quá nhiều quyền lực và cần bị chính phủ hạn chế.",
+   "translated": true,
+   "original_title": "JUST IN: BILLIONAIRE BILL GATES SAYS ELON MUSK, OPENAI AND ANTHROPIC HAVE TOO MUCH POWER THAT MUST BE LIMITED BY THE GOVERNMENT. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090207",
+   "title": "Thủ tướng Canada Mark Carney: hãng xe Trung Quốc muốn hoạt động tại Canada phải tuân thủ tiêu chuẩn lao động cao và có tỷ lệ giá trị gia tăng nội địa Canada trên 50%; Canada sẽ dành thời gian cần thiết để đạt thỏa thuận thương mại với Mỹ.",
+   "translated": true,
+   "original_title": "CANADA'S PM CARNEY: ANY CHINESE AUTOMAKER SEEKING TO OPERATE IN CANADA WOULD HAVE TO FOLLOW HIGH LABOR STANDARDS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090205",
+   "title": "Điểm tin nổi bật ngày 3/12 (giờ Mỹ): làn sóng bán tháo tiền số do lo ngại AI/máy tính lượng tử khiến hơn 1,1 tỷ USD vị thế đòn bẩy Bitcoin bị thanh lý; phiên điều trần của Nvidia biến thành cuộc điều tra xuất khẩu chip sang Trung Quốc.",
+   "translated": true,
+   "original_title": "🌆 Market News Digest [Dec 3, 2026 EST] 🔥 Top Stories • Crypto rout on AI/quantum fears — BTC briefly $1.1B leveraged positions liquidated as U.S. agencies/tech warned on encryption risk. • Nvidia hearing turns into China-chip probe — Jensen Huang told senators NVIDIA will tighten tracking/cooperate; Warren pushed antitrust/export-control scrutiny, while Trump backed Huang but wants a “strong” prob",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:cdce99a0cf",
+   "title": "Nvidia đối mặt giám sát lưỡng đảng về xuất khẩu chip sang Trung Quốc khi CEO Jensen Huang ra điều trần trước Quốc hội Mỹ",
+   "translated": true,
+   "original_title": "Nvidia Faces Bipartisan Scrutiny Over China Chip Exports as Jensen Huang Testifies | Closing Bell",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/nvidia-faces-china-chip-scrutiny-closing-bell-video"
+  },
+  {
+   "ref": "tg-marketfeed:1090199",
+   "title": "Cổ đông Tesla thông qua (mang tính tham vấn) gói thù lao của Elon Musk và bầu lại Musk, JB Straubel cùng Chủ tịch Robyn Denholm vào hội đồng quản trị.",
+   "translated": true,
+   "original_title": "TESLA SHAREHOLDERS APPROVE MUSK'S PAY PACKAGE IN AN ADVISORY VOTE AND RE-ELECT MUSK, JB STRAUBEL AND CHAIR ROBYN DENHOLM TO THE BOARD, WHILE DENHOLM SAYS TESLA WON'T ADDRESS A MERGER AT THE SHAREHOLDER MEETING. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090200",
+   "title": "Các nhà phát triển Bitcoin đặt mục tiêu đưa ra đề xuất chữ ký chống máy tính lượng tử vào tháng 1/2027.",
+   "translated": true,
+   "original_title": "BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:417040",
+   "title": "Các hộ gia đình Nhật Bản gia tăng mua trái phiếu chính phủ khi lợi suất tăng. Nhiều năm qua, người gửi tiền Nhật gần như không có động lực mua trái phiếu chính phủ, nhưng nay khi lợi suất tăng gần mức cao nhiều năm, nhu cầu đang phục hồi mạnh.",
+   "original_title": "▫️ Dư địa tăng trưởng lớn: Các hộ gia đình Nhật Bản gia tăng mua trái phiếu chính phủ khi lợi suất tăng Nhiều năm qua, người gửi tiền Nhật Bản gần như không có động lực mua trái phiếu chính phủ. Nhưng hiện nay, khi lợi suất trái phiếu chính phủ tăng lên gần mức cao nhất trong một thế hệ, ngày càng nhiều hộ gia đình Nhật Bản đổ vào thị trường trái phiếu chính phủ. Trong tháng 11, quy mô trái phiếu ",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:417050",
+   "title": "Meta Platforms (META.O) công bố cổ tức tiền mặt hàng quý 0,525 USD/cổ phiếu, sẽ thanh toán vào ngày 22/12/2026.",
+   "original_title": "Meta Platforms (META.O) công bố mức cổ tức tiền mặt hàng quý là 0,525 USD/cổ phiếu, sẽ thanh toán vào ngày 22/12/2026.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:417046",
+   "title": "Tin tặc lợi dụng AI xâm nhập hệ thống DoorDash, đánh cắp dữ liệu khách hàng. Theo CBC, nền tảng giao đồ ăn DoorDash (DASH.N) cho biết sự cố an ninh mạng dùng AI đã khiến thông tin cá nhân khách hàng — số điện thoại, email, địa chỉ giao hàng — bị truy cập và đánh cắp.",
+   "original_title": "Tin tặc lợi dụng AI xâm nhập DoorDash, đánh cắp thông tin người dùng Theo CBC, nền tảng giao đồ ăn DoorDash (DASH.N) cho biết một sự cố an ninh mạng gần đây đã khiến một số thông tin cá nhân của khách hàng bị truy cập trái phép, gồm số điện thoại, địa chỉ email và địa chỉ giao hàng. Trong email gửi khách hàng, DoorDash nói: “Vào tháng 11, chúng tôi phát hiện những người không được phép đã sử dụng ",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:9d16a90ef3",
+   "title": "Từ Dalio đến Gates, giới kinh doanh gửi lời thương tiếc đến Warren Buffett",
+   "original_title": "Từ Dalio đến Gates, giới kinh doanh gửi lời thương tiếc đến Warren Buffett",
+   "link": "https://bbw.vn/tu-dalio-den-gates-gioi-kinh-doanh-gui-loi-thuong-tiec-den-warren-buffett-61962.html"
+  }
+ ],
+ "content_sha": "adfbf3b50229dddcdfe689f1dcb20833a6a8ae2dc251bc81e17fe336354e6b43"
+}
