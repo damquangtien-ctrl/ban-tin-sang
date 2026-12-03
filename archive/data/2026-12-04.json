@@ -651,5 +651,44 @@
    "link": "https://bbw.vn/tu-dalio-den-gates-gioi-kinh-doanh-gui-loi-thuong-tiec-den-warren-buffett-61962.html"
   }
  ],
- "content_sha": "adfbf3b50229dddcdfe689f1dcb20833a6a8ae2dc251bc81e17fe336354e6b43"
+ "content_sha": "adfbf3b50229dddcdfe689f1dcb20833a6a8ae2dc251bc81e17fe336354e6b43",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "43a4b4277a0c13f2c56e4055bffa7a82e8919079",
+   "published_at": "2026-12-04T06:49:47+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "336",
+   "sent_at": "2026-12-04T06:49:47+07:00",
+   "content_sha": "adfbf3b50229dddcdfe689f1dcb20833a6a8ae2dc251bc81e17fe336354e6b43",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "336",
+     "sent_at": "2026-12-04T06:49:47+07:00",
+     "content_sha": "adfbf3b50229dddcdfe689f1dcb20833a6a8ae2dc251bc81e17fe336354e6b43"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "579fa8fcc474e52dbc62",
+   "sent_at": "2026-12-04T06:49:49+07:00",
+   "content_sha": "adfbf3b50229dddcdfe689f1dcb20833a6a8ae2dc251bc81e17fe336354e6b43",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "579fa8fcc474e52dbc62",
+     "sent_at": "2026-12-04T06:49:49+07:00",
+     "content_sha": "adfbf3b50229dddcdfe689f1dcb20833a6a8ae2dc251bc81e17fe336354e6b43"
+    }
+   ]
+  }
+ }
 }
