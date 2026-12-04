@@ -1,0 +1,648 @@
+{
+ "date": "2026-12-05",
+ "dividends": [
+  {
+   "event": "Tạm ứng cổ tức năm 2026 bằng tiền mặt, tỷ lệ 20% (2.000 đồng/cp)",
+   "record_date": "2026-12-14",
+   "ref": "vietstock:22f8da29ba",
+   "ticker": "DMX"
+  }
+ ],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Nvidia hoãn nộp báo cáo SEC giữa bê bối xung đột lợi ích của CEO Jensen Huang, cổ phiếu chịu áp lực lớn"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Bitcoin lao dốc gần 14%, xuyên thủng 42.000 USD, hàng tỷ USD bị thanh lý trên thị trường tiền số"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Chứng khoán Mỹ giảm sâu sau số liệu việc làm tháng 11 bất ngờ giảm 6.000, Nasdaq mất 2,6%"
+  },
+  {
+   "source": "Tin nhanh Chứng khoán",
+   "text": "VN-Index đảo chiều tăng 9,81 điểm lên 1.659,55 điểm phiên cuối tuần, khối ngoại mua ròng hơn 164 tỷ đồng"
+  },
+  {
+   "source": "Vietstock",
+   "text": "HOSE sẽ chia cổ phiếu niêm yết thành hai bảng, bước chuẩn bị cho tiến trình nâng hạng thị trường"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:893a156131",
+     "title": "Điều tra viên giải đáp về dòng tiền lừa đảo mà Shark Thủy và đồng phạm đã sử dụng"
+    },
+    {
+     "ref": "cafef:0d9af0f249",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng"
+    },
+    {
+     "ref": "cafef:a0aecdffd2",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?"
+    },
+    {
+     "ref": "cafef:d361842fac",
+     "title": "Shark Bình dùng 4 công ty \"ma\" nhận 655 tỷ đồng cổ tức, trốn thuế hơn 32,7 tỷ đồng"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:4bfb37b700",
+     "title": "BMV: Bị xử phạt và truy thu thuế hơn 1 tỷ đồng"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:d077698729",
+     "title": "Cú bẻ lái của Shark Bình sau lời hứa đầu tư 50 triệu USD vào tiền số Antex"
+    },
+    {
+     "ref": "vnexpress:134a9c6b38",
+     "title": "Người chuyển hơn 9 triệu USD cho Trương Ngọc Ánh khai \"không có quan hệ tình cảm\""
+    },
+    {
+     "ref": "vnexpress:4844b0d5d2",
+     "title": "Trương Ngọc Ánh khắc phục 10,5 tỷ đồng, được tại ngoại"
+    }
+   ],
+   "source": "VnExpress"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+9,81 (+0,59%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.659,55"
+   },
+   {
+    "change": "+0,83 (+0,37%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "225,67"
+   },
+   {
+    "change": "421 triệu cổ phiếu",
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~9.100 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng 164,76 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "Mua CK 25.900 · Bán 26.280"
+   }
+  ],
+  "summary": "Thị trường Mỹ giảm mạnh trong phiên qua đêm sau số liệu việc làm tháng 11 bất ngờ giảm 6.000, với S&P 500 mất 1,47%, Dow Jones giảm 0,77% và Nasdaq lao dốc 2,37%; cổ phiếu Nvidia chịu áp lực từ bê bối nội bộ liên quan CEO Jensen Huang. Bitcoin lao dốc gần 14,1% xuống còn khoảng 45.310 USD giữa làn sóng thanh lý hàng tỷ USD trên thị trường tiền số. Giá dầu WTI và Brent giảm hơn 1,5%, trong khi vàng thế giới tăng 1,3% lên 3.820 USD/ounce; chỉ số DXY gần như đi ngang. Tại thị trường trong nước, VN-Index đảo chiều tăng 9,81 điểm (+0,59%) lên 1.659,55 điểm trong phiên cuối tuần 4/12, HNX-Index tăng 0,37% lên 225,67 điểm, thanh khoản HOSE đạt hơn 9,1 nghìn tỷ đồng và khối ngoại quay lại mua ròng hơn 164,76 tỷ đồng.",
+  "tiles": [
+   {
+    "change_pct": -1.47,
+    "label": "S&P 500",
+    "value": "7.297,1"
+   },
+   {
+    "change_pct": -0.77,
+    "label": "Dow Jones",
+    "value": "50.760,8"
+   },
+   {
+    "change_pct": -2.37,
+    "label": "Nasdaq",
+    "value": "24.186,8"
+   },
+   {
+    "change_pct": -1.53,
+    "label": "Dầu WTI",
+    "value": "83,1 USD"
+   },
+   {
+    "change_pct": -1.61,
+    "label": "Dầu Brent",
+    "value": "91,4 USD"
+   },
+   {
+    "change_pct": 1.3,
+    "label": "Vàng thế giới",
+    "value": "3.820 USD"
+   },
+   {
+    "change_pct": -14.12,
+    "label": "Bitcoin",
+    "value": "45.310 USD"
+   },
+   {
+    "change_pct": -0.09,
+    "label": "DXY",
+    "value": "104,94"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:a133e0b858",
+     "title": "DGW: Có thể lãi nghìn tỷ trong năm 2026, đâu là động lực tăng trưởng cho năm tới?"
+    },
+    {
+     "ref": "cafef:fea1843804",
+     "title": "Hợp nhất 2 sàn giao dịch HoSE và HNX sẽ ra sao?"
+    },
+    {
+     "ref": "cafef:bf70aa839d",
+     "title": "FPT: Tổng giám đốc đề xuất Nhà nước trở thành khách hàng sử dụng chip Việt Nam"
+    },
+    {
+     "ref": "cafef:021c66ef5c",
+     "title": "Sau một năm, Việt Nam có thêm 3 triệu tài khoản chứng khoán nhưng thanh khoản chia 3, tiền đã đi đâu?"
+    },
+    {
+     "ref": "cafef:14cec27392",
+     "title": "Tập đoàn TTC và J-POWER ký kết hợp tác chiến lược, mở ra cơ hội phát triển mới"
+    },
+    {
+     "ref": "cafef:47c338fe13",
+     "title": "Muốn có cơ chế đặc thù, công ty của tỷ phú Nguyễn Thị Phương Thảo báo cáo về tuyến metro 204 ngàn tỷ đồng, chạy xuyên 21 xã, phường"
+    },
+    {
+     "ref": "cafef:1a46b45532",
+     "title": "FPT: Cổ phiếu họ FPT bất ngờ nổi sóng, chủ nhà thuốc Long Châu tăng kịch trần, được kỳ vọng \"tái sinh\" với mức tăng hơn 72%"
+    },
+    {
+     "ref": "cafef:f836a59814",
+     "title": "HQC: Địa ốc Hoàng Quân miễn nhiệm Giám đốc Tài chính"
+    },
+    {
+     "ref": "cafef:0500336e06",
+     "title": "BVH: Tập đoàn Bảo Việt chưa dùng hết 1.950 tỷ đồng vốn huy động từ chào bán cổ phiếu năm 2019"
+    },
+    {
+     "ref": "cafef:93fece3520",
+     "title": "Tiềm lực doanh nghiệp tư nhân đầu tiên của Việt Nam được cấp phép đầu tư cáp quang biển"
+    },
+    {
+     "ref": "cafef:72868a6197",
+     "title": "FPT: Chủ tịch Trương Gia Bình tiếp Đại sứ Mỹ, mở rộng triển vọng hợp tác AI và bán dẫn"
+    },
+    {
+     "ref": "cafef:4ecb8a9511",
+     "title": "Cổ phiếu ngân hàng rẻ nhất 5 năm, cơ hội đầu tư hay cái bẫy định giá?"
+    },
+    {
+     "ref": "cafef:e5e6cf8b38",
+     "title": "FPT, TCB, VCB dẫn đầu danh mục 8 cổ phiếu tháng 12 của MBS với dư địa tăng giá trên 50%"
+    },
+    {
+     "ref": "cafef:4a7cdda7c8",
+     "title": "VND: Công bố tài liệu quan trọng"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:6b3ff78a7a",
+     "title": "HOSE sẽ chia cổ phiếu niêm yết thành hai bảng"
+    },
+    {
+     "ref": "vietstock:0f7e8d4861",
+     "title": "Tuần 30/11-4/12: USD-Index tiếp tục lập đỉnh 21 tháng, giá USD ngân hàng và tự do trái chiều"
+    },
+    {
+     "ref": "vietstock:22f8da29ba",
+     "title": "DMX: Lùi ngày chốt quyền tạm ứng cổ tức hơn 2.500 tỷ đồng"
+    },
+    {
+     "ref": "vietstock:1f7e113695",
+     "title": "Hanwha đề cử Giám đốc Chiến lược vào HĐQT Pinetree"
+    },
+    {
+     "ref": "vietstock:be69e4100a",
+     "title": "VND: Muốn lập công ty con vốn tối thiểu 800 tỷ đồng tại VIFC"
+    },
+    {
+     "ref": "vietstock:206fbb5bce",
+     "title": "TIN: VietCredit có kế hoạch tăng vốn lên gần 1.800 tỷ qua phát hành cổ phiếu thưởng và ESOP"
+    },
+    {
+     "ref": "vietstock:6f031c6663",
+     "title": "Chứng khoán Tuần 30/11-04/12/2026: Thanh khoản ảm đạm"
+    },
+    {
+     "ref": "vietstock:3620e49a30",
+     "title": "AFX: Chốt quyền nhận cổ tức 30%, chuẩn bị huy động 350 tỷ"
+    },
+    {
+     "ref": "vietstock:ee1684eea9",
+     "title": "Một cổ phiếu ngân hàng thỏa thuận gần 1.926 tỷ phiên 04/12, mã khác tăng hơn 51% sau 8 phiên"
+    },
+    {
+     "ref": "vietstock:87a946f23c",
+     "title": "Chủ siêu dự án Vịnh Đầm gần 290ha ở Phú Quốc điều chỉnh quy hoạch, tăng dân số thêm 7.500 người"
+    },
+    {
+     "ref": "vietstock:82a257d846",
+     "title": "ITA: Hợp nhất hai dự án hơn 522ha tại Tây Ninh, dự kiến vận hành vào cuối năm 2029"
+    },
+    {
+     "ref": "vietstock:8a1e36a533",
+     "title": "Vietcap: Dầu khí vào chu kỳ đầu tư mới, nhiệt điện hưởng lợi từ áp lực thiếu điện năm 2027"
+    },
+    {
+     "ref": "vietstock:cdb4fbbced",
+     "title": "Chứng khoán UP khởi động lại thương vụ chào bán riêng lẻ hơn 676 tỷ đồng"
+    },
+    {
+     "ref": "vietstock:54246f1de8",
+     "title": "HVN: Tiếp tục kế hoạch thoái hơn 30% vốn tại doanh nghiệp nhựa hàng không"
+    },
+    {
+     "ref": "vietstock:c784d9efcf",
+     "title": "VRG: Kinh doanh thua lỗ, vẫn lên kế hoạch phát hành cổ phiếu thưởng để tăng vốn lên 320 tỷ đồng"
+    },
+    {
+     "ref": "vietstock:50ef4097c8",
+     "title": "Bamboo Airways dự kiến bay lại từ tháng 12, đặt mục tiêu trả hết nợ lương trước Tết Nguyên đán"
+    },
+    {
+     "ref": "vietstock:065d17e0bd",
+     "title": "SWC: Sowatco tính biến bãi container Suối Tiên thành khu nhà ở 9 ngàn tỷ đồng"
+    },
+    {
+     "ref": "vietstock:1758b66d97",
+     "title": "Bamboo Airways đón Tổng giám đốc mới giữa khó khăn bủa vây"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:be4308060c",
+     "title": "Khơi thông dòng vốn nội, tăng sức bền thị trường chứng khoán"
+    },
+    {
+     "ref": "vneconomy:e8e9bbba5b",
+     "title": "Blog chứng khoán: Phái sinh hút tiền ngắn hạn"
+    },
+    {
+     "ref": "vneconomy:900a75c713",
+     "title": "Chuyên gia SSI: \"Lướt sóng ngắn hạn rủi ro cao, kiên nhẫn ngồi im trong năm qua mới là thành công nhất\""
+    },
+    {
+     "ref": "vneconomy:105527d5d4",
+     "title": "Nhà đầu tư cá nhân vẫn mở 281.000 tài khoản chứng khoán trong tháng 11"
+    },
+    {
+     "ref": "vneconomy:d2c7d4c1d0",
+     "title": "Trước thềm cuộc họp Fed, USD tăng một mạch 6 phiên lên cao nhất 21 tháng"
+    },
+    {
+     "ref": "vneconomy:9984256ca4",
+     "title": "Dự báo lợi nhuận quý 4/2026 của nhóm dệt may giảm mạnh"
+    },
+    {
+     "ref": "vneconomy:0627b4d433",
+     "title": "Chứng khoán Yuanta: Định giá hiện tại chưa phản ánh đúng nền tảng cơ bản của nhiều ngân hàng"
+    },
+    {
+     "ref": "vneconomy:afa91f2d33",
+     "title": "Định giá cổ phiếu điện hấp dẫn, nhiệt điện tiếp tục được huy động cao trong quý 4/2026"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4847a3a930",
+     "title": "NAB: Cùng hệ sinh thái thúc đẩy hợp tác chiến lược Việt-Nhật, phát triển đa lĩnh vực"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:1da868e65c",
+     "title": "TCBS thông báo chào bán trái phiếu ra công chúng (Kỳ 1)"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:59080f7e19",
+     "title": "Những việc doanh nghiệp cần làm ngay khi bổ sung các quy định bắt buộc về công bố thông tin ESG"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:00fb245d22",
+     "title": "Nhìn lại diễn biến nhóm cổ phiếu được các công ty chứng khoán khuyến nghị tuần qua"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:6eb794f6f5",
+     "title": "VN-Index đảo chiều tăng điểm trong phiên cuối tuần 4/12"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:0353a1a832",
+     "title": "Ai bỏ vốn cho 21 dự án APEC Phú Quốc?"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:30f220e2e3",
+     "title": "VIFC hút khách ngân hàng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:5f432f454f",
+     "title": "Ngân hàng Nhà nước bơm ròng 152.200 tỷ đồng: Thị trường chứng khoán liệu có hưởng lợi?"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:d5cec82546",
+     "title": "Chứng khoán tháng 12: Không nên đặt cược vào hiệu ứng cuối năm"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:243affb797",
+     "title": "PVcomBank (PCB) huy động 580 tỷ đồng trái phiếu, chốt lãi suất cố định 9,6%/năm suốt 7 năm"
+    },
+    {
+     "ref": "markettimes:0629e8dfa9",
+     "title": "Tỷ giá USD ngân hàng đồng loạt giảm, DXY vượt mốc 105 điểm"
+    },
+    {
+     "ref": "markettimes:02049b238c",
+     "title": "KLB: Tăng \"bốc đầu\" gần 52% chỉ sau 2 tuần, nhà đầu tư đua nhau \"gom\" hàng"
+    },
+    {
+     "ref": "markettimes:b72e07af76",
+     "title": "Chứng khoán Việt Nam hội tụ nhiều yếu tố tích cực nhưng không tăng: Điều gì đang níu chân thị trường?"
+    },
+    {
+     "ref": "markettimes:bab3b46705",
+     "title": "DCL: 11 phiên trắng bên mua, mất hơn 67% so với đỉnh"
+    },
+    {
+     "ref": "markettimes:03ff38aa57",
+     "title": "El Niño đẩy lợi nhuận ngành điện tăng gấp đôi, cổ phiếu nhiệt điện hưởng lợi ra sao?"
+    },
+    {
+     "ref": "markettimes:9a0ba0c9c6",
+     "title": "Nợ xấu tăng, dự phòng suy giảm: Ngân hàng đối mặt áp lực lớn trong năm 2027"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:b667cf5d83",
+     "title": "Mở rộng, đổi hướng hay thích nghi: Doanh nghiệp chọn nước đi nào?"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:739a8a8f7c",
+     "title": "4 điểm nghẽn khiến doanh nghiệp nhỏ khó ứng dụng AI"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:4f6bfbefe9",
+     "title": "Việt Nam cần làm gì hôm nay để bắt kịp tương lai?"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:f0011d52d8",
+     "title": "Muốn hút vốn dài hạn, Việt Nam cần sản phẩm đầu tư nào?"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:4aad0a6a2c",
+     "title": "Robot Việt giải bài toán khó nhất ở \"sân nhà\" để đi ra thế giới"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:f309b099ce",
+     "title": "Ngành siêu thị Việt đang tối ưu từng mét vuông cửa hàng như thế nào"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:25028ab642",
+     "title": "SpaceX muốn Việt Nam thành trung tâm sản xuất thiết bị Starlink của khu vực và thế giới"
+    },
+    {
+     "ref": "vnbusiness:585fcbd944",
+     "title": "Xuất khẩu cá tra đặt mục tiêu 2,4 tỷ USD, chế biến sâu là chìa khóa"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:e810bb8084",
+     "title": "Lộ trình triển khai 3 tuyến cao tốc có tổng mức đầu tư hơn 162.000 tỷ"
+    },
+    {
+     "ref": "ti-n-phong:834f41e79c",
+     "title": "Dòng tiền trở lại cổ phiếu công nghệ"
+    },
+    {
+     "ref": "ti-n-phong:dbeb093d2a",
+     "title": "Nhiều doanh nghiệp thay kế toán, giám đốc tài chính dịp cuối năm"
+    },
+    {
+     "ref": "ti-n-phong:8f3f06f5cf",
+     "title": "Bộ Xây dựng yêu cầu xác định rõ thời hạn triển khai các hạng mục, dịch vụ tại sân bay Long Thành"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:fa3c288649",
+     "title": "VND: Thông báo lãi suất trái phiếu VND125033"
+    },
+    {
+     "ref": "hose:da6f879dd1",
+     "title": "DIG: Thông báo thay đổi nhân sự"
+    },
+    {
+     "ref": "hose:de566fc354",
+     "title": "LPB: Thông báo thay đổi nhân sự"
+    },
+    {
+     "ref": "hose:72d141dcf1",
+     "title": "YBM: Báo cáo kết quả giao dịch cổ phiếu của Người nội bộ Phan Thế Tùng"
+    },
+    {
+     "ref": "hose:bdf660cd83",
+     "title": "PIT: HĐQT thông qua công ty Pitco cho công ty Sơn Petrolimex vay tiền"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:9588e3032d",
+   "title": "Nvidia hoãn nộp báo cáo lên SEC do phát hiện lỗ hổng kiểm soát nội bộ, giữa bê bối xung đột lợi ích của CEO Jensen Huang",
+   "translated": true,
+   "original_title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+  },
+  {
+   "ref": "tg-marketfeed:1090969",
+   "title": "SemiAnalysis: Hơn 1,5 GW chip Nvidia bị hạn chế xuất khẩu đã chuyển hướng sang Trung Quốc giữa lúc chuỗi cung ứng rối loạn",
+   "translated": true,
+   "original_title": "*SEMIANALYSIS: OVER 1.5 GW OF RESTRICTED NVIDIA CHIPS DIVERTED TO CHINA AMID SUPPLY CHAIN MISMATCHES $NVDA ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090967",
+   "title": "Các nghị sĩ Mỹ công bố bản ghi lời khai kín của CEO Nvidia Jensen Huang hôm 1/12",
+   "translated": true,
+   "original_title": "US LAWMAKERS PUBLISH TRANSCRIPT OF NVIDIA CEO JENSEN HUANG'S CLOSED-DOOR TESTIMONY FROM DECEMBER 1 ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090964",
+   "title": "CEO Nvidia Jensen Huang sẽ ra điều trần trước Ủy ban Tình báo Hạ viện Mỹ ngày 10/12",
+   "translated": true,
+   "original_title": "NVIDIA'S HUANG TO TESTIFY BEFORE US HOUSE INTEL PANEL ON DECEMBER 10: STATEMENT ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090966",
+   "title": "Điều tra Nvidia mở rộng sang vi phạm chính sách của ông Ajay K. Puri, liên quan mối quan hệ với cựu lãnh đạo bán hàng của Super Micro",
+   "translated": true,
+   "original_title": "NVIDIA: PROBE INCLUDES VIOLATIONS OF COMPANY POLICIES BY AJAY K. PURI LINKED TO RELATIONSHIP WITH EX-SALES LEADER AT SUPER MICRO COMPUTER ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090951",
+   "title": "Bitcoin lao dốc gần 12% xuống đáy kể từ đầu 2024, lợi suất trái phiếu hạ nhiệt khi kỳ vọng tăng lãi suất dịu lại, thị trường vẫn dự báo Fed tăng 25 điểm cơ bản tuần tới, dầu Brent quanh 91 USD/thùng",
+   "translated": true,
+   "original_title": "BITCOIN PLUNGED NEARLY 12% TO ITS LOWEST LEVEL SINCE EARLY 2024, WHILE TREASURY YIELDS EASED AS RATE-HIKE EXPECTATIONS MODERATED; HOWEVER, MARKETS STILL PRICED IN A 25-BASIS-POINT FED HIKE NEXT WEEK, WITH BRENT CRUDE AROUND $91 A BARREL. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090984",
+   "title": "Bitcoin xuyên thủng mốc 42.000 USD, khả năng rơi dưới 40.000 USD tăng vọt",
+   "translated": true,
+   "original_title": "JUST IN: ODDS OF BITCOIN FALLING BELOW $40,000 SURGE AS $BTC CRASHES UNDER $42,000 ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:13003ff530",
+   "title": "Bitcoin lao dốc đẩy khoản vay 200 triệu USD của Trump Media vào tầm ngắm",
+   "translated": true,
+   "original_title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus"
+  },
+  {
+   "ref": "tg-marketfeed:1090949",
+   "title": "Chứng khoán Mỹ lao dốc sau số liệu việc làm yếu và lo ngại thương vụ AI: Nasdaq 100 mất 2,6%, S&P 500 giảm 1,5%; việc làm tháng 11 bất ngờ giảm 6.000, Nvidia và Oracle lần lượt mất 7,8% và 9,4%",
+   "translated": true,
+   "original_title": "US STOCKS SLUMPED AS WEAKER EMPLOYMENT DATA AND GROWING AI TRADE CONCERNS HIT SENTIMENT, WITH THE NASDAQ 100 FALLING 2.6% AND THE S&P 500 LOSING 1.5%; NOVEMBER PAYROLLS UNEXPECTEDLY DECLINED BY 6,000, WHILE NVIDIA AND ORACLE DROPPED 7.8% AND 9.4%, RESPECTIVELY. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090977",
+   "title": "Máy bay F-16 rơi gần eo biển Hormuz hôm thứ Sáu, phi công được drone cứu hộ của Mỹ cứu sống",
+   "translated": true,
+   "original_title": "AN F-16 JET FIGHTER CRASHED NEAR THE STRAIT OF HORMUZ ON FRIDAY: PILOT RESCUED BY US DRONE BOAT - WSJ ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090973",
+   "title": "Liên minh do Saudi Arabia dẫn đầu đánh chặn và phá hủy tên lửa đạn đạo do Houthi Yemen bắn về phía vùng Riyadh",
+   "translated": true,
+   "original_title": "SAUDI-LED COALITION: BALLISTIC MISSILE LAUNCHED BY YEMEN'S HOUTHIS TOWARD RIYADH REGION INTERCEPTED AND DESTROYED ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090990",
+   "title": "Trump về Iran: Chiến tranh sẽ kết thúc trước khi nhiệm kỳ hai của ông khép lại",
+   "translated": true,
+   "original_title": "*TRUMP ON IRAN: WAR WILL END BEFORE END OF SECOND TERM ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:9ff82ee3ae",
+   "title": "Trump thất bại trong việc bán tàu chở dầu bị tịch thu, đòn giáng vào chiến dịch trừng phạt",
+   "translated": true,
+   "original_title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow"
+  },
+  {
+   "ref": "tg-marketfeed:1090944",
+   "title": "Lãnh đạo Exxon Mobil thị sát dự án dầu nặng trọng điểm tại Venezuela, nơi CNPC của Trung Quốc có cổ phần",
+   "translated": true,
+   "original_title": "EXXON MOBIL EXECUTIVES INSPECTED KEY HEAVY OIL PROJECT IN VENEZUELA IN WHICH CHINA'S CNPC HAS A STAKE - SOURCES ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:417475",
+   "title": "Samsung được cho là sắp chi 15 tỷ USD mua nhà sản xuất thiết bị làm mát trung tâm dữ liệu Modexus Solutions (Mỹ)",
+   "translated": false,
+   "original_title": "▫️ Samsung được cho là định chi 15 tỷ USD mua nhà sản xuất thiết bị làm mát trung tâm dữ liệu Mỹ Theo các nguồn tin thân cận, Samsung Electronics đang đàm phán sâu về việc mua lại bằng tiền mặt nhà sản xuất hệ thống làm mát trung tâm dữ liệu Modexus Solutions của Mỹ với giá khoảng 15 tỷ USD, thương vụ có thể được công bố sớm nhất vào tuần tới. Mảng kinh doanh tăng trưởng nhanh nhất của Modexus là ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1090982",
+   "title": "Payward, công ty mẹ của Kraken, vượt rào cản quan trọng để trở thành ngân hàng ủy thác tiền số tại Mỹ",
+   "translated": true,
+   "original_title": "KRAKEN PARENT PAYWARD CLEARS KEY HURDLE TO BECOME U.S. CRYPTO TRUST BANK ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:f577624e28",
+   "title": "Các quỹ đầu cơ tăng đặt cược giá dầu tăng với tốc độ nhanh nhất trong 4 tháng",
+   "translated": true,
+   "original_title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months"
+  },
+  {
+   "ref": "bloomberg:40904de6c7",
+   "title": "Thị trường lao động mạnh hơn giúp nhiệm vụ của Ngân hàng trung ương Canada (BOC) dễ dàng hơn",
+   "translated": true,
+   "original_title": "Higher Employment Makes the BOC’s Job Easier: Canada Daily",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/higher-employment-makes-the-boc-s-job-easier-canada-daily"
+  },
+  {
+   "ref": "bloomberg:f7ad78ac5b",
+   "title": "Wall Street khởi động giao dịch qua đêm: Điều gì thay đổi và rủi ro nào đang chờ đợi",
+   "translated": true,
+   "original_title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
+   "link": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:9d16a90ef3",
+   "title": "Từ Dalio đến Gates, giới kinh doanh gửi lời thương tiếc đến Warren Buffett",
+   "translated": false,
+   "original_title": "Từ Dalio đến Gates, giới kinh doanh gửi lời thương tiếc đến Warren Buffett",
+   "link": "https://bbw.vn/tu-dalio-den-gates-gioi-kinh-doanh-gui-loi-thuong-tiec-den-warren-buffett-61962.html"
+  }
+ ],
+ "content_sha": "854403e7f5f6d332956693e1fe163472df6599a765d88fcf8fde2f70b1c3810d"
+}
