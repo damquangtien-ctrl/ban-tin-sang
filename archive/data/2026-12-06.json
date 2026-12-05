@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-06",
+ "dividends": [],
+ "edition": "sunday",
+ "highlights": [
+  {
+   "source": "Market News Feed",
+   "text": "Thị trường tiền số lao dốc, hơn 9 tỷ USD bị thanh lý trong tuần qua, Bitcoin giảm gần 10%"
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Fed và Ngân hàng Trung ương Canada dự kiến khởi động vòng tăng lãi suất cuối năm"
+  },
+  {
+   "source": "VN Wall Street",
+   "text": "Anthropic và OpenAI công bố phát hiện lỗ hổng mật mã bảo vệ Internet khi thử nghiệm mô hình AI chưa phát hành"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Vệ binh Cách mạng Iran: 5 tàu chở dầu phát nổ sau khi vận chuyển dầu trái phép gần eo biển Hormuz"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Công ty của Michael Saylor lỗ chưa thực hiện 28,6 tỷ USD từ Bitcoin, quỹ của Tom Lee lỗ 12,4 tỷ USD từ Ethereum"
+  }
+ ],
+ "legal": [],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+9,81 (+0,59%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.659,55"
+   },
+   {
+    "change": "+0,83 (+0,37%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "225,67"
+   },
+   {
+    "change": "421 triệu cổ phiếu",
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~9.100 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng 164,76 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "152,2 – 154,2 triệu/lượng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "Mua CK 25.900 · Bán 26.280"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ giảm điểm trong phiên giao dịch gần nhất, với S&P 500 mất 1,47%, Dow Jones giảm 0,77% và Nasdaq giảm 2,37%; giá dầu WTI và Brent cùng giảm hơn 1,4%, vàng thế giới tăng nhẹ 0,33% trong khi Bitcoin giảm gần 6% giữa làn sóng bán tháo trên thị trường tiền số. Tại thị trường trong nước, VN-Index đảo chiều tăng 9,81 điểm (+0,59%) lên 1.659,55 điểm trong phiên cuối tuần 4/12, HNX-Index tăng 0,83 điểm (+0,37%) lên 225,67 điểm, thanh khoản HOSE đạt khoảng 9.100 tỷ đồng và khối ngoại mua ròng hơn 164 tỷ đồng. Giá vàng SJC niêm yết quanh 152,2 – 154,2 triệu đồng/lượng, tỷ giá USD/VND tại Vietcombank ở mức mua chuyển khoản 25.900 đồng, bán ra 26.280 đồng.",
+  "tiles": [
+   {
+    "change_pct": -1.47,
+    "label": "S&P 500",
+    "value": "7.297,1"
+   },
+   {
+    "change_pct": -0.77,
+    "label": "Dow Jones",
+    "value": "50.760,8"
+   },
+   {
+    "change_pct": -2.37,
+    "label": "Nasdaq",
+    "value": "24.186,8"
+   },
+   {
+    "change_pct": -1.43,
+    "label": "Dầu WTI",
+    "value": "83,2 USD"
+   },
+   {
+    "change_pct": -1.41,
+    "label": "Dầu Brent",
+    "value": "91,6 USD"
+   },
+   {
+    "change_pct": 0.33,
+    "label": "Vàng thế giới",
+    "value": "3.783 USD"
+   },
+   {
+    "change_pct": -5.97,
+    "label": "Bitcoin",
+    "value": "42.650 USD"
+   },
+   {
+    "change_pct": -0.09,
+    "label": "DXY",
+    "value": "104,94"
+   }
+  ]
+ },
+ "vietnam": [],
+ "world": [
+  {
+   "ref": "bloomberg:e404825e18",
+   "title": "Fed và Ngân hàng Trung ương Canada mở màn vòng tăng lãi suất cuối năm",
+   "translated": true,
+   "original_title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes"
+  },
+  {
+   "ref": "bloomberg:f220c9a179",
+   "title": "Big Tech giảm tốc vay nợ, giúp nhà đầu tư trái phiếu Mỹ nhẹ nhõm",
+   "translated": true,
+   "original_title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly"
+  },
+  {
+   "ref": "bloomberg:5f0511a530",
+   "title": "Các ví Bitcoin kỳ cựu dịch chuyển 1,2 tỷ USD, gây chấn động thị trường crypto",
+   "translated": true,
+   "original_title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market"
+  },
+  {
+   "ref": "tg-marketfeed:1091304",
+   "title": "Vệ binh Cách mạng Iran: 5 tàu chở dầu phát nổ sau khi vận chuyển dầu trái phép gần eo biển Hormuz",
+   "translated": true,
+   "original_title": "IRAN'S REVOLUTIONARY GUARDS: FIVE TANKERS EXPLODE AFTER ILLICIT OIL TRANSFERS VIA UNAUTHORIZED ROUTES NEAR STRAIT OF HORMUZ - MEHR ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1091303",
+   "title": "Các ETF Bitcoin giao ngay bị rút vốn ròng hơn 1,25 tỷ USD trong 48 giờ qua",
+   "translated": true,
+   "original_title": "JUST IN: SPOT BITCOIN ETFS RECORD OVER $1,250,000,000 WORTH OF NET $BTC OUTFLOWS IN THE PAST 48 HOURS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1091311",
+   "title": "Hơn 9 tỷ USD bị thanh lý khỏi thị trường tiền số trong tuần qua",
+   "translated": true,
+   "original_title": "JUST IN: OVER $9,000,000,000 LIQUIDATED FROM THE CRYPTO MARKET THIS WEEK. LONGS: $6.9 BILLION SHORTS: $2.2 BILLION ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1091259",
+   "title": "Công ty của Michael Saylor lỗ chưa thực hiện 28,6 tỷ USD từ Bitcoin, quỹ của Tom Lee lỗ 12,4 tỷ USD từ Ethereum",
+   "translated": true,
+   "original_title": "JUST IN: MICHAEL SAYLOR'S 'STRATEGY' CURRENTLY HAS A $28,600,000,000 UNREALIZED LOSS ON ITS BITCOIN INVESTMENT. TOM LEE'S 'BITMINE' CURRENTLY HAS A $12,400,000,000 UNREALIZED LOSS ON ITS ETH INVESTMENT. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1091268",
+   "title": "Thị trường tiền số tiếp tục lao dốc sau cảnh báo của NSA về rủi ro máy tính lượng tử với mật mã",
+   "translated": true,
+   "original_title": "JUST IN: CRYPTO CONTINUES TO DUMP FOLLOWING NSA WARNING ON QUANTUM COMPUTING RISKS TO CRYPTOGRAPHY. $ETH FALLS UNDER $1,285 $XRP FALLS UNDER $0.72 $BNB FALLS UNDER $415 $SOL FALLS UNDER $55 YESTERDAY, THE CRYPTOCURRENCY MARKET RECORDED ITS FIFTH-LARGEST SINGLE-DAY LIQUIDATION EVENT IN HISTORY, WITH $3,650,000,000 IN LEVERAGED POSITIONS LIQUIDATED WITHIN 24 HOURS. THE TOTAL CRYPTO MARKET CAP HAS AL",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1091267",
+   "title": "Tin tặc liên quan Trung Quốc bị cáo buộc dùng AI xâm nhập các mạng chính phủ Mỹ",
+   "translated": true,
+   "original_title": "CHINA-LINKED HACKERS REPORTEDLY USE AI TO BREACH U.S. GOVERNMENT NETWORKS HACKERS SUSPECTED OF TIES TO CHINA USED ADVANCED AI TOOLS TO BREACH SEVERAL U.S. GOVERNMENT AGENCIES, INCLUDING SENSITIVE CIA AND FBI NETWORKS, ACCORDING TO THE NEW YORK TIMES, CITING U.S. OFFICIALS. THE ATTACKS REPORTEDLY INVOLVED ARTEX, AN AI-POWERED HACKING TOOL CAPABLE OF AUTOMATING CYBERATTACKS AGAINST MULTIPLE TARGETS.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1091266",
+   "title": "Iran hạn chế rút tiền tại 8 sàn giao dịch tiền số khi đồng rial tiếp tục mất giá",
+   "translated": true,
+   "original_title": "JUST IN: 🇮🇷 IRAN RESTRICTS BANK WITHDRAWALS AT EIGHT CRYPTO EXCHANGES AS THE IRANIAN RIAL CONTINUES TO LOSE VALUE AGAINST THE US DOLLAR. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1091256",
+   "title": "Truyền hình Al Masirah của Houthi: Saudi Arabia tấn công cơ sở dầu khí ở Sanaa, Yemen",
+   "translated": true,
+   "original_title": "YEMEN'S HOUTHI-RUN AL MASIRAH TV: SAUDI ARABIA STRIKES OIL FIRM IN SANAA ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:417525",
+   "title": "Anthropic và OpenAI tuyên bố phát hiện một số điểm yếu kỹ thuật mật mã khi thử nghiệm mô hình chưa phát hành",
+   "translated": false,
+   "original_title": "🔴 Anthropic và OpenAI tuyên bố: Phát hiện một số điểm yếu kỹ thuật mật mã khi thử nghiệm mô hình chưa phát hành Anthropic và OpenAI vừa ra tuyên bố chung về những tiến triển gần đây trong lĩnh vực mật mã. Theo Anthropic, trong vài tháng qua, các nhà nghiên cứu của hai công ty khi thử nghiệm những mô hình chưa phát hành đã lần lượt phát hiện một số điểm yếu trong các kỹ thuật mật mã dùng để bảo vệ ",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:417524",
+   "title": "Musk: SpaceX ghi nhận giá thuê các cụm GPU quy mô lớn, kết nối mạng chất lượng cao tăng đáng kể",
+   "translated": false,
+   "original_title": "▫️ Musk cho biết SpaceX phát hiện giá thuê các cụm GPU quy mô lớn được trang bị kết nối mạng chất lượng cao đã tăng đáng kể.",
+   "link": null
+  }
+ ],
+ "content_sha": "290cc4149411539d115900673ea1d71b146b8ec52c47208fb6302ca433b4fe03"
+}
