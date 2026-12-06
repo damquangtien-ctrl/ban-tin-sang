@@ -1,0 +1,37 @@
+
+########## CHAY LUC 2026-12-07 06:45:38 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-07, ban daily)
+   the gioi 17 tin · Viet Nam 54 tin / 7 bao · phap ly 8 tin · chot quyen 4 ma
+   CANH BAO [C9] world[15]: tin lấy từ nguồn trong nước 'Vietstock'
+   CANH BAO [C9] world[16]: tin lấy từ nguồn trong nước 'Tin nhanh Chứng khoán'
+   THAT BAI: 1 loi
+      [C4] world[15]: URL không hợp lệ 'http://vietstock.vn/2026/12/iraq-xac-nhan-phat-hien-mo-dau-t' (nguồn web phải https)
+DUNG: kiem dinh that bai (exit 20)
+
+########## CHAY LUC 2026-12-07 06:46:02 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-07, ban daily)
+   the gioi 15 tin · Viet Nam 56 tin / 7 bao · phap ly 8 tin · chot quyen 4 ma
+   DAT: khong loi, 0 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-07 · the gioi 15 · Viet Nam 56 · phap ly 8
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-07.html
+
+=== 3/5 XUAT BAN ===
+Trang da phuc vu dung noi dung moi (lan kiem 3/6)
+Da xuat ban 2026-12-07: commit b4b6741e6bdb · sha noi dung 2554d4f192411238
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 07/12 | content_sha 787ae7b4c456 | commit b4b6741e6bdb
+   telegram user/928f6fc4179d OK message_id=339
+   zalo     user/593dd2adbb87 OK message_id=0e5caa32da40f819a156
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-07.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-07 06:46:38 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===
