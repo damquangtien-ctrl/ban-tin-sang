@@ -1,0 +1,37 @@
+
+########## CHAY LUC 2026-12-10 06:49:28 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-10, ban daily)
+   the gioi 17 tin · Viet Nam 47 tin / 9 bao · phap ly 8 tin · chot quyen 0 ma
+   CANH BAO [C7] vietnam[8].items[0] và vietnam[8].items[2] có thể trùng sự kiện (giống 63%)
+   THAT BAI: 1 loi
+      [C9] legal: khối 'Tiền Phong' phải đứng trước 'Google News Pháp lý' theo thứ tự báo phổ biến
+DUNG: kiem dinh that bai (exit 20)
+
+########## CHAY LUC 2026-12-10 06:50:01 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-10, ban daily)
+   the gioi 17 tin · Viet Nam 47 tin / 9 bao · phap ly 8 tin · chot quyen 0 ma
+   CANH BAO [C7] vietnam[8].items[0] và vietnam[8].items[2] có thể trùng sự kiện (giống 63%)
+   DAT: khong loi, 1 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-10 · the gioi 17 · Viet Nam 47 · phap ly 8
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-10.html
+
+=== 3/5 XUAT BAN ===
+Trang da phuc vu dung noi dung moi (lan kiem 3/6)
+Da xuat ban 2026-12-10: commit fbf1e04ee465 · sha noi dung 769b503f764a3877
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 10/12 | content_sha b5f1c97ea498 | commit fbf1e04ee465
+   telegram user/928f6fc4179d OK message_id=342
+   zalo     user/593dd2adbb87 OK message_id=b282a26aeff6cbaf92e0
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-10.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-10 06:50:37 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===
