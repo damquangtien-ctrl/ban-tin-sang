@@ -1,0 +1,526 @@
+{
+ "date": "2026-12-10",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Fed tăng lãi suất, báo hiệu sẽ còn thêm các lần tăng tiếp theo trong năm 2027"
+  },
+  {
+   "source": "VnEconomy",
+   "text": "Việt Nam hoàn tất đàm phán thương mại với Mỹ, khối ngoại mua ròng mạnh tay trở lại"
+  },
+  {
+   "source": "VnEconomy",
+   "text": "Chuyển toàn bộ cổ phiếu niêm yết trên HNX sang giao dịch tại HoSE"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Nvidia cắt lương CEO Jensen Huang xuống còn 1 USD/năm sau bê bối vi phạm quy tắc ứng xử"
+  },
+  {
+   "source": "MarketTimes",
+   "text": "Moody's nâng xếp hạng tín nhiệm BIDV lên nhóm cao nhất Việt Nam"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:f38c5b87de",
+     "title": "Chứng khoán ACB (ACBS) bị xử phạt 217,5 triệu đồng, buộc hoàn tiền nhà đầu tư do sai phạm chào bán chứng quyền"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:08a28adcb2",
+     "title": "Một doanh nghiệp nhựa bị yêu cầu trả tiền cho nhà đầu tư do dùng vốn sai phương án huy động"
+    },
+    {
+     "ref": "vietstock:b935a23bc2",
+     "title": "ACV: Kiện Bamboo Airways, đòi khoản công nợ gần 3.000 tỷ đồng"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:0871364c1f",
+     "title": "Công ty do đại gia Đỗ Thành Nhân làm chủ tịch bị kê biên loạt tài sản"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:a0b0c5ca58",
+     "title": "Những dự án sa lầy của BMC trên \"đất vàng\" Nghệ An, Hà Tĩnh"
+    },
+    {
+     "ref": "vnexpress:12bd7ba544",
+     "title": "Luật sư đề nghị truy tìm hàng nghìn tỷ đồng, tăng án với 3 em của Shark Thủy"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:3433c58e49",
+     "title": "Những vi phạm khiến Nhựa Việt Thành bị xử phạt 417,5 triệu đồng"
+    },
+    {
+     "ref": "google-news-ph-p-l:c7ea753af6",
+     "title": "Bia - Nước giải khát Sài Gòn - Tây Đô bị xử phạt về thuế và hóa đơn, kinh doanh chuyển từ lãi sang lỗ"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-6,57 (-0,37%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.747,17"
+   },
+   {
+    "change": "-1,54",
+    "direction": "down",
+    "label": "HNX-Index",
+    "value": "257,14"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~29.526 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~2.455 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "26.140"
+   }
+  ],
+  "summary": "Thị trường Mỹ đêm qua: Fed tăng lãi suất và báo hiệu sẽ còn thêm các lần tăng tiếp theo, hợp đồng tương lai chứng khoán Mỹ tăng nhẹ với sự hỗ trợ từ Nvidia và Broadcom (S&P 500 +0,01%, Dow Jones -0,01%, Nasdaq +0,16%). Vàng thế giới tăng mạnh 1,51% lên 3.855 USD/ounce, Bitcoin tăng 6,33% lên 50.290 USD, trong khi dầu Brent giảm 2,89% và chỉ số DXY giảm 0,15%. Tại Việt Nam, phiên gần nhất VN-Index giảm 6,57 điểm (-0,37%) xuống 1.747,17 điểm, dứt mạch tăng trước đó; HNX-Index giảm 1,54 điểm xuống 257,14 điểm. Thanh khoản HOSE đạt khoảng 29.526 tỷ đồng, khối ngoại bán ròng khoảng 2.455 tỷ đồng, là phiên bán ròng thứ hai liên tiếp.",
+  "tiles": [
+   {
+    "change_pct": 0.01,
+    "label": "S&P 500",
+    "value": "7.258,1"
+   },
+   {
+    "change_pct": -0.01,
+    "label": "Dow Jones",
+    "value": "50.735,2"
+   },
+   {
+    "change_pct": 0.16,
+    "label": "Nasdaq",
+    "value": "24.063,4"
+   },
+   {
+    "change_pct": 0.01,
+    "label": "Dầu WTI",
+    "value": "82,3 USD"
+   },
+   {
+    "change_pct": -2.89,
+    "label": "Dầu Brent",
+    "value": "88,1 USD"
+   },
+   {
+    "change_pct": 1.51,
+    "label": "Vàng thế giới",
+    "value": "3.855 USD"
+   },
+   {
+    "change_pct": 6.33,
+    "label": "Bitcoin",
+    "value": "50.290 USD"
+   },
+   {
+    "change_pct": -0.15,
+    "label": "DXY",
+    "value": "104,58"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:da282b92b6",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng"
+    },
+    {
+     "ref": "cafef:7fd72440f3",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế"
+    },
+    {
+     "ref": "cafef:ce74208733",
+     "title": "Giật mình với lượng tiền khối ngoại bán ròng trên chứng khoán Việt Nam, gần bằng 4 quốc gia châu Á cộng lại"
+    },
+    {
+     "ref": "cafef:3c1b1c1d0d",
+     "title": "Hai \"cá mập\" ngoại quy mô hơn 800 triệu USD sẽ săn lùng cổ phiếu nào trong kỳ cơ cấu quý 4?"
+    },
+    {
+     "ref": "cafef:d3b22b14c2",
+     "title": "VN-Index bật tăng từ đáy, SSI gọi tên 11 cổ phiếu có cơ hội đón \"sóng hồi\""
+    },
+    {
+     "ref": "cafef:f496126169",
+     "title": "TTF: Gỗ Trường Thành bất ngờ hủy đại hội cổ đông, vốn chủ sở hữu chỉ còn 20 tỷ đồng"
+    },
+    {
+     "ref": "cafef:1f58a4f403",
+     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%"
+    },
+    {
+     "ref": "cafef:e626ac0852",
+     "title": "FPT Telecom International trở thành đại lý ủy quyền của Starlink"
+    },
+    {
+     "ref": "cafef:f80c4b7716",
+     "title": "AAA: Nhựa An Phát Xanh bị truy thu hơn 2 tỷ đồng tiền thuế, phạt và tiền chậm nộp"
+    },
+    {
+     "ref": "cafef:998fb05b18",
+     "title": "NTP: Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:18aed3c014",
+     "title": "Chủ động các giải pháp cung ứng LNG phát điện tăng cao năm 2027"
+    },
+    {
+     "ref": "vietstock:e934a8fa88",
+     "title": "Nợ toàn cầu đạt mức cao kỷ lục trong quý 3 của năm 2026"
+    },
+    {
+     "ref": "vietstock:77c1c54dd4",
+     "title": "KHG: Khải Hoàn Land góp 1.300 tỷ hợp tác phát triển khu đô thị 10.000 sản phẩm tại Lâm Đồng"
+    },
+    {
+     "ref": "vietstock:5e612c8df9",
+     "title": "TCI: Sắp huy động 578 tỷ đồng, phần lớn vốn dành cho vay margin"
+    },
+    {
+     "ref": "vietstock:7f3c3c183a",
+     "title": "VIB: Thỏa thuận đột biến hơn 101 triệu cổ phiếu; KLB tăng trần 5 phiên liên tiếp"
+    },
+    {
+     "ref": "vietstock:ced16ce25a",
+     "title": "TYA: Đặt mục tiêu lãi sau thuế gần 100 tỷ đồng năm 2027"
+    },
+    {
+     "ref": "vietstock:e89a22f95c",
+     "title": "TH1: Rút khỏi 3 doanh nghiệp bất động sản, mở rộng thu mua nông sản"
+    },
+    {
+     "ref": "vietstock:ba1a961f3f",
+     "title": "HDB: HDBank chuyển trụ sở chính sang Tòa tháp Trung tâm Tài chính Quốc tế Sài Gòn Marina"
+    },
+    {
+     "ref": "vietstock:33982cdb3d",
+     "title": "HAP: Bị HOSE nhắc nhở vì chậm công bố thông tin giao dịch với lãnh đạo"
+    },
+    {
+     "ref": "vietstock:ef6a1852fa",
+     "title": "G36: Muốn nâng vốn đầu tư dự án 6-8 Chùa Bộc lên hơn 5.000 tỷ đồng, vượt tổng tài sản"
+    },
+    {
+     "ref": "vietstock:1ea1da7773",
+     "title": "Cuộc đua EPS: Doanh nghiệp nào bứt phá, ai đang hụt hơi?"
+    },
+    {
+     "ref": "vietstock:35cc6f5a0d",
+     "title": "KBC: Nhóm quỹ PVIAM tiếp tục giảm sở hữu"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:3923951bfe",
+     "title": "Khối ngoại mua ròng mạnh tay hơn khi có thông tin Việt Nam hoàn tất đàm phán thương mại với Mỹ"
+    },
+    {
+     "ref": "vneconomy:a159fe2e40",
+     "title": "Chứng khoán năm 2027: Mục tiêu VN-Index 1900 điểm?"
+    },
+    {
+     "ref": "vneconomy:975e959644",
+     "title": "Ước tính khoảng 1,27 triệu tỷ đồng gốc và lãi trái phiếu phải trả giai đoạn 2027-2030"
+    },
+    {
+     "ref": "vneconomy:cc21d160ca",
+     "title": "Các ETF rút ròng 9.600 tỷ đồng từ đầu năm 2026"
+    },
+    {
+     "ref": "vneconomy:c2e7ffda60",
+     "title": "Chuyển toàn bộ cổ phiếu niêm yết trên HNX sang sàn HoSE tác động lên thị trường thế nào?"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:fb35d0e253",
+     "title": "Dòng tiền nhàn rỗi đổi hướng: Người dân rút khỏi tài khoản thanh toán, đổ xô gửi tiết kiệm có kỳ hạn"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:442bd56a52",
+     "title": "CII: Sắp huy động tối đa 500 tỷ đồng trái phiếu với lãi suất 12%/năm"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e824fb5bd4",
+     "title": "VCB: Vietcombank và KN Holdings ký kết thỏa thuận hợp tác toàn diện"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:c16454ad0f",
+     "title": "VinaCapital hợp tác cùng Chứng khoán ACB (ACBS) phân phối chứng chỉ quỹ mở"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:d30c0e5689",
+     "title": "VRG: Lỗ gần 9,4 tỷ đồng sau 9 tháng, đang chuẩn bị chia cổ phiếu thưởng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:f91862d2de",
+     "title": "Chứng khoán 2027: Động lực mới từ làn sóng IPO"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:83e401d3f7",
+     "title": "Danh sách 131 cổ phiếu dự kiến vào bảng Prime của HOSE"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:6640ea29cb",
+     "title": "Saigon Ratings: Nợ phải trả của Tandoland gấp hơn 5 lần vốn chủ sở hữu, hồ sơ tài chính rủi ro rất cao"
+    },
+    {
+     "ref": "markettimes:842eaaffed",
+     "title": "PVD: PV Drilling sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới"
+    },
+    {
+     "ref": "markettimes:ddaf027188",
+     "title": "Tăng trưởng GDP năm 2026 dự kiến lập kỷ lục, kinh tế Việt Nam được các tổ chức quốc tế dự báo ra sao trong những năm tới?"
+    },
+    {
+     "ref": "markettimes:f53197abdd",
+     "title": "BID: Moody's nâng xếp hạng tín nhiệm BIDV lên nhóm cao nhất Việt Nam"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:c98ea0e2c0",
+     "title": "Việt Nam không cần tạo ra một Nvidia thứ hai"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:3a729db63a",
+     "title": "EU gọi đích danh gạo thơm Việt Nam trong hệ thống chứng từ điện tử mới"
+    },
+    {
+     "ref": "vnbusiness:7682bb0d6e",
+     "title": "BID: Lợi nhuận tăng 39,3%, vẫn chịu sức ép từ nợ xấu"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:ec510179c7",
+     "title": "18 tỷ USD kiều hối về Việt Nam, tiền gửi ngân hàng hay đầu tư gì?"
+    },
+    {
+     "ref": "ti-n-phong:d1d319c406",
+     "title": "ADB nâng dự báo tăng trưởng kinh tế Việt Nam"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:d18808d788",
+     "title": "TCB: Báo cáo kết quả giao dịch cổ phiếu của người có liên quan đến người nội bộ Đặng Ngọc Cảnh"
+    },
+    {
+     "ref": "hose:2a2740c2eb",
+     "title": "NO1: Đơn từ nhiệm Thành viên HĐQT - ông Phạm Đình Thoan"
+    },
+    {
+     "ref": "hose:669b29659b",
+     "title": "CKG: Báo cáo kết quả giao dịch cổ phiếu của người có liên quan đến người nội bộ Trần Quang Vũ"
+    },
+    {
+     "ref": "hose:0861498a2e",
+     "title": "NAF: Nghị quyết HĐQT số 10 ngày 08/12/2026"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "tg-dubaotiente:110519",
+   "title": "Goldman Sachs dự báo Fed chỉ tăng lãi suất nhẹ, lợi suất trái phiếu Mỹ kỳ hạn 10 năm giảm về 4,6% vào cuối 2027",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Goldman Sachs dự báo Fed chỉ tăng lãi suất nhẹ, lợi suất trái phiếu Mỹ 10 năm giảm về 4.6% vào cuối 2027 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/goldman-sachs-du-bao-fed-chi-tang-lai-suat-nhe-loi-suat-trai-phieu-my-10-nam-giam-ve-4-6-cuoi-2027-115204.html",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:418430",
+   "title": "SPDR Gold Trust - quỹ ETF vàng lớn nhất thế giới - tăng nắm giữ thêm 1,424 tấn, lên 1.034,433 tấn",
+   "translated": false,
+   "original_title": "🔴 Quỹ ETF vàng lớn nhất thế giới SPDR Gold Trust cho biết lượng nắm giữ đã tăng 1,424 tấn so với ngày trước đó, lên mức 1.034,433 tấn.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1094022",
+   "title": "Doanh số nhà ở Mỹ giảm xuống mức thấp nhất kể từ năm 2010",
+   "translated": true,
+   "original_title": "JUST IN: 🇺🇸 US HOME SALES FALL TO LOWEST LEVEL SINCE 2010. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:418428",
+   "title": "Hạ viện Mỹ thông qua dự luật cấm Tổng thống, Phó Tổng thống, nghị sĩ và thẩm phán Tối cao Pháp viện giao dịch cổ phiếu cá nhân, với 296 phiếu thuận",
+   "translated": false,
+   "original_title": "🔴 Hạ viện Mỹ thông qua dự luật cấm tổng thống và nghị sĩ giao dịch cổ phiếu Hạ viện Mỹ đã thông qua dự luật do nghị sĩ Brian Steil đề xuất nhằm cấm các nghị sĩ, tổng thống, phó tổng thống và thẩm phán Tối cao Pháp viện Mỹ giao dịch cổ phiếu, với 296 phiếu thuận và 126 phiếu chống, trong đó hơn 80 nghị sĩ đảng Dân chủ bỏ phiếu thuận. Dự luật sẽ được chuyển sang Thượng viện xem xét, nhưng khả năng t",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:7be23cdcec",
+   "title": "Hợp đồng tương lai chứng khoán Mỹ tăng sau khi Fed nâng lãi suất, cổ phiếu Nvidia khởi sắc",
+   "translated": true,
+   "original_title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "tg-marketfeed:1094021",
+   "title": "Hợp đồng tương lai S&P 500 tăng 0,4%, Nasdaq tăng 0,6% sau khi Nvidia và Broadcom tăng giá ngoài giờ",
+   "translated": true,
+   "original_title": "S&P 500 FUTURES GAIN 0.4% AND NASDAQ FUTURES RISE 0.6% AS NVIDIA AND BROADCOM RISE AFTER THE BELL. ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:7d184232a1",
+   "title": "Trung Quốc chứng kiến làn sóng bán tháo trái phiếu tín dụng lớn nhất nhiều năm, dấy lên lo ngại lây lan",
+   "translated": true,
+   "original_title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears"
+  },
+  {
+   "ref": "tg-vnwallstreet:418423",
+   "title": "CFO Broadcom: doanh thu mảng bán dẫn quý đầu năm tới dự kiến khoảng 30,1 tỷ USD, biên lợi nhuận gộp khoảng 71%, chi tiêu vốn 1,4 tỷ USD",
+   "translated": false,
+   "original_title": "Giám đốc tài chính (CFO) của Broadcom (AVGO.O) cho biết dự kiến doanh thu mảng bán dẫn trong quý đầu tiên năm tới vào khoảng 30,1 tỷ USD. Biên lợi nhuận gộp hợp nhất dự kiến khoảng 71%. Chi tiêu vốn dự kiến đạt 1,4 tỷ USD, chủ yếu để mở rộng năng lực sản xuất bán dẫn.",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:ace5cacf48",
+   "title": "Fed tăng lãi suất, báo hiệu sẽ còn thêm các lần tăng tiếp theo",
+   "translated": true,
+   "original_title": "Fed Raises Interest Rates, Signals More Hikes on the Way",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-raises-interest-rates-signals-more-hikes-on-the-way-video"
+  },
+  {
+   "ref": "tg-dubaotiente:110518",
+   "title": "Chi tiết báo cáo 10-Q của Nvidia: lô hàng H200 sang Trung Quốc ít ỏi do chịu thuế 25%, phát sinh chi phí 0,4 tỷ USD",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Chi tiết báo cáo 10-Q của Nvidia: lô hàng H200 sang Trung Quốc ít ỏi, chịu thuế 25% và khoản chi phí 0.4 tỷ USD Chi tiết xem tại: https://dubaotiente.net/tieu-diem/chi-tiet-bao-cao-10-q-nvidia-h200-trung-quoc-thue-25-chi-phi-0-4-ty-usd-115203.html",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1094008",
+   "title": "Nvidia cắt lương CEO Jensen Huang xuống còn 1 USD/năm đến hết tài khóa 2028 sau bê bối vi phạm quy tắc ứng xử",
+   "translated": true,
+   "original_title": "JUST IN: NVIDIA $NVDA LOWERS CEO JENSEN HUANG'S SALARY TO $1 ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:418420",
+   "title": "CEO Broadcom: doanh thu mảng AI dự kiến đạt 125 tỷ USD trong năm tài chính 2027",
+   "translated": false,
+   "original_title": "▫️ CEO của Broadcom (mã AVGO.O) cho biết dự kiến doanh thu mảng AI sẽ đạt 125 tỷ USD trong năm tài chính 2027.",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110517",
+   "title": "Toàn bộ 70 nhà kinh tế dự báo BOJ tăng lãi suất trong tháng 12, nhưng thành viên ôn hòa có thể làm chậm lộ trình 2027",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Toàn bộ 70 nhà kinh tế dự báo BOJ tăng lãi suất trong tháng 12, nhưng thành viên ôn hòa có thể làm chậm lộ trình 2027 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/toan-bo-70-nha-kinh-te-du-bao-boj-tang-lai-suat-thang-12-115202.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110516",
+   "title": "Báo cáo 10-Q của Nvidia chứa ba cảnh báo, cổ phiếu vẫn tăng sau giờ giao dịch",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Báo cáo 10-Q của Nvidia chứa ba cảnh báo, cổ phiếu vẫn tăng sau giờ giao dịch Chi tiết xem tại: https://dubaotiente.net/tieu-diem/bao-cao-10-q-cua-nvidia-chua-ba-canh-bao-co-phieu-van-tang-sau-gio-giao-dich-115201.html",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:efb202caea",
+   "title": "Giải mã biểu đồ dự báo lãi suất (dot plot) của Fed cho năm 2027",
+   "translated": true,
+   "original_title": "Fed Dot Plot Explained: What It Signals for Interest Rates in 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/fed-dot-plot-explained-what-it-signals-for-interest-rates-in-2027"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:cb436629af",
+   "title": "Quyền kiểm soát AI, ai chịu trách nhiệm?",
+   "translated": false,
+   "original_title": "Quyền kiểm soát AI, ai chịu trách nhiệm?",
+   "link": "https://bbw.vn/quyen-kiem-soat-ai-ai-chiu-trach-nhiem-62134.html"
+  },
+  {
+   "ref": "tg-vnwallstreet:418424",
+   "title": "Google triển khai thí điểm chương trình AI Ultra, cho phép truy cập Gemini 4 qua công cụ của bên thứ ba",
+   "translated": false,
+   "original_title": "▫️ Google (mã GOOG.O) thông qua chương trình AI Ultra đã triển khai kế hoạch thí điểm cho phép người dùng truy cập Gemini 4 thông qua các công cụ của bên thứ ba.",
+   "link": null
+  }
+ ],
+ "content_sha": "b5f1c97ea498eaf2ecf97e30fc8994519d676c0d4ee6a1997843666187b94718"
+}
