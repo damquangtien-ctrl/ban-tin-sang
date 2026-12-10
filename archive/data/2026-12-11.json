@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-11",
+ "dividends": [
+  {
+   "event": "Tạm ứng cổ tức tiền 10%",
+   "record_date": "2026-12-18",
+   "ref": "vietstock:8da3fb5723",
+   "ticker": "SJG"
+  }
+ ],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Fed, ECB và BOE xem xét tăng lãi suất để đối phó lạm phát, kéo chứng khoán Mỹ bán tháo mạnh"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "CPI Mỹ tháng 11 làm dâng lo ngại Fed tăng lãi suất, S&P 500 và Nasdaq giảm khoảng 3%"
+  },
+  {
+   "source": "Thị trường VN",
+   "text": "VN-Index gần như đi ngang ở 1.672,03 điểm sau khi thoát sắc đỏ cuối phiên 10/12, khối ngoại bán ròng nhẹ"
+  },
+  {
+   "source": "Bloomberg",
+   "text": "CEO Nvidia Jensen Huang thừa nhận 'thiếu cân nhắc' về an ninh trong phiên điều trần trước Hạ viện Mỹ"
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Ông Eisenkot lật đổ Netanyahu, trở thành Thủ tướng mới của Israel sau cuộc bỏ phiếu gay cấn"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:0fbeba24f6",
+     "title": "DGC: Thêm 10 cá nhân bị khởi tố trong vụ án tại Hóa chất Đức Giang"
+    },
+    {
+     "ref": "cafef:e4ec2001b5",
+     "title": "Xét xử Shark Thủy cùng đồng phạm: Vì sao hàng trăm nhân viên Egroup không bị khởi tố?"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:673ab08cf7",
+     "title": "ACBS: Lên tiếng về quyết định xử phạt vi phạm hành chính"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:fa4105eb4e",
+     "title": "Sau vụ 'phù phép' khí thải, Nhiệt điện Hải Phòng lại gặp sự cố môi trường"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:760c0c03c3",
+     "title": "Shark Thủy xin ngân hàng giảm lãi cho các bị hại để chuộc lại nhà"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:09a65a41b2",
+     "title": "AAA: Bị truy thu, phạt thuế gần 2,8 tỷ đồng, nợ vay tăng 15%"
+    },
+    {
+     "ref": "google-news-ph-p-l:8bbda2f7ca",
+     "title": "VTZ: Bị phạt vì sử dụng vốn huy động sai mục đích"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+0,05 điểm (+0,003%)",
+    "direction": "flat",
+    "label": "VN-Index",
+    "value": "1.672,03 điểm"
+   },
+   {
+    "change": "+0,34 điểm (+0,15%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "227,64 điểm"
+   },
+   {
+    "change": "Toàn TT ~10,6 nghìn tỷ",
+    "direction": "flat",
+    "label": "Thanh khoản HOSE",
+    "value": "~9,8 nghìn tỷ đồng"
+   },
+   {
+    "change": "VHM bán ròng, FPT mua ròng",
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~100 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": "Mua CK 25.800 · Bán 26.180",
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.180"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ đêm qua giảm mạnh khi S&P 500 mất 2,91%, Dow Jones mất 3,13% và Nasdaq mất 3,03%, giữa lúc giới đầu tư lo ngại Fed cùng các ngân hàng trung ương lớn có thể tăng lãi suất để đối phó lạm phát, cộng thêm áp lực bán ở nhóm cổ phiếu công nghệ - AI. Vàng, dầu và Bitcoin đồng loạt giảm trong khi chỉ số USD (DXY) tăng gần 1%. Trong nước, VN-Index gần như đi ngang ở 1.672,03 điểm sau khi thoát sắc đỏ vào cuối phiên 10/12, HNX-Index tăng nhẹ 0,15%, thanh khoản HOSE đạt khoảng 9,8 nghìn tỷ đồng và khối ngoại bán ròng nhẹ gần 100 tỷ đồng.",
+  "tiles": [
+   {
+    "change_pct": -2.91,
+    "label": "S&P 500",
+    "value": "7.046,6"
+   },
+   {
+    "change_pct": -3.13,
+    "label": "Dow Jones",
+    "value": "49.148,6"
+   },
+   {
+    "change_pct": -3.03,
+    "label": "Nasdaq",
+    "value": "23.334,3"
+   },
+   {
+    "change_pct": -0.88,
+    "label": "Dầu WTI",
+    "value": "81,3 USD"
+   },
+   {
+    "change_pct": -0.19,
+    "label": "Dầu Brent",
+    "value": "89,5 USD"
+   },
+   {
+    "change_pct": -2.57,
+    "label": "Vàng thế giới",
+    "value": "3.704 USD"
+   },
+   {
+    "change_pct": -6.58,
+    "label": "Bitcoin",
+    "value": "47.104 USD"
+   },
+   {
+    "change_pct": 1.0,
+    "label": "DXY",
+    "value": "105,70"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:65285b72ca",
+     "title": "MBS dự phóng lợi nhuận doanh nghiệp ngành điện năm 2027: Một \"đại gia\" có thể tăng hơn 40%, bất ngờ cái tên sụt giảm"
+    },
+    {
+     "ref": "cafef:08aa01ce86",
+     "title": "Hai siêu dự án nhiệt điện 130.000 tỷ đồng tại miền Tây được đề xuất hồi sinh, tổng công suất lên tới 3.320 MW"
+    },
+    {
+     "ref": "cafef:c1f5a89767",
+     "title": "Fed tăng lãi suất, chuyên gia chỉ tên 4 nhóm cổ phiếu hiếm hoi có khả năng \"ngược dòng\""
+    },
+    {
+     "ref": "cafef:749910b9e1",
+     "title": "Thị trường phái sinh sôi động giữa lúc NĐT chán chẳng buồn giao dịch cổ phiếu cơ sở"
+    },
+    {
+     "ref": "cafef:ccb0e910ab",
+     "title": "Tỷ phú Phạm Nhật Vượng đưa gần 700.000 tấm pin lên mặt hồ: Hé lộ cuộc đua đầu tư gần 50.000 tỷ đồng của các tập đoàn lớn"
+    },
+    {
+     "ref": "cafef:85befd8483",
+     "title": "2 công ty Hong Kong Trung Quốc nâng sở hữu tại 2 công ty quan trọng của tỷ phú Phạm Nhật Vượng lên 45%"
+    },
+    {
+     "ref": "cafef:52914931fb",
+     "title": "PVC: Điều chỉnh lịch đăng ký mua và nộp tiền chào bán 78,8 triệu cổ phiếu"
+    },
+    {
+     "ref": "cafef:9a35cb8902",
+     "title": "EIB: Viconship không còn trong danh sách nắm trên 1% vốn điều lệ Eximbank"
+    },
+    {
+     "ref": "cafef:07b282c764",
+     "title": "L14: Bất ngờ đảo chiều sau khi bốc hơi 36% giá trị"
+    },
+    {
+     "ref": "cafef:3859fda84c",
+     "title": "Chủ tịch Bamboo Airways Lê Thái Sâm: \"Cổ đông chính là tôi và ông Dương Công Minh sẽ chịu trách nhiệm các khoản nợ\""
+    },
+    {
+     "ref": "cafef:75657e7767",
+     "title": "HSG: Bất ngờ \"trần cứng\" sau thông tin doanh nghiệp muốn mua lại 100 triệu cổ phiếu"
+    },
+    {
+     "ref": "cafef:2614f94cfc",
+     "title": "Chưa từng có: Samsung vừa chi 14,5 tỷ USD để thâu tóm một doanh nghiệp Mỹ"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:d4707c5efe",
+     "title": "Ông Trump: Mỹ và Trung Quốc sẽ gia hạn thỏa thuận đình chiến thương mại"
+    },
+    {
+     "ref": "vietstock:4bdb7fd73d",
+     "title": "KDC: Muốn tiếp tục làm dự án tại \"đất vàng\" 8-12 Lê Duẩn sau khi bị thu hồi"
+    },
+    {
+     "ref": "vietstock:824a52b08d",
+     "title": "AGG: Lãnh đạo và nhóm cổ đông lớn liên tục nâng tỷ lệ sở hữu"
+    },
+    {
+     "ref": "vietstock:c8b7615a2f",
+     "title": "Sun Group, Vingroup, Masterise và THACO cần hơn 1,7 triệu tỷ đồng vốn cho 35 dự án trọng điểm"
+    },
+    {
+     "ref": "vietstock:5555b0efec",
+     "title": "FPT: Ký kết hợp tác với VNSTEEL về công nghệ, nhân lực và ứng dụng AI"
+    },
+    {
+     "ref": "vietstock:8142966f59",
+     "title": "GreenNode bắt tay Viettel phát triển hạ tầng AI chủ quyền, hướng tới khối tài chính - ngân hàng"
+    },
+    {
+     "ref": "vietstock:a4721f30ab",
+     "title": "CMD chốt tạm ứng cổ tức đợt 2, nâng tỷ lệ cả năm lên 26%"
+    },
+    {
+     "ref": "vietstock:3c84d788b8",
+     "title": "Ngành Ngân hàng đặt mục tiêu 100% nhà băng tiệm cận chuẩn Basel III vào 2030"
+    },
+    {
+     "ref": "vietstock:ca22f40cbd",
+     "title": "STB: Chốt ngày 22/12/2026 để cổ đông ứng cử, đề cử nhân sự vào HĐQT và BKS nhiệm kỳ mới"
+    },
+    {
+     "ref": "vietstock:c941b67770",
+     "title": "HHV: Thu hẹp quy mô chào bán riêng lẻ khi cổ phiếu thủng mệnh giá"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:addb71cafa",
+     "title": "Tháng 11, HNX huy động 23.974 tỷ đồng qua đấu thầu trái phiếu"
+    },
+    {
+     "ref": "vneconomy:48d269fd23",
+     "title": "Thị trường M&A năm 2027: Kỳ vọng đón dòng vốn ngoại mới"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:7faed15e80",
+     "title": "NKG: Con gái Chủ tịch HĐQT hoàn tất mua vào 5 triệu cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:bfc514d971",
+     "title": "BCM: Sắp phát hành thêm 144,9 triệu cổ phiếu để trả cổ tức"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:32ac72e400",
+     "title": "MPC: Sắp chi hơn 200 tỷ đồng trả cổ tức năm 2025"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:0a952c67f6",
+     "title": "ACV: Bất ngờ chuyển địa điểm họp cổ đông bất thường ra Hà Nội"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:2c794a08d1",
+     "title": "PVI: Hợp tác chiến lược với Asahi Mutual Life và Asahi Life Việt Nam"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:1aaeace71c",
+     "title": "TCBS: Ba luật bất động sản mới làm phân hóa cổ phiếu địa ốc"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:4bc91b4fbc",
+     "title": "Sau Fed, Ngân hàng Trung ương Nhật Bản dự báo sẽ tăng lãi suất trong tháng 12/2026"
+    },
+    {
+     "ref": "markettimes:dc373e6b8c",
+     "title": "FDI lập đỉnh 17 năm, cổ phiếu bất động sản khu công nghiệp nào hưởng lợi?"
+    },
+    {
+     "ref": "markettimes:116e76fa8a",
+     "title": "HAG: Bầu Đức tính trồng thêm 5.000 ha cà phê năm 2027 sau khi đón \"tin vui\""
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:43e1d66ef0",
+     "title": "Đầu tư AI: Bao nhiêu là đủ, bao lâu có lãi?"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:feae294e46",
+     "title": "Quỹ đầu tư chỉ mang vốn là chưa đủ để doanh nghiệp tốt chấp nhận"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:3752418e3b",
+     "title": "DATC đạt doanh thu cao nhất 23 năm, vượt 5.000 tỷ đồng"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:a92e73adb5",
+     "title": "Doanh số ô tô VinFast tháng 11 giảm hơn 15%, VF 2 bán tốt nhất"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:9864ad33aa",
+     "title": "DCL: Giải trình giá cổ phiếu giảm sàn 05 phiên liên tiếp"
+    },
+    {
+     "ref": "hose:bcc7bc54df",
+     "title": "HCM: Nghị quyết HĐQT về việc phê duyệt tạm ứng cổ tức năm 2026 bằng tiền"
+    },
+    {
+     "ref": "hose:1407fb8797",
+     "title": "BMI: Nghị quyết HĐQT và Thông báo ngày ĐKCC tạm ứng cổ tức năm 2026 bằng tiền"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:fdfe9f2172",
+   "title": "Fed, ECB và BOE xem xét tăng lãi suất để đối phó lạm phát và các cú sốc cung ứng",
+   "translated": true,
+   "original_title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
+   "link": "https://www.bloomberg.com/news/features/2026-12-10/fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks"
+  },
+  {
+   "ref": "tg-marketfeed:1094758",
+   "title": "Lo ngại Fed tăng lãi suất dâng cao sau số liệu CPI tháng 11 của Mỹ, chứng khoán Mỹ bán mạnh vì lãi suất và cổ phiếu AI",
+   "translated": true,
+   "original_title": "Market News Feed pinned « 🌆 Market News Digest [Dec 10, 2026 EST] 🔥 Top Stories • Fed hike fears surge after softer CPI — Nov CPI matched consensus at 3.7% y/y, but core stayed hot at 2.9%; rate-hike odds jumped and stocks sold off hard. • US stocks slump on hawkish Fed + AI risk… »",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:dd4d74e82e",
+   "title": "Hợp đồng tương lai chứng khoán Mỹ giảm vì lo ngại AI, đồng USD tăng mạnh",
+   "translated": true,
+   "original_title": "US Stock Futures Drop on AI Jitters, Dollar Jumps: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:7586703e4e",
+   "title": "CEO Nvidia Jensen Huang bày tỏ hối hận vì 'thiếu cân nhắc' trong vấn đề an ninh",
+   "translated": true,
+   "original_title": "Nvidia’s Huang Voices Regret for ‘Poor Judgment’ on Security",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video"
+  },
+  {
+   "ref": "bloomberg:0fc2f26512",
+   "title": "Ông Eisenkot lật đổ Netanyahu sau cuộc bỏ phiếu gay cấn, trở thành Thủ tướng Israel",
+   "translated": true,
+   "original_title": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video"
+  },
+  {
+   "ref": "bloomberg:2c5c885265",
+   "title": "Ngân hàng Trung ương Peru bất ngờ ngừng tăng lãi suất",
+   "translated": true,
+   "original_title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases"
+  },
+  {
+   "ref": "bloomberg:076d7d4374",
+   "title": "Goldman Sachs: Rủi ro Nhật Bản tái can thiệp đồng Yên đang gia tăng",
+   "translated": true,
+   "original_title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention"
+  },
+  {
+   "ref": "bloomberg:7a97fde125",
+   "title": "Australia công bố cắt giảm 8,5 tỷ USD chi tiêu để chống lạm phát",
+   "translated": true,
+   "original_title": "Australia Unveils $8.5 Billion in Budget Cuts to Fight Inflation",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/australia-unveils-8-5-billion-in-budget-cuts-to-fight-inflation"
+  },
+  {
+   "ref": "tg-marketfeed:1094788",
+   "title": "Hải quân Iran: Tàu chở dầu bốc cháy sau khi trúng mìn ở phía đông eo biển Hormuz",
+   "translated": true,
+   "original_title": "IRAN NAVY: TANKER CAUGHT FIRE AFTER HITTING MINE EAST OF HORMUZ - FARS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1094781",
+   "title": "Nguồn tin: Mỹ - Trung khó đạt 'Đồng thuận Miami' về liên lạc quân sự",
+   "translated": true,
+   "original_title": "CHINA, US UNLIKELY TO REACH MIAMI CONSENSUS ON MILITARY COMMUNICATION: SOURCES – SCMP ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:418713",
+   "title": "Bạc giao ngay giảm hơn 8% trong phiên cuối, vàng giao ngay giảm gần 4%",
+   "translated": false,
+   "original_title": "🔴 Bạc giao ngay giảm hơn 8% trong phiên cuối, vàng giao ngay giảm gần 4%.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:418716",
+   "title": "Cổ phiếu GameStop giảm 13% sau giờ đóng cửa sau khi công ty công bố kế hoạch bán cổ phiếu",
+   "translated": false,
+   "original_title": "Cổ phiếu GameStop (GME.N) giảm 13% trong phiên giao dịch sau giờ đóng cửa, sau khi công ty cho biết có kế hoạch bán cổ phiếu.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:418715",
+   "title": "JPMorgan và Microsoft cảnh báo thượng nghị sĩ Mỹ về rủi ro mật mã do AI",
+   "translated": false,
+   "original_title": "▫️ JPMorgan và Microsoft cảnh báo thượng nghị sĩ Mỹ về rủi ro mật mã do AI Theo tờ Washington Sun, nhiều người tham dự cho biết tại một cuộc họp kín diễn ra tối thứ Ba, Giám đốc điều hành JPMorgan, Jamie Dimon, và Chủ tịch Microsoft, Brad Smith, đã cảnh báo các thượng nghị sĩ Mỹ rằng khi các mô hình AI mạnh ngày càng tiến bộ nhanh, tin tặc có thể sớm lợi dụng những công nghệ này để tấn công, phá v",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1094792",
+   "title": "Hoàng Thái tử Saudi Arabia hủy chuyến đi Mỹ dự hội nghị G20",
+   "translated": true,
+   "original_title": "THE SAUDI CROWN PRINCE HAS CALLED OFF HIS TRIP TO THE US FOR THE G20 SUMMIT - AFP ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1094752",
+   "title": "Costco báo lợi nhuận quý vượt dự báo, doanh thu đạt 75,77 tỷ USD",
+   "translated": true,
+   "original_title": "COSTCO Q1 EARNINGS: EPS: $5.66 VS EST. $4.96. REVENUE: $75.77 BILLION VS EST. $74.92 BILLION. COMPARABLE SALES EXCLUDING GAS AND FX: +7.7% VS EST. +7.07%. COMPARABLE SALES INCLUDING GAS AND FX: +11% VS EST. +9.72%. ...",
+   "link": null
+  }
+ ],
+ "content_sha": "824996c1e6bc561ec0ca6130677bb304078f6cd4e5337181a63e247c65577617"
+}
