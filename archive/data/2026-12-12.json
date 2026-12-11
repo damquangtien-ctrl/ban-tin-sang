@@ -1,0 +1,557 @@
+{
+ "date": "2026-12-12",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Thị trường",
+   "text": "VN-Index giảm 11,93 điểm (-0,71%) về 1.660,10 điểm, khối ngoại bán ròng khoảng 740 tỷ đồng phiên cuối tuần"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Thống đốc Fed Waller: Fed có thể tăng lãi suất thêm vài lần nữa, lạm phát cơ bản vẫn dai dẳng"
+  },
+  {
+   "source": "Vietstock",
+   "text": "SHB chính thức nâng vốn điều lệ lên 53.228 tỷ đồng, tiếp tục tăng lên hơn 58.000 tỷ đồng"
+  },
+  {
+   "source": "VnExpress",
+   "text": "Thanh tra Chính phủ phát hiện Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai"
+  },
+  {
+   "source": "Vietstock",
+   "text": "HDBank lên kế hoạch tăng vốn điều lệ thêm gần 10.000 tỷ đồng"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "vietstock:d290b8a211",
+     "title": "PSI: Bị phạt 197,5 triệu đồng vì mắc nhiều lỗi công bố thông tin"
+    },
+    {
+     "ref": "vietstock:9b5925f7d4",
+     "title": "Cảng Cát Lái bị phạt và truy thu thuế vượt 1 tỷ đồng"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:6d310e177e",
+     "title": "TRA: Thanh tra Chính phủ phát hiện Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai"
+    },
+    {
+     "ref": "vnexpress:e4beb6c6d5",
+     "title": "Làm giả hàng trăm nghìn lon sữa Ensure, Glucerna bán trên Shopee, Lazada"
+    }
+   ],
+   "source": "VnExpress"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-11,93 (-0,71%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.660,10"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "HNX-Index",
+    "value": "—"
+   },
+   {
+    "change": "620,1 triệu đơn vị",
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "13.915 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~740 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.250"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ phân hóa trong phiên cuối tuần: S&P 500 và Nasdaq tăng nhờ cổ phiếu AI hồi phục và giá dầu giảm sâu, trong khi Dow Jones giảm nhẹ; giá dầu WTI và Brent lao dốc 6-8%. Nhiều quan chức Fed (Waller, Cook) tiếp tục phát tín hiệu cứng rắn, cho rằng lạm phát cơ bản còn dai dẳng và Fed có thể cần tăng lãi suất thêm vài lần nữa. Tại Việt Nam, VN-Index giảm 11,93 điểm (-0,71%) về 1.660,10 điểm trong phiên cuối tuần, thanh khoản HOSE đạt 13.915 tỷ đồng. Khối ngoại tiếp tục bán ròng khoảng 740 tỷ đồng, tập trung tại HDB và PNJ.",
+  "tiles": [
+   {
+    "change_pct": 0.28,
+    "label": "S&P 500",
+    "value": "7.066,2"
+   },
+   {
+    "change_pct": -0.31,
+    "label": "Dow Jones",
+    "value": "48.993,9"
+   },
+   {
+    "change_pct": 1.09,
+    "label": "Nasdaq",
+    "value": "23.588,0"
+   },
+   {
+    "change_pct": -6.06,
+    "label": "Dầu WTI",
+    "value": "77,0 USD"
+   },
+   {
+    "change_pct": -8.25,
+    "label": "Dầu Brent",
+    "value": "82,7 USD"
+   },
+   {
+    "change_pct": 0.2,
+    "label": "Vàng thế giới",
+    "value": "3.753 USD"
+   },
+   {
+    "change_pct": 0.07,
+    "label": "Bitcoin",
+    "value": "46.909 USD"
+   },
+   {
+    "change_pct": -0.17,
+    "label": "DXY",
+    "value": "105,49"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:819e095bf6",
+     "title": "HAX: Haxaco chuyển nhượng hơn 90% vốn tại Cơ khí Ô tô Cần Thơ cho công ty con PTM"
+    },
+    {
+     "ref": "cafef:7036a6ee6d",
+     "title": "SGI Capital: Chứng khoán Việt Nam đang xuất hiện một hiện tượng chưa từng có trong lịch sử"
+    },
+    {
+     "ref": "cafef:a22e92a93e",
+     "title": "Vietcap dự báo bất ngờ về VN-Index vào cuối năm 2027, hé lộ 4 cổ phiếu tiềm năng"
+    },
+    {
+     "ref": "cafef:bcb4d0886c",
+     "title": "HPG: Tỷ phú Trần Đình Long hợp tác với đơn vị thuộc Bộ Quốc phòng làm chủ công nghệ sản xuất ray đường sắt tốc độ cao"
+    },
+    {
+     "ref": "cafef:0248f63819",
+     "title": "TAL: Vì sao Taseco Land bán nốt dự án tòa tháp cao 230 m trên đất vàng Hồ Tây, từng được kỳ vọng trở thành biểu tượng Hà Nội?"
+    },
+    {
+     "ref": "cafef:4ba9762907",
+     "title": "DCL: 17 phiên giảm sàn liên tiếp, chuyện gì đang xảy ra với cổ phiếu Dược Cửu Long?"
+    },
+    {
+     "ref": "cafef:ddb0f0c986",
+     "title": "Một ngân hàng giải trình về chuỗi tăng nóng, cổ phiếu 'hạ nhiệt'"
+    },
+    {
+     "ref": "cafef:5c47d79776",
+     "title": "Loạt tập đoàn, tổng công ty nhà nước Viettel, PVN, Vietnam Airlines, BIDV… nằm trong kế hoạch kiểm toán năm 2027"
+    },
+    {
+     "ref": "cafef:0c9adfbdb1",
+     "title": "BBT: 92% thương hiệu Bông Bạch Tuyết về tay một doanh nghiệp kín tiếng, Chủ tịch Nguyễn Đông Hải SN 1981 nhận thêm chức vụ mới"
+    },
+    {
+     "ref": "cafef:ecbe9d36fd",
+     "title": "Hơn 2.500 tỷ đồng đầu tư dự án Nhà máy điện gió Ngọc Hiển - Đất Mũi"
+    },
+    {
+     "ref": "cafef:e8e28851b2",
+     "title": "HoSE phát thông báo quan trọng trước ngày gần 300 cổ phiếu chuyển sàn"
+    },
+    {
+     "ref": "cafef:e4b0b2fb8e",
+     "title": "Tổ chức quốc tế dự báo GDP Việt Nam tăng trưởng 9,6% năm 2027, đứng đầu châu Á"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:93273fe03b",
+     "title": "Tuần 07-11/12: USD-Index tăng vọt sau cuộc họp Fed, USD tự do đi xuống"
+    },
+    {
+     "ref": "vietstock:baf1799a43",
+     "title": "BCM: Becamex Group sắp phát hành 144,9 triệu cổ phiếu trả cổ tức năm 2025"
+    },
+    {
+     "ref": "vietstock:66734af86b",
+     "title": "RYG: Chủ tịch bị bán giải chấp khi đang đăng ký mua 1,5 triệu cp"
+    },
+    {
+     "ref": "vietstock:563f674baf",
+     "title": "Chứng khoán Tuần 07-11/12/2026: Dòng tiền phân hóa"
+    },
+    {
+     "ref": "vietstock:61232d384e",
+     "title": "TCI: Giá cổ phiếu tăng sốc, giảm sâu sau thông báo chào bán cổ phiếu"
+    },
+    {
+     "ref": "vietstock:81dd1ea018",
+     "title": "SHS Research: Chứng khoán sẽ tích lũy trong nửa đầu 2027 và phục hồi rõ nét từ nửa cuối năm"
+    },
+    {
+     "ref": "vietstock:d4d60b88de",
+     "title": "ABB: Cổ đông ABBank sắp thực hiện quyền mua cổ phiếu tỷ lệ 50%"
+    },
+    {
+     "ref": "vietstock:61cdbed2ac",
+     "title": "TCM: Dự án chung cư TC Tower của Dệt may Thành Công được gia hạn 24 tháng đưa đất vào sử dụng"
+    },
+    {
+     "ref": "vietstock:9c4c190122",
+     "title": "GTD: Một doanh nghiệp rót thêm hơn 500 tỷ đồng vào Giầy Thượng Đình"
+    },
+    {
+     "ref": "vietstock:ac825a87dc",
+     "title": "LPB: Hơn 104 triệu cp được 'sang tay', trị giá gần 3.254 tỷ"
+    },
+    {
+     "ref": "vietstock:c714ea790f",
+     "title": "FDC: Tiến độ pháp lý mới nhất tại dự án khu dân cư Cần Giờ của Fideco"
+    },
+    {
+     "ref": "vietstock:683c680323",
+     "title": "HCM: Sắp chi hơn 549 tỷ đồng tạm ứng cổ tức"
+    },
+    {
+     "ref": "vietstock:6b31bd0e78",
+     "title": "Viettronics Tân Bình miễn nhiệm Phó Tổng Giám đốc, sắp giải thể 2 công ty con"
+    },
+    {
+     "ref": "vietstock:716c875a4e",
+     "title": "HDB: HDBank kế hoạch tăng vốn điều lệ thêm gần 10.000 tỷ"
+    },
+    {
+     "ref": "vietstock:5950a14dc8",
+     "title": "OCB: Moody's nâng xếp hạng rủi ro đối tác lên Ba2"
+    },
+    {
+     "ref": "vietstock:f783b26014",
+     "title": "TNH: Nhóm quỹ Endurance Capital tái cơ cấu khoản đầu tư tại Tập đoàn Bệnh viện"
+    },
+    {
+     "ref": "vietstock:0c070fa07a",
+     "title": "SHB: Chính thức nâng vốn điều lệ lên 53.228 tỷ đồng và tiếp tục thực hiện tăng vốn lên hơn 58.000 tỷ đồng"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:5d0a545814",
+     "title": "Lịch sử minh chứng mỗi lần Fed tăng lãi suất, diễn biến của VN-Index thường kém tích cực?"
+    },
+    {
+     "ref": "vneconomy:f0e0a1ff33",
+     "title": "Đồng USD trở thành \"hầm trú ẩn\" được ưa chuộng giữa lúc cổ phiếu AI bị bán tháo"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:d8b7a361fa",
+     "title": "Từ 1/3/2027: Ngân hàng được đơn phương đóng tài khoản 3 năm không giao dịch"
+    },
+    {
+     "ref": "b-o-u-t:54d46c355c",
+     "title": "Chính sách đất đai sẽ thay đổi thế nào từ giữa năm 2027?"
+    },
+    {
+     "ref": "b-o-u-t:e297f22c6f",
+     "title": "Thống nhất giao mặt bằng Nhà máy điện hạt nhân Ninh Thuận 2 trong quý I/2027"
+    },
+    {
+     "ref": "b-o-u-t:523205ca3a",
+     "title": "Xuất khẩu rau quả tiến sát 10 tỷ USD, làm sao để nông dân thoát cảnh được mùa mất giá?"
+    },
+    {
+     "ref": "b-o-u-t:57472e169f",
+     "title": "Gia Lai thu hút thêm 4 dự án năng lượng tái tạo, tổng vốn hơn 5.100 tỷ đồng"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:d5aa1ca3b3",
+     "title": "Chứng khoán UP lên kế hoạch chào bán lại 67,6 triệu cổ phiếu riêng lẻ"
+    },
+    {
+     "ref": "markettimes:a15b3cfec8",
+     "title": "PNJ: Nhà đầu tư tranh nhau 'gom' cổ phiếu trong phiên cuối tuần 'rực lửa'"
+    },
+    {
+     "ref": "markettimes:17d7765182",
+     "title": "Một công ty chứng khoán sắp 'phát' hơn 500 tỷ cho cổ đông vào đầu năm mới"
+    },
+    {
+     "ref": "markettimes:1f58ca4d36",
+     "title": "KLB: Cổ phiếu tăng 'bốc' hơn 85% chỉ sau chưa đầy 3 tuần, KienlongBank nói gì?"
+    },
+    {
+     "ref": "markettimes:e6c2cee312",
+     "title": "PNJ: 'Cháy hàng' sau khi tung chính sách bất ngờ"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:1984ed7c0e",
+     "title": "MBB: MB bổ nhiệm ông Đinh Quang Huy giữ chức vụ Phó Tổng giám đốc"
+    },
+    {
+     "ref": "ti-n-phong:a69b2d2581",
+     "title": "Central Retail rót hơn 2.000 tỷ đồng mở rộng hệ thống GO! trên toàn quốc"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:4415bee8de",
+     "title": "Khởi công Khu công nghiệp Đông Nam Á giai đoạn 2 tại Tây Ninh"
+    }
+   ],
+   "source": "BNEWS"
+  }
+ ],
+ "world": [
+  {
+   "ref": "tg-marketfeed:1095445",
+   "title": "Bộ Thương mại Mỹ mở cuộc điều tra thương mại đối với mặt hàng pin và các sản phẩm dẫn xuất nhập khẩu",
+   "translated": true,
+   "original_title": "US COMMERCE DEPARTMENT LAUNCHES TRADE PROBE INTO IMPORTS OF BATTERIES AND DERIVATIVES ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:a2a6453603",
+   "title": "SEC chuẩn bị cải tổ quy định báo cáo bán khống và cho vay chứng khoán",
+   "translated": true,
+   "original_title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting"
+  },
+  {
+   "ref": "tg-marketfeed:1095442",
+   "title": "Microsoft phát hành bản vá cho hai lỗ hổng bảo mật nghiêm trọng đang bị khai thác tích cực - $MSFT",
+   "translated": true,
+   "original_title": "MICROSOFT RELEASED PATCHES FOR TWO CRITICAL VULNERABILITIES. $MSFT ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095441",
+   "title": "Nhà Trắng ban hành chỉ thị về AI, tăng cường an ninh mạng cho nước Mỹ",
+   "translated": true,
+   "original_title": "WHITE HOUSE ISSUES MEMO ON AI, BOLSTERING US CYBERSECURITY. ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:9f7e498288",
+   "title": "Netflix tăng vọt sau tin đồn thương vụ 4 tỷ USD bản quyền phát sóng World Cup",
+   "translated": true,
+   "original_title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
+  },
+  {
+   "ref": "tg-marketfeed:1095434",
+   "title": "Fitch Ratings: Triển vọng tín dụng doanh nghiệp Bắc Mỹ năm 2027 ở mức trung lập giữa bất ổn AI và chính sách",
+   "translated": true,
+   "original_title": "FITCH RATINGS: NEUTRAL 2027 NORTH AMERICAN CORPORATE OUTLOOK AMID RISING AI AND POLICY UNCERTAINTY ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095433",
+   "title": "Tổng thống Ukraine Zelensky: Ukraine ủng hộ đề xuất ngừng bắn dịp lễ của Trump",
+   "translated": true,
+   "original_title": "UKRAINE PRESIDENT ZELENSKYY: UKRAINE SUPPORTS HOLIDAY CEASEFIRE PROPOSED BY TRUMP ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:6c6dd5e0cc",
+   "title": "Sahm: Fed không thể chờ lạm phát tự điều chỉnh",
+   "translated": true,
+   "original_title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video"
+  },
+  {
+   "ref": "bloomberg:e53e70929c",
+   "title": "Bộ máy kiếm tiền khổng lồ của Wall Street rạn nứt khi Fed siết chặt chính sách",
+   "translated": true,
+   "original_title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws"
+  },
+  {
+   "ref": "bloomberg:2e8221e88c",
+   "title": "Thương vụ sáp nhập Tesla không hợp lý với SpaceX: nhận định của Chanos",
+   "translated": true,
+   "original_title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video"
+  },
+  {
+   "ref": "tg-marketfeed:1095430",
+   "title": "Chứng khoán Mỹ phục hồi nhờ cổ phiếu AI và giá dầu giảm, khép lại một tuần biến động",
+   "translated": true,
+   "original_title": "AI REBOUND AND OIL SLIDE LIFT STOCKS TO CLOSE A VOLATILE WEEK - US MARKET WRAP ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095428",
+   "title": "Nhà Trắng xem xét kế hoạch để các công ty công nghệ tài trợ một viện an toàn AI độc lập",
+   "translated": true,
+   "original_title": "WHITE HOUSE IS REVIEWING A PLAN FOR TECHNOLOGY COMPANIES TO FUND AN INDEPENDENT AI SAFETY INSTITUTE TO ESTABLISH SECURITY STANDARDS AND EVALUATE INDUSTRY PRACTICES. THE PROPOSED INSTITUTE WOULD HIRE ENGINEERS TO ASSESS HOW COMPANIES DEVELOP AND TEST ADVANCED AI MODELS, WITH FINDINGS REPORTED CONFIDENTIALLY TO ITS BOARD. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095424",
+   "title": "Fed khởi động lại hoạt động mua trái phiếu quản lý dự trữ trước thời điểm cuối năm",
+   "translated": true,
+   "original_title": "FED RESTARTS RESERVE MANAGEMENT BUYING WITH EYE ON YEAR-END - BBG ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095423",
+   "title": "Putin: Đã điện đàm với Trump, được thông báo về quyết định trả tự do cho một công dân Nga bị giam tại Mỹ",
+   "translated": true,
+   "original_title": "PUTIN SAYS HE SPOKE WITH TRUMP, WHO INFORMED HIM OF THE DECISION TO RELEASE A RUSSIAN CITIZEN AND CHANNEL ONE CORRESPONDENT DETAINED IN THE US. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095418",
+   "title": "Dữ liệu CFTC cho thấy nhà đầu cơ giảm vị thế bán khống trên hợp đồng tương lai trái phiếu Chính phủ Mỹ kỳ hạn 2, 5 và 10 năm, cùng chỉ số S&P 500",
+   "translated": true,
+   "original_title": "CFTC DATA SHOWS SPECULATORS TRIMMED NET SHORT POSITIONS ACROSS 2-YEAR, 5-YEAR AND 10-YEAR US TREASURY FUTURES, WHILE S&P 500 SPECULATORS ALSO REDUCED NET SHORT EXPOSURE. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095417",
+   "title": "Tổng thống Trump: Không muốn Thượng viện lơ là việc giữ chính phủ hoạt động",
+   "translated": true,
+   "original_title": "US PRESIDENT TRUMP: WE DON’T WANT TO DO ANYTHING TO STOP THE SENATE FROM TAKING ITS FOCUS OFF OF KEEPING THE GOVERNMENT OPEN ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095415",
+   "title": "Thống đốc Fed Cook: Thị trường tài chính biến động hơn nhưng hệ thống vẫn vững vàng nhờ bảng cân đối hộ gia đình và doanh nghiệp mạnh",
+   "translated": true,
+   "original_title": "FED'S COOK SAYS FINANCIAL MARKETS ARE MORE VOLATILE BUT THE FINANCIAL SYSTEM REMAINS RESILIENT, SUPPORTED BY STRONG HOUSEHOLD AND BUSINESS BALANCE SHEETS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095414",
+   "title": "Thống đốc Fed Waller: Rủi ro ngân hàng cho vay tài trợ bùng nổ AI là mối lo lớn, một đợt điều chỉnh AI sẽ là điều bình thường của chủ nghĩa tư bản",
+   "translated": true,
+   "original_title": "FED'S WALLER FLAGS BANK EXPOSURE TO AI BOOM FINANCING AS A KEY CONCERN, WHILE SAYING AN AI-RELATED MARKET CORRECTION WOULD BE PART OF NORMAL CAPITALISM. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095413",
+   "title": "Thống đốc Fed Waller: Các cú sốc cung tiếp theo có thể khiến kỳ vọng lạm phát mất kiểm soát nếu Fed xem nhẹ",
+   "translated": true,
+   "original_title": "FED'S WALLER WARNS THAT FURTHER SUPPLY SHOCKS COULD RISK UNANCHORING INFLATION EXPECTATIONS IF THE FED OVERLOOKS THEM. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095412",
+   "title": "Thống đốc Fed Waller: Fed có thể tăng lãi suất thêm vài lần nữa và đánh giá tác động",
+   "translated": true,
+   "original_title": "FED'S WALLER SAYS THE FED MAY DELIVER A FEW MORE RATE HIKES AND ASSESS THEIR IMPACT, WITH FURTHER INCREASES POSSIBLE IF INFLATION PERSISTS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095411",
+   "title": "Thống đốc Fed Waller: Lạm phát cơ bản vẫn dai dẳng, báo cáo CPI mềm hơn vẫn chưa đủ",
+   "translated": true,
+   "original_title": "FED'S WALLER SAYS CORE INFLATION REMAINS STICKY AND THE SOFTER CPI REPORT IS STILL NOT SUFFICIENT, REQUIRING SUSTAINED DECLINES BEFORE RATE CUTS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095410",
+   "title": "Thống đốc Fed Waller: Mỹ cần dựa vào tăng năng suất để thúc đẩy tăng trưởng, giá dầu Brent giảm 6% xuống 84,77 USD",
+   "translated": true,
+   "original_title": "FED'S WALLER SAYS THE US MUST RELY ON PRODUCTIVITY GAINS TO DRIVE ECONOMIC GROWTH, WHILE BRENT CRUDE SETTLES 6% LOWER AT $84.77/BARREL. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095409",
+   "title": "Thống đốc Fed Waller: Tăng trưởng việc làm hàng tháng 0-50 nghìn sẽ là mức bình thường mới, GDP quý 4 khoảng 2,5%",
+   "translated": true,
+   "original_title": "FED'S WALLER EXPECTS MONTHLY JOB GROWTH OF 0–50K TO BECOME THE NEW NORMAL AND SEES Q4 GDP GROWTH AROUND 2.5%. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095408",
+   "title": "Thống đốc Fed Cook: Thị trường lao động Mỹ khá ổn định và cân bằng, tỷ lệ thất nghiệp vẫn là trọng tâm",
+   "translated": true,
+   "original_title": "FED'S COOK DESCRIBES THE US LABOR MARKET AS FAIRLY STABLE AND BROADLY BALANCED, WITH THE JOBLESS RATE REMAINING A KEY FOCUS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095407",
+   "title": "Thống đốc Fed Cook: Lạm phát lan rộng hơn, ổn định giá là ưu tiên chính sách hàng đầu",
+   "translated": true,
+   "original_title": "FED'S COOK SAYS INFLATION HAS BECOME MORE BROAD-BASED, MAKING PRICE STABILITY THE PRIMARY POLICY PRIORITY. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1095405",
+   "title": "Thống đốc Fed Cook: Cần ít nhất 2-3 lần tăng lãi suất nữa, các lần tăng trước chưa đủ kiểm soát lạm phát",
+   "translated": true,
+   "original_title": "FED'S COOK SAYS AT LEAST TWO OR THREE MORE RATE HIKES ARE NEEDED, WARNING THAT PREVIOUS INCREASES HAVE NOT BEEN SUFFICIENT TO CONTROL INFLATION. ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:ccf575d79b",
+   "title": "Nhà cung cấp của Samsung kiểm lỗi sản phẩm nhanh gấp 30 lần nhờ AI",
+   "translated": false,
+   "original_title": "Nhà cung cấp của Samsung kiểm lỗi sản phẩm nhanh gấp 30 lần nhờ AI",
+   "link": "https://bbw.vn/nha-cung-cap-cua-samsung-kiem-loi-san-pham-nhanh-gap-30-lan-nho-ai-62201.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:e65880bc71",
+   "title": "Khi gọi vốn không chỉ là thêm vốn",
+   "translated": false,
+   "original_title": "Khi gọi vốn không chỉ là thêm vốn",
+   "link": "https://bbw.vn/khi-goi-von-khong-chi-la-them-von-62200.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:4d90615db8",
+   "title": "Chuyển giao thế hệ: Dễ trao tài sản, khó bồi dưỡng năng lực",
+   "translated": false,
+   "original_title": "Chuyển giao thế hệ: Dễ trao tài sản, khó bồi dưỡng năng lực",
+   "link": "https://bbw.vn/chuyen-giao-the-he-de-trao-tai-san-kho-boi-duong-nang-luc-62195.html"
+  }
+ ],
+ "content_sha": "d21666fe13bc6dcc795859a141b1a4e6089d02e9dadf2192922526087b1caecb"
+}
