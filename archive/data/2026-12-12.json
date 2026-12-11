@@ -553,5 +553,44 @@
    "link": "https://bbw.vn/chuyen-giao-the-he-de-trao-tai-san-kho-boi-duong-nang-luc-62195.html"
   }
  ],
- "content_sha": "d21666fe13bc6dcc795859a141b1a4e6089d02e9dadf2192922526087b1caecb"
+ "content_sha": "d21666fe13bc6dcc795859a141b1a4e6089d02e9dadf2192922526087b1caecb",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "270bab35e2398a237aed75fcea9e440fa45aa4cc",
+   "published_at": "2026-12-12T06:45:40+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "344",
+   "sent_at": "2026-12-12T06:45:41+07:00",
+   "content_sha": "d21666fe13bc6dcc795859a141b1a4e6089d02e9dadf2192922526087b1caecb",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "344",
+     "sent_at": "2026-12-12T06:45:41+07:00",
+     "content_sha": "d21666fe13bc6dcc795859a141b1a4e6089d02e9dadf2192922526087b1caecb"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "f0a0a68716683031697e",
+   "sent_at": "2026-12-12T06:45:42+07:00",
+   "content_sha": "d21666fe13bc6dcc795859a141b1a4e6089d02e9dadf2192922526087b1caecb",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "f0a0a68716683031697e",
+     "sent_at": "2026-12-12T06:45:42+07:00",
+     "content_sha": "d21666fe13bc6dcc795859a141b1a4e6089d02e9dadf2192922526087b1caecb"
+    }
+   ]
+  }
+ }
 }
