@@ -1,0 +1,568 @@
+{
+ "date": "2026-12-15",
+ "dividends": [
+  {
+   "event": "Tạm ứng cổ tức đợt 1/2026 và chốt nốt cổ tức 2025, tổng tỷ lệ 11,8% bằng tiền (1.180 đồng/CP)",
+   "record_date": "2026-12-18",
+   "ref": "cafef:d53d6360fc",
+   "ticker": "TRA"
+  },
+  {
+   "event": "Tạm ứng cổ tức lần 2 đợt 2/2026 bằng tiền, tỷ lệ 27,5% (2.750 đồng/CP)",
+   "record_date": "2026-12-18",
+   "ref": "cafef:2562645558",
+   "ticker": "MSR"
+  },
+  {
+   "event": "Tạm ứng cổ tức đợt 1/2026 bằng tiền, tỷ lệ 2,5% (250 đồng/CP)",
+   "record_date": "2026-12-18",
+   "ref": "cafef:2562645558",
+   "ticker": "NLG"
+  },
+  {
+   "event": "Cổ tức năm 2025 bằng tiền, tỷ lệ 5% (500 đồng/CP)",
+   "record_date": "2026-12-18",
+   "ref": "cafef:2562645558",
+   "ticker": "MPC"
+  },
+  {
+   "event": "Tạm ứng cổ tức đợt 3/2026 bằng tiền, tỷ lệ 10% (1.000 đồng/CP)",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:c25a448aa8",
+   "ticker": "DHC"
+  }
+ ],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "CafeF/VnEconomy",
+   "text": "VN-Index đóng cửa phiên 14/12 tại 1.662,02 điểm (+0,12%), thanh khoản HOSE khoảng 8.332 tỷ đồng, khối ngoại bán ròng khoảng 455 tỷ đồng."
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Việt Nam cắt giảm phần lớn thuế quan trong thỏa thuận thương mại mới với Mỹ."
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Oracle vượt dự báo lợi nhuận quý 2, kéo hợp đồng tương lai chứng khoán Mỹ và nhóm công nghệ đi lên, giữa lo ngại làn sóng rót vốn AI của Big Tech gây áp lực lên thị trường."
+  },
+  {
+   "source": "CafeF",
+   "text": "TRA: Traphaco chốt tạm ứng cổ tức tổng tỷ lệ 11,8% bằng tiền ngay sau kết luận thanh tra về loạt sai phạm, ĐKCC 18/12."
+  },
+  {
+   "source": "Vietcombank/SJC",
+   "text": "Giá vàng SJC trong nước 131,5 - 135,5 triệu đồng/lượng; USD/VND tại Vietcombank bán ra 26.180 đồng."
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:30b39984dd",
+     "title": "TRA: 'Ông lớn' làm ăn ra sao trước khi kết luận thanh tra được công bố?"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:d09b2f34de",
+     "title": "Từ lời hứa 'đầu tư vào Nhật Nam không bao giờ mất' đến vụ lừa 5.000 tỷ đồng"
+    },
+    {
+     "ref": "vnexpress:fb672e5bf5",
+     "title": "Bí thư Đặc khu Cát Hải bị bắt vì nhận hối lộ"
+    },
+    {
+     "ref": "vnexpress:5425cbe6b3",
+     "title": "Đường dây cho vay qua Moneyveo, lãi hơn 1.000% mỗi năm bị triệt phá"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:5e1edf9052",
+     "title": "TRA: Bất ngờ về tỷ lệ sở hữu tại công ty dược vừa bị Thanh tra nêu tên"
+    },
+    {
+     "ref": "google-news-ph-p-l:0df66adaa6",
+     "title": "Nhóm doanh nghiệp dược vi phạm đã nộp, hoàn trả người mua hơn 73 tỷ đồng - Báo Dân trí"
+    },
+    {
+     "ref": "google-news-ph-p-l:7f408f6a89",
+     "title": "PSI: Bị xử phạt gần 200 triệu đồng, nhiều nghị quyết HĐQT chưa được công bố"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+1,92 điểm (+0,12%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.662,02 điểm"
+   },
+   {
+    "change": "+1,49 điểm (+0,66%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "228,32 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "8.332 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng khoảng 455 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "131,5 - 135,5 triệu/lượng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.180 đồng"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ giảm điểm trong phiên 14/12 do áp lực chốt lời nhóm công nghệ, với S&P 500 giảm 1,15%, Dow Jones giảm 1,01% và Nasdaq giảm 1,18%; Oracle là điểm sáng hiếm hoi sau khi báo lãi vượt dự báo. Giá dầu WTI nhích nhẹ 0,09% lên 77,3 USD/thùng trong khi Brent giảm 0,39% xuống 84,4 USD/thùng; vàng thế giới giảm 1,68% còn 3.681 USD/ounce và Bitcoin lao dốc 4,22% xuống 45.578 USD. Trong nước, VN-Index đóng cửa phiên 14/12 tại 1.662,02 điểm, tăng nhẹ 0,12%; thanh khoản khớp lệnh HOSE đạt khoảng 8.332 tỷ đồng và khối ngoại tiếp tục bán ròng khoảng 455 tỷ đồng, tập trung xả mạnh một cổ phiếu ngân hàng. Giá vàng SJC giao dịch quanh 131,5-135,5 triệu đồng/lượng, tỷ giá USD/VND tại Vietcombank niêm yết mua 25.800 - bán 26.180 đồng.",
+  "tiles": [
+   {
+    "change_pct": -1.15,
+    "label": "S&P 500",
+    "value": "6.984,6"
+   },
+   {
+    "change_pct": -1.01,
+    "label": "Dow Jones",
+    "value": "48.499,6"
+   },
+   {
+    "change_pct": -1.18,
+    "label": "Nasdaq",
+    "value": "23.308,8"
+   },
+   {
+    "change_pct": 0.09,
+    "label": "Dầu WTI",
+    "value": "77,3 USD"
+   },
+   {
+    "change_pct": -0.39,
+    "label": "Dầu Brent",
+    "value": "84,4 USD"
+   },
+   {
+    "change_pct": -1.68,
+    "label": "Vàng thế giới",
+    "value": "3.681 USD"
+   },
+   {
+    "change_pct": -4.22,
+    "label": "Bitcoin",
+    "value": "45.578 USD"
+   },
+   {
+    "change_pct": 0.4,
+    "label": "DXY",
+    "value": "105,93"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:8f078c5e21",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn"
+    },
+    {
+     "ref": "cafef:ee05421418",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán"
+    },
+    {
+     "ref": "cafef:ef3dbcd87f",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?"
+    },
+    {
+     "ref": "cafef:0eae3868a7",
+     "title": "PNJ: Chính thức 'chia tay' công ty cầm đồ sau 9 tháng thành lập"
+    },
+    {
+     "ref": "cafef:9acf2166ba",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board"
+    },
+    {
+     "ref": "cafef:d53d6360fc",
+     "title": "TRA: Chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ"
+    },
+    {
+     "ref": "cafef:2b356295ce",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá"
+    },
+    {
+     "ref": "cafef:f622c036cc",
+     "title": "Một tập đoàn Mỹ \"rót\" hơn 2.000 tỷ đồng xây dựng nhà máy ở Đồng Nai, đăng ký sản xuất hơn 88 triệu sản phẩm mỗi năm, gồm linh kiện cho iPad và Mac"
+    },
+    {
+     "ref": "cafef:f5bd45cdbc",
+     "title": "'Siết' giới hạn đầu tư trái phiếu: Các công ty chứng khoán đang rót vốn ra sao?"
+    },
+    {
+     "ref": "cafef:7c6469825a",
+     "title": "F88 tiến thêm một bước lên HoSE, đăng ký niêm yết hơn 231 triệu cổ phiếu"
+    },
+    {
+     "ref": "cafef:e8ffaf8192",
+     "title": "FPT: Bắt tay đối tác Mỹ xây trung tâm đặc biệt tại Việt Nam, dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước Tô Lâm"
+    },
+    {
+     "ref": "cafef:52cf1cbe93",
+     "title": "PNJ: Vì sao liên tục 'cháy hàng'?"
+    },
+    {
+     "ref": "cafef:fadd5abe2f",
+     "title": "VHM: Bất ngờ tăng giá mạnh"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:1546e37fa6",
+     "title": "TVC: Doanh nghiệp do ông Phạm Thanh Tùng sáng lập muốn mua 8,71% vốn"
+    },
+    {
+     "ref": "vietstock:5f82a76481",
+     "title": "BVB: Dự án 3A-3B Tôn Đức Thắng bỏ chức năng căn hộ, chủ đầu tư hoàn cọc 900 tỷ, chịu phạt 72 tỷ"
+    },
+    {
+     "ref": "vietstock:d4c97d37c8",
+     "title": "\"Lạ mà quen\" công ty 1 tháng tuổi trúng 5 lô đất và 3,790 căn hộ Thủ Thiêm hơn 18.3 ngàn tỷ"
+    },
+    {
+     "ref": "vietstock:0391e6b141",
+     "title": "ELC: Giao dịch sôi động sau khi thị giá rớt hơn 50%"
+    },
+    {
+     "ref": "vietstock:fc431c0464",
+     "title": "Góc nhìn 15/12: Có thể kéo dài trạng thái đi ngang"
+    },
+    {
+     "ref": "vietstock:c0e9154bad",
+     "title": "VJC: Khai trương đường bay Nha Trang - Singapore, tăng cường kết nối du lịch và thương mại khu vực"
+    },
+    {
+     "ref": "vietstock:c8045158fa",
+     "title": "Phó Tổng Giám đốc VietCredit mua thành công hơn 1,2 triệu cổ phiếu"
+    },
+    {
+     "ref": "vietstock:8f4361f79d",
+     "title": "DIG: Khu Trung tâm Chí Linh còn 21ha chưa giải phóng mặt bằng trước hạn chót tháng 2/2027"
+    },
+    {
+     "ref": "vietstock:39ed56b0bf",
+     "title": "PLX: Chào bán cao hơn nhiều so với thị giá, chưa thoái được vốn tại PCC"
+    },
+    {
+     "ref": "vietstock:e700a57e11",
+     "title": "SHB: Khởi công Trụ sở chính tại lõi Thủ đô"
+    },
+    {
+     "ref": "vietstock:355b2d96af",
+     "title": "GEL: Muốn cùng Viconship làm cảng 12 ngàn tỷ trên đảo Long Sơn"
+    },
+    {
+     "ref": "vietstock:7d7c843340",
+     "title": "VNS: Gia đình lãnh đạo nâng sở hữu vượt 51%; Xuân Cầu Holdings rời Viwaseen"
+    },
+    {
+     "ref": "vietstock:1cf82ed44b",
+     "title": "LCG: Thành viên HĐQT đăng ký bán 8 triệu cổ phiếu, dự kiến rời ghế cổ đông lớn"
+    },
+    {
+     "ref": "vietstock:1d3757898b",
+     "title": "HHP, GMD và VHM có gì hấp dẫn?"
+    },
+    {
+     "ref": "vietstock:a03568026e",
+     "title": "Tín dụng trên địa bàn TPHCM 11 tháng tăng 15.2%"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:8aa527a7f6",
+     "title": "Dragon Capital: Định giá thị trường hiện đã phản ánh phần lớn áp lực huy động vốn trong năm nay"
+    },
+    {
+     "ref": "vneconomy:41e7187990",
+     "title": "Chứng khoán Mỹ giao dịch 23 giờ mỗi ngày: Thanh khoản trên thị trường châu Á thêm áp lực?"
+    },
+    {
+     "ref": "vneconomy:f26367908b",
+     "title": "Ba ngân hàng trung ương được dự báo tăng lãi suất trong tuần này"
+    },
+    {
+     "ref": "vneconomy:46726ab127",
+     "title": "Thanh khoản đang ở vùng VN-Index 1000 điểm: Khi các sổ tiết kiệm lãi suất cao tất toán, tiền mới về chứng khoán?"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:9815b9743b",
+     "title": "AFX: Một tổ chức mua vào 1,74 triệu cổ phiếu và trở thành cổ đông lớn"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:cd3dcabd0b",
+     "title": "RYG: Chủ tịch HĐQT bị bán giải chấp thêm 270.600 cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4bf9a677cd",
+     "title": "Trung Quốc chi hơn 92 tỷ USD nhập hàng hóa Việt Nam - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:1614fbdd61",
+     "title": "Xuất nhập khẩu của Bắc Ninh, TP.HCM, Phú Thọ vượt 600 tỷ USD, dẫn đầu cả nước - Tin nhanh chứng khoán"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:3e9fd1743f",
+     "title": "Đúng 2 tuần nữa, hàng triệu nhà đầu tư chứng khoán sẽ chứng kiến một thay đổi mang tính lịch sử"
+    },
+    {
+     "ref": "markettimes:c8918185dd",
+     "title": "Dòng tiền \"bắt đáy\" được kích hoạt, CTCK hé lộ 6 nhóm cổ phiếu tiềm năng có thể giải ngân"
+    },
+    {
+     "ref": "markettimes:8dc76889f1",
+     "title": "Lãi suất huy động hạ nhiệt, vì sao thanh khoản chứng khoán vẫn \"xuống đáy\"?"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:43935bdb2c",
+     "title": "Đầu tư cho dự án sản xuất, lợi nhuận bao nhiêu là có thể xuống tiền?"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:6143cd2a2f",
+     "title": "Việt Nam đề xuất 3 định hướng chiến lược với G20 và các đối tác"
+    },
+    {
+     "ref": "vnbusiness:1e55cafa82",
+     "title": "Từ bất động sản sang chứng khoán: Hiệu ứng domino của áp lực dòng tiền"
+    },
+    {
+     "ref": "vnbusiness:c13450edba",
+     "title": "Thủy sản, dệt may xuất khẩu ‘gỡ thế khó’ để giữ lãi"
+    },
+    {
+     "ref": "vnbusiness:b758d4ad20",
+     "title": "Giới đầu cơ bất động sản mắc kẹt khi lợi thế vốn rẻ không còn"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:ea651c2168",
+     "title": "EVN còn hơn 17.500 tỷ chưa tính vào giá điện, người dân có phải trả thêm?"
+    },
+    {
+     "ref": "ti-n-phong:d22e0af6bd",
+     "title": "BSR: Khai trương Trung tâm Đổi mới sáng tạo tại Đà Nẵng"
+    },
+    {
+     "ref": "ti-n-phong:022c1e1eb1",
+     "title": "Kiến nghị chuyển bảo hiểm xe máy sang tự nguyện, Bộ Tài chính nói gì?"
+    },
+    {
+     "ref": "ti-n-phong:a8c25ea8a1",
+     "title": "Luật Đất đai 2026: Gỡ điểm nghẽn ra sao cho thị trường bất động sản?"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:084444ea7a",
+     "title": "Điện đi trước đón nhịp tăng trưởng hai con số – Bài 1: Những dây chuyền mới - Bnews.vn"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:3fa94ed861",
+     "title": "C47: Báo cáo kết quả giao dịch cổ phiếu của tổ chức có liên quan đến Người nội bộ Công ty TNHH VP Invest"
+    },
+    {
+     "ref": "hose:bb0eb79c01",
+     "title": "C47: Báo cáo kết quả đợt chào mua công khai cổ phiếu C47 của Công ty TNHH VP Invest"
+    },
+    {
+     "ref": "hose:14bde38282",
+     "title": "DPR: Báo cáo kết quả phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:711cd7e00c",
+   "title": "Làn sóng rót vốn ồ ạt vào AI của Big Tech đang gây áp lực lên thị trường",
+   "translated": true,
+   "original_title": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure",
+   "link": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure"
+  },
+  {
+   "ref": "bloomberg:3b9f45a7a0",
+   "title": "Hợp đồng tương lai chứng khoán Mỹ tăng nhờ Oracle vượt dự báo lợi nhuận, kéo nhóm công nghệ đi lên",
+   "translated": true,
+   "original_title": "US Stock Futures Rise as Oracle Beat Lifts Tech: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:f41962389c",
+   "title": "Ngân hàng trung ương Australia (RBA) bán khoảng 36 tấn vàng, gần một nửa lượng dự trữ",
+   "translated": true,
+   "original_title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings"
+  },
+  {
+   "ref": "bloomberg:9f805905b7",
+   "title": "Chiến dịch chống tham nhũng của ông Tập khiến quan chức Trung Quốc e ngại đầu tư",
+   "translated": true,
+   "original_title": "Xi’s Corruption Clampdown Makes Officials Too Scared to Invest",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/xi-s-corruption-clampdown-makes-officials-too-scared-to-invest"
+  },
+  {
+   "ref": "bloomberg:46a9932079",
+   "title": "Việt Nam cắt giảm phần lớn thuế quan trong thỏa thuận thương mại mới với Mỹ",
+   "translated": true,
+   "original_title": "Vietnam Cuts Most Tariffs in New Trade Deal With US",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/vietnam-cuts-most-tariffs-in-new-trade-deal-with-us-video"
+  },
+  {
+   "ref": "tg-marketfeed:1096584",
+   "title": "Đại diện Thương mại Mỹ: Ấn Độ cam kết mua 500 tỷ USD hàng hóa Mỹ trong 5 năm, Mỹ vẫn giữ thuế quan để bảo vệ lao động trong nước",
+   "translated": true,
+   "original_title": "US TRADE REPRESENTATIVE GREER SAYS INDIA HAS COMMITTED TO BUY $500B OF US PRODUCTS OVER FIVE YEARS, INCLUDING ENERGY, AIRCRAFT, TECHNOLOGY AND COAL; THE DEAL RETAINS TARIFFS TO PROTECT US WORKERS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1096564",
+   "title": "Ấn Độ và Việt Nam cam kết mở cửa thị trường hơn cho doanh nghiệp Mỹ trong các thỏa thuận thương mại - FT",
+   "translated": true,
+   "original_title": "INDIA AND VIETNAM PLEDGE BETTER ACCESS FOR US COMPANIES IN TRADE DEALS – FT ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1096583",
+   "title": "Chỉ báo rủi ro tín dụng của Oracle hạ nhiệt sau khi doanh thu vượt dự báo",
+   "translated": true,
+   "original_title": "ORACLE CREDIT RISK GAUGE EASES AFTER REVENUE TOPS ESTIMATES - BBG ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1096578",
+   "title": "Bitcoin rơi xuống dưới 46.000 USD, Ethereum dưới 1.400 USD; 145 triệu USD bị thanh lý trong 5 phút",
+   "translated": true,
+   "original_title": "JUST IN: BITCOIN FALLS UNDER $46,000 AND ETH DROPS BELOW $1,400 $145,000,000 LIQUIDATED FROM THE CRYPTO MARKET IN THE PAST 5 MINUTES. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1096568",
+   "title": "Đàm phán sáp nhập giữa Nscale và Ionic Digital đổ vỡ; Google và Broadcom cũng từng tiếp cận Nscale hồi tháng trước",
+   "translated": true,
+   "original_title": "NSCALE'S MERGER TALKS WITH IONIC DIGITAL COLLAPSE WITHOUT A DEAL; GOOGLE AND BROADCOM HAD ALSO APPROACHED NSCALE LAST MONTH, ACCORDING TO SOURCES. NSCALE SOUGHT THE MERGER PARTLY DUE TO IONIC'S LARGE CASH BALANCE. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1096571",
+   "title": "Nhiều bang của Mỹ kiện nhằm chặn quy định liên bang mới về thị trường dự đoán",
+   "translated": true,
+   "original_title": "US STATES SUE TO BLOCK NEW FEDERAL RULES ON PREDICTION MARKETS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1096587",
+   "title": "Chỉ số ASX 200 của Australia giảm 0,6% xuống 8.810,40 điểm trong phiên sáng",
+   "translated": true,
+   "original_title": "ASX 200 FALLS 0.6% TO 8,810.40 IN EARLY TRADE. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:419238",
+   "title": "Quỹ ETF vàng lớn nhất thế giới SPDR Gold Trust cho biết lượng nắm giữ giảm 5,129 tấn so với ngày trước đó, hiện ở mức 1.028,735 tấn.",
+   "translated": false,
+   "original_title": "🔴 Quỹ ETF vàng lớn nhất thế giới SPDR Gold Trust cho biết lượng nắm giữ giảm 5,129 tấn so với ngày trước đó, hiện ở mức 1.028,735 tấn.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:419230",
+   "title": "Giám đốc tài chính của Oracle (ORCL.N) cho biết công ty không thu được khoản trả trước lớn nào trong quý hai, trong khi khoản trả trước của quý một vượt 11 tỷ USD. Dòng tiền thu về từ các hợp đồng trả trước tùy chỉnh sẽ diễn biến không đồng đều.",
+   "translated": false,
+   "original_title": "Giám đốc tài chính của Oracle (ORCL.N) cho biết công ty không thu được khoản trả trước lớn nào trong quý hai, trong khi khoản trả trước của quý một vượt 11 tỷ USD. Dòng tiền thu về từ các hợp đồng trả trước tùy chỉnh sẽ diễn biến không đồng đều.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:419226",
+   "title": "Giám đốc tài chính của Oracle (ORCL.N) cho biết công ty dự kiến biên lợi nhuận hoạt động trong quý III và quý IV sẽ giảm \"nhẹ\" do ảnh hưởng từ việc đẩy nhanh tiến độ dự án Shackerford.",
+   "translated": false,
+   "original_title": "Giám đốc tài chính của Oracle (ORCL.N) cho biết công ty dự kiến biên lợi nhuận hoạt động trong quý III và quý IV sẽ giảm \"nhẹ\" do ảnh hưởng từ việc đẩy nhanh tiến độ dự án Shackerford.",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110664",
+   "title": "BTIG cảnh báo \"VIXmas\": tín hiệu Nasdaq chỉ xuất hiện trong 4 thị trường giá xuống đã quay trở lại",
+   "translated": false,
+   "original_title": "(Tiêu điểm) BTIG cảnh báo \"VIXmas\": Tín hiệu Nasdaq chỉ xuất hiện trong 4 thị trường giá xuống đã quay trở lại Chi tiết xem tại: https://dubaotiente.net/tieu-diem/btig-canh-bao-vixmas-tin-hieu-nasdaq-chi-xuat-hien-trong-4-thi-truong-gia-xuong-da-quay-tro-lai-115319.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110663",
+   "title": "IEA: Tồn kho dầu có thể tiếp tục giảm sang năm 2027 nếu đà phục hồi xuất khẩu vùng Vịnh đình trệ",
+   "translated": false,
+   "original_title": "(Tiêu điểm) IEA: Tồn kho dầu có thể tiếp tục giảm sang năm 2027 nếu đà phục hồi xuất khẩu vùng Vịnh đình trệ Chi tiết xem tại: https://dubaotiente.net/tieu-diem/iea-ton-kho-dau-co-the-tiep-tuc-giam-sang-nam-2027-neu-xuat-khau-vung-vinh-dinh-tre-115318.html",
+   "link": null
+  }
+ ],
+ "content_sha": "70ac2e80b17a5d5ad4acd59c0bcd9f29401ecf390a4a17c9875d85f938fc8ff7"
+}
