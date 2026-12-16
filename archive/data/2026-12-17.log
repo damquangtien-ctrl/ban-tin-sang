@@ -1,0 +1,43 @@
+
+########## CHAY LUC 2026-12-17 06:49:03 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-17, ban daily)
+   the gioi 26 tin · Viet Nam 58 tin / 10 bao · phap ly 8 tin · chot quyen 3 ma
+   CANH BAO [C9] world[22]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[23]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[24]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[25]: tin lấy từ nguồn trong nước 'VnEconomy'
+   THAT BAI: 1 loi
+      [C9] vietnam[9]: nguồn 'Google News Pháp lý' không nằm trong danh sách hợp lệ
+DUNG: kiem dinh that bai (exit 20)
+
+########## CHAY LUC 2026-12-17 06:49:24 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-17, ban daily)
+   the gioi 26 tin · Viet Nam 57 tin / 9 bao · phap ly 8 tin · chot quyen 3 ma
+   CANH BAO [C9] world[22]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[23]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[24]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[25]: tin lấy từ nguồn trong nước 'VnEconomy'
+   DAT: khong loi, 4 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-17 · the gioi 26 · Viet Nam 57 · phap ly 8
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-17.html
+
+=== 3/5 XUAT BAN ===
+Trang da phuc vu dung noi dung moi (lan kiem 3/6)
+Da xuat ban 2026-12-17: commit 50f3b12446df · sha noi dung 60d1d913ed9d5f1d
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 17/12 | content_sha 36f5dd803727 | commit 50f3b12446df
+   telegram user/928f6fc4179d OK message_id=347
+   zalo     user/593dd2adbb87 OK message_id=923d0d299c8ca6d5ff9a
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-17.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-17 06:49:59 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===

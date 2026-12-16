@@ -639,5 +639,44 @@
    "link": "https://vneconomy.vn/ngan-hang-trung-uong-australia-ban-gan-mot-nua-du-tru-vang.htm"
   }
  ],
- "content_sha": "36f5dd8037276ca0fa3bc4694c531b984416ec5b1b47e3a7e299f8ba697c16ae"
+ "content_sha": "36f5dd8037276ca0fa3bc4694c531b984416ec5b1b47e3a7e299f8ba697c16ae",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "50f3b12446dfd7c6a31042f02832bfe1cae5b512",
+   "published_at": "2026-12-17T06:49:57+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "347",
+   "sent_at": "2026-12-17T06:49:58+07:00",
+   "content_sha": "36f5dd8037276ca0fa3bc4694c531b984416ec5b1b47e3a7e299f8ba697c16ae",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "347",
+     "sent_at": "2026-12-17T06:49:58+07:00",
+     "content_sha": "36f5dd8037276ca0fa3bc4694c531b984416ec5b1b47e3a7e299f8ba697c16ae"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "923d0d299c8ca6d5ff9a",
+   "sent_at": "2026-12-17T06:49:59+07:00",
+   "content_sha": "36f5dd8037276ca0fa3bc4694c531b984416ec5b1b47e3a7e299f8ba697c16ae",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "923d0d299c8ca6d5ff9a",
+     "sent_at": "2026-12-17T06:49:59+07:00",
+     "content_sha": "36f5dd8037276ca0fa3bc4694c531b984416ec5b1b47e3a7e299f8ba697c16ae"
+    }
+   ]
+  }
+ }
 }
