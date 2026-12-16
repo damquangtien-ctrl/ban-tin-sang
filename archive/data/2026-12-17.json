@@ -1,0 +1,643 @@
+{
+ "date": "2026-12-17",
+ "dividends": [
+  {
+   "event": "Chi trả cổ tức tiền mặt tỷ lệ 241,4188% (khoảng 24.142 đồng/cổ phiếu)",
+   "record_date": "2026-12-23",
+   "ref": "cafef:14abd71284",
+   "ticker": "TMB"
+  },
+  {
+   "event": "Phát hành cổ phiếu thưởng tỷ lệ 100:183 từ quỹ đầu tư phát triển",
+   "record_date": "2026-12-23",
+   "ref": "cafef:e5736a0620",
+   "ticker": "TMB"
+  },
+  {
+   "event": "Phát hành cổ phiếu thưởng tỷ lệ 100:10 (hơn 10,6 triệu cổ phiếu)",
+   "record_date": "2026-12-25",
+   "ref": "tin-nhanh-ch-ng-kho-n:5da317f566",
+   "ticker": "DHC"
+  }
+ ],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Vietstock",
+   "text": "VN-Index giảm nhẹ 1,58 điểm xuống 1.657,6 điểm phiên 16/12, thanh khoản HOSE giảm 24,5% còn 12.342 tỷ đồng, khối ngoại bán ròng gần 590 tỷ đồng"
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Chứng khoán Mỹ tăng mạnh đêm qua, giá dầu WTI tăng hơn 3% sau vụ tấn công tàu chở dầu; chứng khoán châu Á được dự báo tăng theo nhờ đặt cược vào AI"
+  },
+  {
+   "source": "CafeF",
+   "text": "NCB (NVB) dự kiến chào bán riêng lẻ 3,3 tỷ cổ phiếu, huy động khoảng 33.000 tỷ đồng, nâng vốn điều lệ lên 62.280 tỷ đồng"
+  },
+  {
+   "source": "CafeF",
+   "text": "TMB chốt quyền nhận cổ tức tiền mặt tỷ lệ 241,4% và thưởng cổ phiếu 100:183 vào ngày 23/12/2026"
+  },
+  {
+   "source": "CafeF",
+   "text": "Truy tố cựu Chủ tịch tỉnh Đồng Nai Đinh Quốc Thái cùng 4 cấp phó trong vụ án đại gia Vũ Minh Lý"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:1270713eba",
+     "title": "Truy tố cựu Chủ tịch tỉnh Đồng Nai Đinh Quốc Thái và 4 cấp phó trong vụ án đại gia Vũ Minh Lý"
+    },
+    {
+     "ref": "cafef:b80f0ebb63",
+     "title": "DP3: Dược phẩm Trung ương 3 bị UBCKNN phạt 85 triệu đồng do chậm công bố thông tin"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:5a33ae14f2",
+     "title": "DSH: Đông Sơn Holdings bị xử phạt và truy thu thuế gần 211,3 triệu đồng"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:ab3255e56c",
+     "title": "Gần 14.000 bị hại được triệu tập trong vụ BĐS Nhật Nam lừa 5.000 tỷ đồng"
+    },
+    {
+     "ref": "vnexpress:178d008a3e",
+     "title": "Vụ làm giả hàng trăm nghìn lon sữa Ensure, Glucerna: Trả hồ sơ sau lời khai của nhân viên"
+    },
+    {
+     "ref": "vnexpress:083c19fe50",
+     "title": "'Cựu chủ tịch huyện bị lừa 171 tỷ' sắp ra tòa trong vụ Free Land dìm giá đất"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:bcb6e542ca",
+     "title": "Dấu hiệu vi phạm pháp luật trong việc Công ty Việt Mỹ trúng 8 gói thầu thiết bị y tế"
+    },
+    {
+     "ref": "google-news-ph-p-l:de87adb84b",
+     "title": "Công ty Zuellig Pharma Việt Nam phải chấn chỉnh hoạt động kê khai và kinh doanh thuốc"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-1,58 điểm (-0,1%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.657,6 điểm"
+   },
+   {
+    "change": "+4,48 điểm (+1,98%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "230,83 điểm"
+   },
+   {
+    "change": "-24,5% so với phiên trước",
+    "direction": "down",
+    "label": "Thanh khoản HOSE",
+    "value": "12.342 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~589 tỷ đồng"
+   },
+   {
+    "change": "đi ngang so với hôm trước",
+    "direction": "flat",
+    "label": "Vàng SJC",
+    "value": "131,5 - 135,5 triệu đồng/lượng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "26.260 đồng"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ đêm qua đồng loạt tăng mạnh, với S&P 500 tăng 1,17%, Dow Jones tăng 0,43% và Nasdaq tăng 1,48%, trong khi giá dầu WTI và Brent tăng lần lượt 3,52% và 2,18% sau vụ tấn công tàu chở dầu và tồn kho Mỹ giảm. Vàng thế giới giảm 1,2% xuống 3.693 USD/ounce, còn chỉ số USD (DXY) tăng 0,82% lên 106,59 điểm. Tại thị trường trong nước, VN-Index đóng cửa phiên 16/12 giảm nhẹ 1,58 điểm (-0,1%) xuống 1.657,6 điểm trong khi HNX-Index tăng 4,48 điểm (+1,98%) lên 230,83 điểm; thanh khoản HOSE giảm 24,5% so với phiên trước còn 12.342 tỷ đồng và khối ngoại tiếp tục bán ròng gần 590 tỷ đồng trên HOSE. Giá vàng SJC đi ngang ở mức 131,5 - 135,5 triệu đồng/lượng, còn tỷ giá USD/VND tại Vietcombank niêm yết mua vào 25.880 đồng - bán ra 26.260 đồng.",
+  "tiles": [
+   {
+    "change_pct": 1.17,
+    "label": "S&P 500",
+    "value": "6.974,1"
+   },
+   {
+    "change_pct": 0.43,
+    "label": "Dow Jones",
+    "value": "47.916,4"
+   },
+   {
+    "change_pct": 1.48,
+    "label": "Nasdaq",
+    "value": "23.448,5"
+   },
+   {
+    "change_pct": 3.52,
+    "label": "Dầu WTI",
+    "value": "78,8 USD"
+   },
+   {
+    "change_pct": 2.18,
+    "label": "Dầu Brent",
+    "value": "85,0 USD"
+   },
+   {
+    "change_pct": -1.2,
+    "label": "Vàng thế giới",
+    "value": "3.693 USD"
+   },
+   {
+    "change_pct": -0.75,
+    "label": "Bitcoin",
+    "value": "43.904 USD"
+   },
+   {
+    "change_pct": 0.82,
+    "label": "DXY",
+    "value": "106,59"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:264b5aa544",
+     "title": "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp"
+    },
+    {
+     "ref": "cafef:5c6b5fa949",
+     "title": "VIC: Cổ phiếu Vingroup \"gánh còng lưng\", VN-Index vẫn mất 127 điểm trong năm 2026"
+    },
+    {
+     "ref": "cafef:cfb2781c12",
+     "title": "FPT: FPT vừa đón tin vui tại nền kinh tế lớn thứ tư châu Á"
+    },
+    {
+     "ref": "cafef:c1cf52dbc4",
+     "title": "NVB: Cổ phiếu NCB tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục hơn 33.000 tỷ đồng"
+    },
+    {
+     "ref": "cafef:504171063d",
+     "title": "Khi nào thị trường chứng khoán bước vào \"sóng\" tăng mới?"
+    },
+    {
+     "ref": "cafef:f6162ff2e5",
+     "title": "Tỷ phú Nguyễn Thị Phương Thảo xuất hiện tại lễ trao quyết định đầu tư hai siêu đô thị hơn 476.000 tỷ đồng"
+    },
+    {
+     "ref": "cafef:a0caf15ec1",
+     "title": "Cuộc đua mở rộng chuỗi bán lẻ năm 2027: MWG, FRT có gì đáng chú ý?"
+    },
+    {
+     "ref": "cafef:856e0fa0ac",
+     "title": "Ông lớn Hàn Quốc rót thêm hơn 900 triệu USD vào Hải Phòng"
+    },
+    {
+     "ref": "cafef:244388d90a",
+     "title": "MWG: CDH Investments sẽ mua tối đa 10% cổ phần chuỗi điện máy tại Indonesia của MWG"
+    },
+    {
+     "ref": "cafef:2da75865fc",
+     "title": "DCL: Cổ phiếu Dược phẩm Cửu Long giảm sàn 20 phiên liên tiếp, mất hơn 76% giá trị"
+    },
+    {
+     "ref": "cafef:0a4b2c926e",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục"
+    },
+    {
+     "ref": "cafef:7e4b429659",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco"
+    },
+    {
+     "ref": "cafef:d7366fd79d",
+     "title": "VanEck và Xtrackers sắp cơ cấu danh mục: NVL được mua mạnh, SHB và VCI đối mặt áp lực bán triệu cổ phiếu"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:bb7c87becf",
+     "title": "Vượt mốc xuất nhập khẩu 1.000 tỷ USD, chuỗi cung ứng Việt Nam đối mặt bài toán xuất xứ và ESG"
+    },
+    {
+     "ref": "vietstock:1c38dc1b6a",
+     "title": "ACG: Gỗ An Cường nhận chuyển nhượng vốn của nhà máy Đồng Nai từ Chủ tịch Lê Đức Nghĩa"
+    },
+    {
+     "ref": "vietstock:fcb8748931",
+     "title": "Quy mô thương vụ M&A ngày càng lớn và chịu áp lực minh bạch trước thềm năm 2027"
+    },
+    {
+     "ref": "vietstock:b4494922bb",
+     "title": "Chuyên gia DNSE: Hiệp định ART tháo gỡ bất định, tạo nền tảng cho thị trường chứng khoán năm 2027"
+    },
+    {
+     "ref": "vietstock:0c5004bab2",
+     "title": "DLG: Đức Long Gia Lai khất nợ hơn 270 tỷ đồng gốc trái phiếu sau gần 7 năm quá hạn"
+    },
+    {
+     "ref": "vietstock:4ef062b160",
+     "title": "Dragon Capital Việt Nam dự chi 300 tỷ vào đợt IPO của Chứng khoán HD"
+    },
+    {
+     "ref": "vietstock:83490e795c",
+     "title": "LSG: Chào bán 165 triệu cổ phiếu giá 10.000 đồng/cp cho dự án Dragon Riverside City, HDS cam kết mua hết phần \"ế\""
+    },
+    {
+     "ref": "vietstock:1189f72854",
+     "title": "VPB: VPBank lấy ý kiến cổ đông về việc lập ngân hàng con tại VIFC"
+    },
+    {
+     "ref": "vietstock:08a24e4645",
+     "title": "VPH: Công ty liên kết được chuyển hơn 8ha đất nông nghiệp làm khu dân cư gần 1.300 tỷ đồng ở TPHCM"
+    },
+    {
+     "ref": "vietstock:ff89c8e9f7",
+     "title": "Quỹ Singapore lãi \"khủng\" khi đầu tư vào doanh nghiệp nông nghiệp Việt Nam"
+    },
+    {
+     "ref": "vietstock:07e03e0a82",
+     "title": "Những ngành nào hưởng lợi từ Hiệp định ART?"
+    },
+    {
+     "ref": "vietstock:0d6cd33806",
+     "title": "Amata hạ giá thoái vốn hai công ty đô thị dịch vụ tại Long Thành, đổi bên mua sang nhà đầu tư cá nhân"
+    },
+    {
+     "ref": "vietstock:005b29de45",
+     "title": "BKAV Pro còn nợ gần 7,1 tỷ đồng tiền lãi trái phiếu tới hạn"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:4f68ccb292",
+     "title": "Cổ phiếu chứng khoán \"bốc hơi\" 20% trong năm 2026, cơ hội định giá hấp dẫn"
+    },
+    {
+     "ref": "vneconomy:4d51314846",
+     "title": "CEO PYN Fund Management: Tiềm năng gia tăng giá trị được tích lũy dần, đến thời điểm sẽ bùng nổ"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:9c9717b014",
+     "title": "Thị trường tài chính 24h: Định giá thị trường đã ở mức thấp trong 5 năm"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4483c0e5a6",
+     "title": "PDV: PVT Logistics ước lợi nhuận trước thuế 128 tỷ đồng năm 2026, định hướng phát triển đội tàu năm 2027"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:082ef5c740",
+     "title": "VGT: Vinatex sắp chi 250 tỷ đồng tạm ứng cổ tức, đặt mục tiêu tăng trưởng 10% năm 2027"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:8dd3eba7f8",
+     "title": "Đề xuất nâng hạn mức chào giá trực tuyến lên 10 tỷ đồng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:679b33bf8a",
+     "title": "Thu ngân sách vượt dự toán sau 11 tháng, giải ngân đầu tư công tăng hơn 21%"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:eca910d8a3",
+     "title": "KDC: Phó tổng giám đốc Kido đăng ký mua 1 triệu cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:f300b0dcad",
+     "title": "TCB: 411 nhân viên Techcombank chi gần 296,5 tỷ đồng mua cổ phiếu ESOP giá 10.000 đồng/cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:a6bbb7f1da",
+     "title": "PIT: Cổ đông lớn nhất PITCO muốn thoái hết 32,31% vốn sau 6 lần chào bán thất bại"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:cf69a3049d",
+     "title": "Xuất khẩu dệt may 2027 và tác động từ kết thúc đàm phán Hiệp định ART"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:d52f9b9e3b",
+     "title": "Việt Nam tiếp nhận 2 hiệp định vay 511,22 triệu USD từ Ngân hàng Thế giới"
+    },
+    {
+     "ref": "b-o-u-t:292b2e4717",
+     "title": "Gần 90% người mua nhà phải vay vốn: Gỡ pháp lý cho thị trường bất động sản là chưa đủ"
+    },
+    {
+     "ref": "b-o-u-t:732e2f6214",
+     "title": "Bổ sung ngành, nghề ưu đãi thuế thu nhập doanh nghiệp liên quan đến công nghệ cao"
+    },
+    {
+     "ref": "b-o-u-t:ba9cc66d89",
+     "title": "Nhật Bản chi hơn 29 tỷ USD mua hàng hóa từ Việt Nam"
+    },
+    {
+     "ref": "b-o-u-t:db1ad4ab53",
+     "title": "FPT: FPT hợp tác với ExperienceFlow thúc đẩy chuyển đổi AI cho doanh nghiệp toàn cầu"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:904e066829",
+     "title": "NCT: Doanh nghiệp giữ 670 tỷ đồng tiền mặt, không nợ vay, dự kiến cổ tức tiền mặt tỷ lệ 100% năm 2026"
+    },
+    {
+     "ref": "markettimes:aeeabd652b",
+     "title": "PNJ: Thị trường phân hóa mạnh, PNJ tăng trần phiên thứ 4 liên tiếp"
+    },
+    {
+     "ref": "markettimes:1ddb4619e9",
+     "title": "Công ty chứng khoán nào đang nắm giữ nhiều trái phiếu nhất?"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:2e3d68e99c",
+     "title": "Xuất khẩu nông, lâm, thủy sản hướng tới mốc 80 tỷ USD năm 2027"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:17b4c5617a",
+     "title": "Hiệp định thương mại Việt - Mỹ: 'Sân chơi đã mở, còn chơi thế nào do doanh nghiệp'"
+    },
+    {
+     "ref": "ti-n-phong:eece7ee606",
+     "title": "Thứ trưởng Bộ Xây dựng nói yếu tố quan trọng cho thị trường bất động sản"
+    },
+    {
+     "ref": "ti-n-phong:6a6a1f6b8e",
+     "title": "Đề xuất mở rộng 24 nhà máy thủy điện: Tránh tính sai hiệu quả, đầu tư dàn trải"
+    },
+    {
+     "ref": "ti-n-phong:9ac735400c",
+     "title": "NAB: Nam A Bank công bố hoàn tất phát hành cổ phiếu riêng lẻ cho nhà đầu tư lựa chọn, hướng đến các chuẩn mực quốc tế"
+    },
+    {
+     "ref": "ti-n-phong:fa81fcbd62",
+     "title": "NAB: Nam A Bank và Norfund bắt tay hợp tác hỗ trợ doanh nghiệp vừa và nhỏ, dự án xanh tại Việt Nam"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:c790583314",
+     "title": "VIB: Báo cáo thay đổi sở hữu của các cổ đông lớn liên quan (Unicap, Beston, Bellmont)"
+    },
+    {
+     "ref": "hose:f54183f59d",
+     "title": "TNC: Thông báo mời tham dự cuộc họp ĐHĐCĐ bất thường năm 2026"
+    },
+    {
+     "ref": "hose:69ac25c1b5",
+     "title": "ADP: Thông báo về ngày đăng ký cuối cùng chi trả cổ tức đợt 3 năm tài chính 2026 bằng tiền"
+    },
+    {
+     "ref": "hose:178a97808e",
+     "title": "CTD: Nghị quyết HĐQT thông qua việc phân phối lại cổ phiếu ESOP 2025"
+    },
+    {
+     "ref": "hose:40db574795",
+     "title": "HT1: Quyết định của HĐQT về việc chấp thuận chủ trương giao dịch với Công ty Cổ phần Logistics VICEM"
+    },
+    {
+     "ref": "hose:412d4c774d",
+     "title": "SAM: Báo cáo kết quả giao dịch cổ phiếu của tổ chức có liên quan đến Người nội bộ Tổng Công ty Cổ phần Bảo hiểm Hùng Vương"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:d72430f8ad",
+   "title": "Trái phiếu Trung Quốc có thể lập kỷ lục mới năm 2027 khi chính sách nới lỏng được kỳ vọng",
+   "translated": true,
+   "original_title": "Chinese Bonds Set to Smash More Records in 2027 With Easing Eyed",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed"
+  },
+  {
+   "ref": "bloomberg:9982bbae06",
+   "title": "Philippines dự kiến tăng lãi suất để kiềm chế lạm phát dù tăng trưởng yếu và còn nhiều bất định",
+   "translated": true,
+   "original_title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty"
+  },
+  {
+   "ref": "bloomberg:723c1194cf",
+   "title": "Lãnh đạo EU bật đèn xanh để ông De Cos kế nhiệm bà Lagarde tại ECB",
+   "translated": true,
+   "original_title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-ecb"
+  },
+  {
+   "ref": "bloomberg:0e671378aa",
+   "title": "Tăng trưởng ì ạch của New Zealand cho thấy RBNZ sẽ tăng lãi suất từng bước",
+   "translated": true,
+   "original_title": "New Zealand’s Sluggish Expansion Suggests Gradual RBNZ Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/new-zealand-economy-grew-less-than-forecast-on-soft-spending"
+  },
+  {
+   "ref": "bloomberg:f23a81738d",
+   "title": "Chứng khoán châu Á được dự báo tăng nhờ đặt cược vào AI và giá dầu đi lên",
+   "translated": true,
+   "original_title": "Asian Stocks to Climb on AI Trade Bets, Oil Gains: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap"
+  },
+  {
+   "ref": "tg-marketfeed:1098356",
+   "title": "Mỹ và Colombia về cơ bản hoàn tất đàm phán thương mại đối ứng: Colombia xóa bỏ thuế quan, hạn ngạch còn lại với nông sản Mỹ, đổi lại nhận ưu đãi thuế quan từ Mỹ",
+   "translated": true,
+   "original_title": "US AND COLOMBIA SUBSTANTIALLY CONCLUDE RECIPROCAL TRADE NEGOTIATIONS COLOMBIA TO ELIMINATE REMAINING TARIFFS, QUOTAS AND NON-TARIFF BARRIERS ON US AGRICULTURAL IMPORTS. US TO PROVIDE PREFERENTIAL OR MOST-FAVOURED-NATION TREATMENT TO CERTAIN COLOMBIAN EXPORTS. COLOMBIA TO STREAMLINE APPROVALS FOR US PHARMACEUTICALS AND MEDICAL DEVICES. COLOMBIA'S DE LA ESPRIELLA SAYS US TARIFFS ON SOME COLOMBIAN GO",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1098355",
+   "title": "Thượng viện Mỹ thông qua lệnh cấm xe Trung Quốc đến ít nhất năm 2042",
+   "translated": true,
+   "original_title": "US SENATE APPROVES PROHIBITION ON CHINESE VEHICLES THROUGH AT LEAST 2042 ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1098333",
+   "title": "Meta ra mắt mô hình AI Muse Video 2 và Muse Image 2, Muse Video 2 có thể tạo video dài tới 30 giây",
+   "translated": true,
+   "original_title": "META LAUNCHES MUSE VIDEO 2 AND MUSE IMAGE 2 MODELS: MUSE VIDEO 2 GENERATES CLIPS UP TO 30 SECONDS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1098323",
+   "title": "Tài sản các quỹ thị trường tiền tệ Mỹ giảm 57,63 tỷ USD trong tuần kết thúc ngày 15/12 - iMoneyNet",
+   "translated": true,
+   "original_title": "US MONEY-MARKET FUND ASSETS DOWN $57.63B FOR WEEK ENDED DEC. 15 - IMONEYNET ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:419843",
+   "title": "TSMC (mã TSM.N) thông báo kế hoạch xây dựng và vận hành một nhà máy wafer bán dẫn tiên tiến tại bang Texas, Mỹ",
+   "translated": false,
+   "original_title": "▫️ TSMC (mã TSM.N) thông báo kế hoạch xây dựng và vận hành một nhà máy wafer bán dẫn tiên tiến tại bang Texas, Mỹ.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:419842",
+   "title": "Một nhà máy điện ở Jizan, Ả Rập Xê Út bị tấn công, không có thương vong được báo cáo - theo hãng thông tấn nhà nước Ả Rập Xê Út",
+   "translated": false,
+   "original_title": "▫️ Theo hãng thông tấn nhà nước Ả Rập Xét-út, một nguồn tin từ Bộ Năng lượng cho biết một nhà máy điện ở Jizan, Ả Rập Xét-út đã bị tấn công. Không có thương vong được báo cáo.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:419841",
+   "title": "Theo hồ sơ nộp lên SEC, Broadcom (mã AVGO.O) dự kiến chi tiêu vốn cho năm tài chính kết thúc 31/10/2027 sẽ cao hơn năm tài chính 2026",
+   "translated": false,
+   "original_title": "▫️ Theo hồ sơ nộp lên Ủy ban Chứng khoán và Giao dịch Mỹ (SEC), Broadcom (mã AVGO.O) dự kiến chi tiêu vốn cho năm tài chính kết thúc ngày 31/10/2027 sẽ cao hơn so với năm tài chính 2026.",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110801",
+   "title": "Dầu tăng vọt, khí đốt châu Âu giảm: Phần bù rủi ro chiến tranh vùng Vịnh tách làm đôi",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Dầu tăng vọt, khí đốt châu Âu giảm: Phần bù rủi ro chiến tranh vùng Vịnh tách làm đôi Chi tiết xem tại: https://dubaotiente.net/tieu-diem/dau-tang-vot-khi-dot-chau-au-giam-phan-bu-rui-ro-chien-tranh-vung-vinh-tach-lam-doi-115440.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110800",
+   "title": "Apollo và Goldman bàn cách mới tài trợ mua chip Nvidia: ai sẽ gánh rủi ro?",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Apollo và Goldman bàn cách mới tài trợ mua chip Nvidia: ai sẽ gánh rủi ro? Chi tiết xem tại: https://dubaotiente.net/tieu-diem/apollo-va-goldman-ban-cach-moi-tai-tro-mua-chip-nvidia-ai-se-ganh-rui-ro-115439.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110799",
+   "title": "Goldman: Cuộc đua 25 tỷ USD xây đường ống vòng qua Hormuz đến năm 2028, nhưng liệu có an toàn?",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Goldman: Cuộc đua 25 tỷ USD xây đường ống vòng qua Hormuz đến năm 2028, nhưng liệu có an toàn? Chi tiết xem tại: https://dubaotiente.net/tieu-diem/goldman-cuoc-dua-25-ty-usd-xay-duong-ong-vong-qua-hormuz-den-nam-2028-115438.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110798",
+   "title": "Giá dầu tăng khoảng 3% khi tàu chở dầu bị tấn công và tồn kho Mỹ giảm lấn át lo ngại dư cung",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Giá dầu tăng khoảng 3% khi tàu chở dầu bị tấn công và tồn kho Mỹ giảm lấn át lo ngại dư cung Chi tiết xem tại: https://dubaotiente.net/tieu-diem/gia-dau-tang-khoang-3-khi-tau-cho-dau-bi-tan-cong-va-ton-kho-my-giam-115437.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110796",
+   "title": "GDP quý 3 của New Zealand chỉ tăng 0,3%, bằng một nửa ước tính của RBNZ; quý 2 bị điều chỉnh về 0",
+   "translated": false,
+   "original_title": "(Tiêu điểm) GDP quý 3 của New Zealand chỉ tăng 0.3%, bằng một nửa ước tính của RBNZ; quý 2 bị điều chỉnh về 0 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/gdp-quy-3-cua-new-zealand-chi-tang-0-3-bang-mot-nua-uoc-tinh-cua-rbnz-115435.html",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:8097892c70",
+   "title": "Mỹ và Ấn Độ ký thỏa thuận thương mại bên lề G20",
+   "translated": false,
+   "original_title": "Mỹ và Ấn Độ ký thỏa thuận thương mại bên lề G20",
+   "link": "https://bbw.vn/my-va-an-do-ky-thoa-thuan-thuong-mai-ben-le-g20-62311.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:0c1522fd46",
+   "title": "Thông điệp khai mạc G20 của ông Trump tập trung về kinh tế, năng lượng và hòa bình",
+   "translated": false,
+   "original_title": "Thông điệp khai mạc G20 của ông Trump tập trung về kinh tế, năng lượng và hòa bình",
+   "link": "https://bbw.vn/thong-diep-khai-mac-g20-cua-ong-trump-tap-trung-ve-kinh-te-nang-luong-va-hoa-binh-62310.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:78f47c92ad",
+   "title": "Chủ tịch Tập Cận Bình dự G20, giữa triển vọng gia hạn đình chiến thương mại",
+   "translated": false,
+   "original_title": "Chủ tịch Tập Cận Bình dự G20, giữa triển vọng gia hạn đình chiến thương mại",
+   "link": "https://bbw.vn/chu-tich-tap-can-binh-du-g20-giua-trien-vong-gia-han-dinh-chien-thuong-mai-62308.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:d95d7bc315",
+   "title": "Tiệc chiêu đãi G20 tại Mar-a-Lago và vị thế của ông Tập",
+   "translated": false,
+   "original_title": "Tiệc chiêu đãi G20 tại Mar-a-Lago và vị thế của ông Tập",
+   "link": "https://bbw.vn/tiec-chieu-dai-g20-tai-mar-a-lago-va-vi-the-cua-ong-tap-62302.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:c64c9f01f2",
+   "title": "Ông Trump ký thỏa thuận thiết lập 'Tuyến đường Trump' xuyên châu Á",
+   "translated": false,
+   "original_title": "Ông Trump ký thỏa thuận thiết lập 'Tuyến đường Trump' xuyên châu Á",
+   "link": "https://bbw.vn/ong-trump-ky-thoa-thuan-thiet-lap-tuyen-duong-trump-xuyen-chau-a-62298.html"
+  },
+  {
+   "ref": "vneconomy:133e3cefe3",
+   "title": "Mối lo về dự trữ vàng và bitcoin trị giá 27 tỷ USD của Tether",
+   "translated": false,
+   "original_title": "Mối lo về dự trữ vàng và bitcoin trị giá 27 tỷ USD của Tether",
+   "link": "https://vneconomy.vn/moi-lo-ve-du-tru-vang-va-bitcoin-tri-gia-27-ty-usd-cua-tether.htm"
+  },
+  {
+   "ref": "vneconomy:d95b1f0908",
+   "title": "Những yếu tố đẩy đồng euro mất giá mạnh trong năm 2026",
+   "translated": false,
+   "original_title": "Những yếu tố đẩy đồng euro mất giá mạnh trong năm 2026",
+   "link": "https://vneconomy.vn/nhung-yeu-to-day-dong-euro-mat-gia-manh-trong-nam-2026.htm"
+  },
+  {
+   "ref": "vneconomy:19d7df85eb",
+   "title": "Dòng vốn ETF đổ mạnh vào cổ phiếu Mỹ ngay khi Fed tăng lãi suất",
+   "translated": false,
+   "original_title": "Dòng vốn ETF đổ mạnh vào cổ phiếu Mỹ ngay khi Fed tăng lãi suất",
+   "link": "https://vneconomy.vn/dong-von-etf-do-manh-vao-co-phieu-my-ngay-khi-fed-tang-lai-suat.htm"
+  },
+  {
+   "ref": "vneconomy:56052f9bfb",
+   "title": "Ngân hàng Trung ương Australia bán gần một nửa dự trữ vàng",
+   "translated": false,
+   "original_title": "Ngân hàng Trung ương Australia bán gần một nửa dự trữ vàng",
+   "link": "https://vneconomy.vn/ngan-hang-trung-uong-australia-ban-gan-mot-nua-du-tru-vang.htm"
+  }
+ ],
+ "content_sha": "36f5dd8037276ca0fa3bc4694c531b984416ec5b1b47e3a7e299f8ba697c16ae"
+}
