@@ -1,0 +1,37 @@
+
+########## CHAY LUC 2026-12-18 06:44:56 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-18, ban daily)
+   the gioi 25 tin · Viet Nam 48 tin / 10 bao · phap ly 9 tin · chot quyen 0 ma
+   CANH BAO [C9] world[23]: tin lấy từ nguồn trong nước 'Vietstock'
+   CANH BAO [C9] world[24]: tin lấy từ nguồn trong nước 'VnEconomy'
+   THAT BAI: 1 loi
+      [C4] world[23]: URL không hợp lệ 'http://vietstock.vn/2026/12/ecb-noi-got-fed-tang-lai-suat-bo' (nguồn web phải https)
+DUNG: kiem dinh that bai (exit 20)
+
+########## CHAY LUC 2026-12-18 06:45:57 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-18, ban daily)
+   the gioi 23 tin · Viet Nam 50 tin / 10 bao · phap ly 9 tin · chot quyen 0 ma
+   DAT: khong loi, 0 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-18 · the gioi 23 · Viet Nam 50 · phap ly 9
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-18.html
+
+=== 3/5 XUAT BAN ===
+Trang da phuc vu dung noi dung moi (lan kiem 5/6)
+Da xuat ban 2026-12-18: commit 1c726bbcae03 · sha noi dung 28c5d8fc37c23ffa
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 18/12 | content_sha 82175bc7b4f2 | commit 1c726bbcae03
+   telegram user/928f6fc4179d OK message_id=348
+   zalo     user/593dd2adbb87 OK message_id=a9c1f66114ea29b370fc
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-18.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-18 06:47:03 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===

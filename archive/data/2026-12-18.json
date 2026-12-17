@@ -575,5 +575,44 @@
    "link": "https://bbw.vn/ong-trump-len-tieng-bao-ve-ceo-nvidia-tai-g20-62344.html"
   }
  ],
- "content_sha": "82175bc7b4f2742fd4eda23e94615bc108334e26f6175d1051c162d1d93098cf"
+ "content_sha": "82175bc7b4f2742fd4eda23e94615bc108334e26f6175d1051c162d1d93098cf",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "1c726bbcae0343ed75d69dc58f7e3fb9dde45f18",
+   "published_at": "2026-12-18T06:47:01+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "348",
+   "sent_at": "2026-12-18T06:47:02+07:00",
+   "content_sha": "82175bc7b4f2742fd4eda23e94615bc108334e26f6175d1051c162d1d93098cf",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "348",
+     "sent_at": "2026-12-18T06:47:02+07:00",
+     "content_sha": "82175bc7b4f2742fd4eda23e94615bc108334e26f6175d1051c162d1d93098cf"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "a9c1f66114ea29b370fc",
+   "sent_at": "2026-12-18T06:47:03+07:00",
+   "content_sha": "82175bc7b4f2742fd4eda23e94615bc108334e26f6175d1051c162d1d93098cf",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "a9c1f66114ea29b370fc",
+     "sent_at": "2026-12-18T06:47:03+07:00",
+     "content_sha": "82175bc7b4f2742fd4eda23e94615bc108334e26f6175d1051c162d1d93098cf"
+    }
+   ]
+  }
+ }
 }
