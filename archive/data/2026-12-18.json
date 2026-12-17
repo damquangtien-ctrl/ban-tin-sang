@@ -1,0 +1,579 @@
+{
+ "date": "2026-12-18",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Dubaotiente",
+   "text": "Phố Wall tăng vọt phiên 17/12: S&P 500 +3,19%, Nasdaq +4,14%, Dow +2,21%, Nvidia dẫn dắt đà phục hồi"
+  },
+  {
+   "source": "Vietstock",
+   "text": "FPT hoàn thành 94,4% kế hoạch lợi nhuận năm sau 11 tháng, doanh thu dịch vụ AI tăng 61,7%"
+  },
+  {
+   "source": "Dubaotiente",
+   "text": "Giá dầu thế giới tăng khoảng 4% sau ít nhất 8 vụ tấn công tàu chở dầu trong 24 giờ"
+  },
+  {
+   "source": "Thị trường",
+   "text": "VN-Index phiên 17/12 giảm về 1.673,66 điểm, thanh khoản sụt giảm mạnh so với bình quân 20 phiên"
+  },
+  {
+   "source": "VN Wall Street",
+   "text": "Micron báo kết quả quý vượt xa dự báo, CEO dự báo giá bộ nhớ HBM năm 2027 tăng mạnh"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:77d440ac0d",
+     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng"
+    },
+    {
+     "ref": "cafef:9d9cf97366",
+     "title": "Mở rộng điều tra vụ mua bán hóa đơn khống ở Công ty TNHH Nghệ sĩ Quyền Linh"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:9150a5d6a9",
+     "title": "ITA: Vụ kiện tiền thuê đất và thuế của ITA phải xét xử phúc thẩm lại"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:22d39b3ac2",
+     "title": "TW3: Dược Trung ương 3 bị xử phạt do vi phạm nghĩa vụ công bố thông tin"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:f1ff18432f",
+     "title": "HNA: Thủy điện Hủa Na bị xử phạt và truy thu thuế hơn 197 triệu đồng"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:ce8e0affbc",
+     "title": "Vụ án Shark Thủy: Tòa chưa tuyên án, tiếp tục truy hỏi hơn 8.400 tỷ đồng 'đã đi đâu'"
+    },
+    {
+     "ref": "vnexpress:b26c0a332c",
+     "title": "'Trùm bất động sản' ở TP HCM lĩnh án chung thân trong vụ thứ 6"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:d7d4026e3b",
+     "title": "Đầu tư và Năng lượng OPALS bị xử phạt do vi phạm công bố thông tin"
+    },
+    {
+     "ref": "google-news-ph-p-l:85a091a19a",
+     "title": "Sonadezi Long Bình vào kế hoạch thanh tra môi trường: Doanh thu 9 tháng vượt 405 tỷ, nợ phải trả hơn 1.300 tỷ đồng"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-5,52 điểm (-0,33%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.673,66 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "HNX-Index",
+    "value": "—"
+   },
+   {
+    "change": "-22,67% so với TB 20 phiên",
+    "direction": "down",
+    "label": "Thanh khoản HOSE",
+    "value": "19.547 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng ~5 tỷ đồng"
+   },
+   {
+    "change": "đi ngang",
+    "direction": "flat",
+    "label": "Vàng SJC",
+    "value": "131,5 - 135,5 triệu đồng/lượng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.290 đồng"
+   }
+  ],
+  "summary": "Các chỉ số Mỹ đồng loạt tăng mạnh trong phiên 17/12, với S&P 500 tăng 3,19%, Dow Jones tăng 2,21% và Nasdaq tăng 4,14%, dẫn dắt bởi đà phục hồi của nhóm cổ phiếu công nghệ, trong đó Nvidia là động lực chính. Dầu WTI và Brent lần lượt tăng 2,66% và 1,17%, vàng thế giới tăng 1,96% lên 3.710 USD/ounce, trong khi chỉ số DXY giảm nhẹ 0,55%. Trong nước, VN-Index đóng cửa phiên 17/12 giảm 5,52 điểm (-0,33%) còn 1.673,66 điểm, thanh khoản HOSE đạt khoảng 19.547 tỷ đồng, giảm hơn 22% so với bình quân 20 phiên; khối ngoại mua ròng nhẹ khoảng 5 tỷ đồng trên HOSE. Giá vàng SJC trong nước đi ngang ở mức 131,5 - 135,5 triệu đồng/lượng, tỷ giá USD/VND tại Vietcombank niêm yết mua chuyển khoản 25.910 đồng, bán ra 26.290 đồng.",
+  "tiles": [
+   {
+    "change_pct": 3.19,
+    "label": "S&P 500",
+    "value": "7.196,6"
+   },
+   {
+    "change_pct": 2.21,
+    "label": "Dow Jones",
+    "value": "48.973,8"
+   },
+   {
+    "change_pct": 4.14,
+    "label": "Nasdaq",
+    "value": "24.420,2"
+   },
+   {
+    "change_pct": 2.66,
+    "label": "Dầu WTI",
+    "value": "80,4 USD"
+   },
+   {
+    "change_pct": 1.17,
+    "label": "Dầu Brent",
+    "value": "87,2 USD"
+   },
+   {
+    "change_pct": 1.96,
+    "label": "Vàng thế giới",
+    "value": "3.710 USD"
+   },
+   {
+    "change_pct": 2.26,
+    "label": "Bitcoin",
+    "value": "44.984 USD"
+   },
+   {
+    "change_pct": -0.55,
+    "label": "DXY",
+    "value": "106,03"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:d1dbec1663",
+     "title": "FPT: \"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ"
+    },
+    {
+     "ref": "cafef:97e7f19076",
+     "title": "PVS: Đại gia dầu khí Việt Nam đứng trước \"núi việc\" 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng"
+    },
+    {
+     "ref": "cafef:dc63e79251",
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027"
+    },
+    {
+     "ref": "cafef:06ed6bd116",
+     "title": "3 đại gia Việt chọn bắt tay các đế chế ô tô Trung Quốc: Cuộc đua tỷ USD đang hình thành ngay trên sân nhà VinFast, THACO"
+    },
+    {
+     "ref": "cafef:63d726f2ae",
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn"
+    },
+    {
+     "ref": "cafef:02e5dc5b33",
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam"
+    },
+    {
+     "ref": "cafef:7ccfe66415",
+     "title": "NAB: Nam A Bank vừa hé lộ khối cổ phiếu \"khủng\" đứng tên Á hậu Dương Trương Thiên Lý"
+    },
+    {
+     "ref": "cafef:245484430a",
+     "title": "Nhà cung cấp của SpaceX sẽ đầu tư thêm 60 triệu USD vào Việt Nam"
+    },
+    {
+     "ref": "cafef:663ea92a3a",
+     "title": "Tổng Giám đốc Samsung Việt Nam hé lộ kết quả kinh doanh sau 11 tháng: Doanh thu và kim ngạch xuất khẩu đều tăng 2 con số"
+    },
+    {
+     "ref": "cafef:6c3b11c824",
+     "title": "Phó Thủ tướng: Nghiên cứu tạm dừng hoãn xuất cảnh do nợ thuế đến hết 6/2028"
+    },
+    {
+     "ref": "cafef:19db75c583",
+     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:7e33692364",
+     "title": "Chủ đầu tư Palm City huy động 1,900 tỷ đồng trái phiếu lãi suất 11%/năm"
+    },
+    {
+     "ref": "vietstock:257fb5fd88",
+     "title": "Khánh thành và khởi động 4 dự án điện gió hơn 27,400 tỷ đồng tại Vĩnh Long"
+    },
+    {
+     "ref": "vietstock:51378b1410",
+     "title": "FPT: FPT mở văn phòng đầu tiên tại Tây Ban Nha"
+    },
+    {
+     "ref": "vietstock:a59c724364",
+     "title": "ECB tăng lãi suất nối gót Fed; Ngân hàng Trung ương Anh (BOE) lại chọn hướng đi khác biệt"
+    },
+    {
+     "ref": "vietstock:4dbcca0ca4",
+     "title": "BMS: BMS xuất hiện loạt giao dịch thỏa thuận trăm tỷ đồng"
+    },
+    {
+     "ref": "vietstock:bfe618f1a3",
+     "title": "VTZ: Bốn lãnh đạo hoàn tất gom cổ phiếu VTZ, nâng sở hữu lên gần 62%"
+    },
+    {
+     "ref": "vietstock:43d2c87ace",
+     "title": "Hãng dịch vụ hàng không NASCO ước lãi trước thuế gần 34 tỷ trong 2026, vượt 88% kế hoạch"
+    },
+    {
+     "ref": "vietstock:b4928f6b48",
+     "title": "NHNN đề xuất nâng trần cho vay tiêu dùng tại công ty tài chính lên 400 triệu"
+    },
+    {
+     "ref": "vietstock:9f9a431d2e",
+     "title": "FPT: FPT hoàn thành 94,4% kế hoạch lợi nhuận năm sau 11 tháng, doanh thu dịch vụ AI tăng 61,7%"
+    },
+    {
+     "ref": "vietstock:2e73b79f25",
+     "title": "Công ty chứng khoán dồn dập đóng cửa chi nhánh, phòng giao dịch"
+    },
+    {
+     "ref": "vietstock:bdb210cbf4",
+     "title": "GIL: Gilimex tính thâu tóm Gia Bảo Hồng Ngự, chuẩn bị IPO công ty khu công nghiệp"
+    },
+    {
+     "ref": "vietstock:d3e298b1c1",
+     "title": "HDS: Hơn 20.000 nhà đầu tư tham gia, thu ròng hơn 4.724 tỷ đồng từ IPO"
+    },
+    {
+     "ref": "vietstock:efa160f5bb",
+     "title": "Vừa chi gần 118 tỷ gom cổ phiếu, Phó Tổng Giám đốc VietCredit xin từ nhiệm"
+    },
+    {
+     "ref": "vietstock:5d5aecdcdd",
+     "title": "VIB: Cơ cấu cổ đông VIB thay đổi sau loạt giao dịch cổ phiếu quy mô lớn"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:f311648ef5",
+     "title": "Áp lực bán của khối ngoại còn kéo dài sang năm 2027 sau khi xả ròng gần 138 nghìn tỷ năm 2026?"
+    },
+    {
+     "ref": "vneconomy:0218aa7d00",
+     "title": "Sản lượng điện khí ước tính tăng gần 80% trong năm 2027, cổ phiếu nào được gọi tên?"
+    },
+    {
+     "ref": "vneconomy:14ec3de93c",
+     "title": "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:d645734ec4",
+     "title": "LCG: Lãnh đạo Lizen bán ra 8 triệu cổ phiếu, công ty không còn cổ đông lớn"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:70bcfe79a0",
+     "title": "MHC: Lãnh đạo Hạ tầng Hàng không Masterise làm Tổng giám đốc MHC"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4b8ef0491d",
+     "title": "BSI: Chứng khoán BIDV muốn chào bán 134,95 triệu cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:12dc6fb4b6",
+     "title": "IDC: IDICO sắp tạm ứng cổ tức tỷ lệ 20%"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:0a59465bae",
+     "title": "PTI: Cổ phiếu PTI chuyển sang HOSE, giao dịch từ ngày 28/12"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e12e36b70b",
+     "title": "Savills: Thách thức tiếp theo trên thị trường data centre"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:2ad3a6cc13",
+     "title": "Kết thúc đàm phán ART, mở thêm dư địa xuất khẩu gỗ và sản phẩm gỗ sang Mỹ"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:84c5a8e7f7",
+     "title": "Dầu điêzen giảm hơn 1.600 đồng/lít"
+    },
+    {
+     "ref": "b-o-u-t:42470f86ed",
+     "title": "Xuất khẩu thủy sản năm 2026 dự kiến đạt 12,5 tỷ USD"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:ed57a7ac0c",
+     "title": "Chỉ còn 2 tuần, hàng chục triệu người lao động cần thực hiện ngay thủ tục thuế nếu không sẽ mất quyền lợi lên đến 74 triệu đồng/năm"
+    },
+    {
+     "ref": "markettimes:84445d3584",
+     "title": "FPT: FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:fb2713ad06",
+     "title": "BVB: BaoVietBank Cần Thơ lộ hạn chế kiểm soát vốn vay, toàn ngành tăng mạnh nợ nhóm 2"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:4c335d8f40",
+     "title": "PVI: Sau doanh thu tỷ USD, Bảo hiểm PVI xác lập cột mốc mới"
+    },
+    {
+     "ref": "ti-n-phong:3e94e6b2d8",
+     "title": "Một số doanh nghiệp báo lỗ khi nộp thuế, báo lãi lúc vay ngân hàng"
+    },
+    {
+     "ref": "ti-n-phong:85f83259da",
+     "title": "Hiệp định thương mại Việt - Mỹ: Doanh nghiệp chờ công bố mức thuế cụ thể"
+    },
+    {
+     "ref": "ti-n-phong:2f6014a1f7",
+     "title": "Sau hai năm có cổ đông chiến lược Hàn Quốc, Bảo hiểm DBV đã thay đổi như thế nào?"
+    },
+    {
+     "ref": "ti-n-phong:0b0cb28814",
+     "title": "Sovico và Solana hợp tác mở lối kết nối tài sản Việt Nam với dòng vốn toàn cầu"
+    },
+    {
+     "ref": "ti-n-phong:4ba9eb7292",
+     "title": "GVR: Tập đoàn Công nghiệp Cao su Việt Nam đạt lợi nhuận vượt kế hoạch, hướng tới ba trụ cột tăng trưởng mới"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:77533c001b",
+     "title": "HVN: Vietnam Airlines sẽ khai thác tàu Airbus A321 chặng TP. Hồ Chí Minh - Cà Mau"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:9fbd1297a4",
+     "title": "BVB: Nhận được Quyết định của NHNN về việc sửa đổi nội dung vốn điều lệ tại Giấy phép hoạt động"
+    },
+    {
+     "ref": "hose:306f6503c6",
+     "title": "BVB: Quyết định HĐQT thông qua kết quả chào bán trái phiếu ra công chúng năm 2026"
+    },
+    {
+     "ref": "hose:01f92dfdfe",
+     "title": "CTD: Báo cáo kết quả giao dịch cổ phiếu ESOP của người nội bộ Đinh Thị Hồng Thắm"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:c86693b9fe",
+   "title": "Nhà đầu tư nhìn xa hơn đợt tăng lãi suất của BOJ, chờ tín hiệu tiếp theo từ Thống đốc Ueda",
+   "translated": true,
+   "original_title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves"
+  },
+  {
+   "ref": "bloomberg:339bb232df",
+   "title": "Diễn biến và phân tích mới nhất của thị trường dầu mỏ ngày 18/12",
+   "translated": true,
+   "original_title": "Latest Oil Market News and Analysis for Dec. 18",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18"
+  },
+  {
+   "ref": "bloomberg:f902fdf8ae",
+   "title": "Doanh nghiệp niêm yết Nhật Bản đối mặt đợt sụt giảm mạnh nhất kể từ năm 2013",
+   "translated": true,
+   "original_title": "Japan’s Listed Companies Set for Biggest Decline Since 2013",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-listed-companies-set-for-biggest-decline-since-2013"
+  },
+  {
+   "ref": "bloomberg:c6cfcf08f7",
+   "title": "Chứng khoán châu Á chuẩn bị tăng nhờ làn sóng hồi phục cổ phiếu AI, trái phiếu giảm giá",
+   "translated": true,
+   "original_title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:c10fc3076f",
+   "title": "Đồng AUD tăng giá nhờ số liệu việc làm bất ngờ tích cực, tâm lý ưa rủi ro đẩy chứng khoán đi lên",
+   "translated": true,
+   "original_title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance"
+  },
+  {
+   "ref": "tg-marketfeed:1099330",
+   "title": "Vũ khí tấn công mạng AI \"Artex\" của Trung Quốc xâm nhập 81 máy chủ chính phủ Mỹ",
+   "translated": true,
+   "original_title": "JUST IN: 🇨🇳 🇺🇸 CHINESE AI HACKING WEAPON 'ARTEX' BREACHES 81 US GOVERNMENT SERVERS IN CYBERATTACK. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1099325",
+   "title": "CNN: Mỹ đang lên kế hoạch quân sự cấp cao cho khả năng can thiệp tại Cuba",
+   "translated": true,
+   "original_title": "HIGH-LEVEL MILITARY PLANNING UNDERWAY FOR POTENTIAL US OPERATION IN CUBA, SOURCES SAY - CNN ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1099314",
+   "title": "Micron công bố kết quả quý vượt xa dự báo: dòng tiền hoạt động 48,25 tỷ USD, doanh thu điện toán đám mây 20,91 tỷ USD, biên lợi nhuận điều chỉnh 87%",
+   "translated": true,
+   "original_title": "$MU *MICRON 1Q CASH FLOW FROM OPS $48.25B, EST. $40.99B *MICRON 1Q CLOUD MEMORY REV. $20.91B, EST. $17.52B *MICRON 1Q AUTOMOTIVE AND EMBEDDED REV $8.32B, EST. $6.54B *MICRON 1Q ADJ GROSS MARGIN 87%, EST. 86.4% *MICRON 1Q MOBILE AND CLIENT REV. $13.49B, EST. $14.16B *MICRON 1Q CORE DATA CENTER REV. $20.89B, EST. $16.96B *MICRON 1Q ADJ. OPER INCOME $53.18B, EST. $51.61B *MICRON 1Q ADJ EPS $39.93, ES",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420231",
+   "title": "CPI toàn quốc Nhật Bản tháng 11 tăng 2,5% so với cùng kỳ, đúng dự báo và cao hơn mức 2,3% của tháng trước",
+   "original_title": "▫️ Theo số liệu công bố ngày 18/12, chỉ số giá tiêu dùng (CPI) toàn quốc tháng 11 của Nhật Bản tăng 2,5% so với cùng kỳ năm trước, đúng như dự báo 2,50%. Mức này cao hơn mức 2,30% của tháng trước đó.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420228",
+   "title": "Quỹ vàng SPDR Gold Trust giảm nắm giữ 3,775 tấn, còn 1.024,96 tấn",
+   "original_title": "🔴 SPDR Gold Trust, quỹ hoán đổi danh mục vàng lớn nhất thế giới, cho biết lượng vàng nắm giữ giảm 3,775 tấn so với ngày trước đó, xuống còn 1.024,96 tấn.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420224",
+   "title": "CEO Micron: giá HBM năm 2027 sẽ cao hơn đáng kể, sản lượng cả năm đã bán hết; dự báo tổng nhu cầu thị trường giảm nhẹ giai đoạn 2027-2028 do kiểm soát xuất khẩu",
+   "original_title": "▫️ CEO của Micron Technology (mã MU.O) cho biết giá HBM năm 2027 sẽ “cao hơn đáng kể” so với năm 2026, đồng thời toàn bộ sản lượng của cả năm đã được bán hết.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420221",
+   "title": "Novo Nordisk được FDA Mỹ phê duyệt thuốc tiêm giảm cân thế hệ mới Glemway, dự kiến ra mắt tại Mỹ đầu tháng 1/2027",
+   "original_title": "Novo Nordisk được FDA Mỹ phê duyệt thuốc giảm cân thế hệ mới Glemway Novo Nordisk (NVO.N) đã được Mỹ phê duyệt để bán thuốc tiêm giảm cân thế hệ mới Glemway. Đây là lựa chọn mới cho những bệnh nhân muốn giảm cân hiệu quả hơn so với Wegovy - sản phẩm giảm cân bán chạy hiện có. Cục Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) công bố phê duyệt thuốc này hôm thứ Năm. Bước tiến này đánh dấu đột phá trong m",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420219",
+   "title": "Mỹ đề xuất bãi bỏ dần quy định bảo vệ bức xạ hạt nhân ALARA nhằm thúc đẩy phát triển điện hạt nhân",
+   "original_title": "▫️ Chính quyền Trump đề xuất bãi bỏ quy định bảo vệ bức xạ trong lĩnh vực hạt nhân Theo truyền thông nước ngoài, Bộ Năng lượng Mỹ hôm thứ Năm đã đề xuất bãi bỏ dần một quy định nhằm bảo vệ nhân viên các dự án điện hạt nhân và vũ khí hạt nhân khỏi tác hại của bức xạ. Đây là động thái mới nhất của chính quyền Trump trong nỗ lực nới lỏng quản lý và thúc đẩy phát triển năng lượng hạt nhân. Quy định ma",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110863",
+   "title": "Đường cong lợi suất Mỹ sát tín hiệu suy thoái: Dầu mỏ đóng vai trò bao nhiêu?",
+   "original_title": "(Tiêu điểm) Đường cong lợi suất Mỹ sát tín hiệu suy thoái: Dầu mỏ đóng vai trò bao nhiêu? Chi tiết xem tại: https://dubaotiente.net/tieu-diem/duong-cong-loi-suat-my-sat-tin-hieu-suy-thoai-dau-mo-dong-vai-tro-bao-nhieu-115502.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110862",
+   "title": "Giá dầu tăng khoảng 4% sau ít nhất 8 vụ tấn công tàu chở dầu trong 24 giờ",
+   "original_title": "(Tiêu điểm) Giá dầu tăng khoảng 4% sau ít nhất 8 vụ tấn công tàu chở dầu trong 24 giờ Chi tiết xem tại: https://dubaotiente.net/tieu-diem/gia-dau-tang-khoang-4-sau-it-nhat-8-vu-tan-cong-tau-cho-dau-trong-24-gio-115501.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110861",
+   "title": "JPMorgan công bố 68 cổ phiếu tăng trưởng hàng đầu cho năm 2027, Nvidia không có tên",
+   "original_title": "(Tiêu điểm) JPMorgan công bố 68 cổ phiếu tăng trưởng hàng đầu cho năm 2027, Nvidia không có tên Chi tiết xem tại: https://dubaotiente.net/tieu-diem/jpmorgan-cong-bo-68-co-phieu-tang-truong-hang-dau-cho-nam-2027-nvidia-khong-co-ten-115500.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110860",
+   "title": "Tổng kết phiên Mỹ 17/12: Nvidia dẫn dắt đà phục hồi mạnh mẽ của chứng khoán",
+   "original_title": "(Tiêu điểm) Tổng kết phiên Mỹ 17/12: Nvidia dẫn dắt đà phục hồi mạnh mẽ của chứng khoán Chi tiết xem tại: https://dubaotiente.net/tieu-diem/tong-ket-phien-my-17-12-nvidia-dan-dat-da-phuc-hoi-manh-me-cua-chung-khoan-115499.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110858",
+   "title": "Morgan Stanley: Làn sóng vay nợ cho AI có thể đạt đỉnh vào năm 2027",
+   "original_title": "(Tiêu điểm) Morgan Stanley: Làn sóng vay nợ cho AI có thể đạt đỉnh vào năm 2027 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/morgan-stanley-lan-song-vay-no-cho-ai-co-the-dat-dinh-vao-nam-2027-115497.html",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:06fd8720a1",
+   "title": "Giữ nguyên tắc lợi nhuận, doanh nghiệp có thể mất cơ hội",
+   "translated": false,
+   "original_title": "Giữ nguyên tắc lợi nhuận, doanh nghiệp có thể mất cơ hội",
+   "link": "https://bbw.vn/giu-nguyen-tac-loi-nhuan-doanh-nghiep-co-the-mat-co-hoi-62354.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:c8ba985736",
+   "title": "AI trong sản xuất, làm sớm, làm sâu",
+   "translated": false,
+   "original_title": "AI trong sản xuất, làm sớm, làm sâu",
+   "link": "https://bbw.vn/ai-trong-san-xuat-lam-som-lam-sau-62351.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:e9017d8007",
+   "title": "Apple bắt tay Micron sản xuất chip nhớ ở Mỹ",
+   "translated": false,
+   "original_title": "Apple bắt tay Micron sản xuất chip nhớ ở Mỹ",
+   "link": "https://bbw.vn/apple-bat-tay-micron-san-xuat-chip-nho-o-my-62350.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:f050923982",
+   "title": "G20: Liên minh mới, cuộc đua AI và bài toán Ukraine",
+   "translated": false,
+   "original_title": "G20: Liên minh mới, cuộc đua AI và bài toán Ukraine",
+   "link": "https://bbw.vn/g20-lien-minh-moi-cuoc-dua-ai-va-bai-toan-ukraine-62345.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:77580aac80",
+   "title": "Ông Trump lên tiếng bảo vệ CEO Nvidia tại G20",
+   "translated": false,
+   "original_title": "Ông Trump lên tiếng bảo vệ CEO Nvidia tại G20",
+   "link": "https://bbw.vn/ong-trump-len-tieng-bao-ve-ceo-nvidia-tai-g20-62344.html"
+  }
+ ],
+ "content_sha": "82175bc7b4f2742fd4eda23e94615bc108334e26f6175d1051c162d1d93098cf"
+}
