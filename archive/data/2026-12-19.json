@@ -598,5 +598,44 @@
    "link": "https://bbw.vn/apple-bat-tay-micron-san-xuat-chip-nho-o-my-62350.html"
   }
  ],
- "content_sha": "c78d77141f3d7a322ee8afa7c09fe1da29963baa7da31f68b0ea8cac06c6b7d4"
+ "content_sha": "c78d77141f3d7a322ee8afa7c09fe1da29963baa7da31f68b0ea8cac06c6b7d4",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "ee76a4ca7931d64b826712cd53d28056de0f1cdb",
+   "published_at": "2026-12-19T06:46:23+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "349",
+   "sent_at": "2026-12-19T06:46:24+07:00",
+   "content_sha": "c78d77141f3d7a322ee8afa7c09fe1da29963baa7da31f68b0ea8cac06c6b7d4",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "349",
+     "sent_at": "2026-12-19T06:46:24+07:00",
+     "content_sha": "c78d77141f3d7a322ee8afa7c09fe1da29963baa7da31f68b0ea8cac06c6b7d4"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "0e577c67e68fdad68399",
+   "sent_at": "2026-12-19T06:46:26+07:00",
+   "content_sha": "c78d77141f3d7a322ee8afa7c09fe1da29963baa7da31f68b0ea8cac06c6b7d4",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "0e577c67e68fdad68399",
+     "sent_at": "2026-12-19T06:46:26+07:00",
+     "content_sha": "c78d77141f3d7a322ee8afa7c09fe1da29963baa7da31f68b0ea8cac06c6b7d4"
+    }
+   ]
+  }
+ }
 }
