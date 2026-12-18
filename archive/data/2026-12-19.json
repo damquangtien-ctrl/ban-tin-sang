@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-19",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Vietstock",
+   "text": "VN-Index giảm nhẹ về 1.643,33 điểm trong phiên 18/12, khối ngoại bất ngờ mua ròng hơn 108 tỷ đồng trên HOSE"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Chứng khoán Mỹ tăng phiên thứ 3 liên tiếp, S&P 500 tăng 1,5%, Nasdaq 100 tăng 5,8% trong tuần nhờ lạc quan AI"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Trump dọa rút quân khỏi Hàn Quốc nếu vấn đề thâm hụt thương mại không được giải quyết"
+  },
+  {
+   "source": "MarketTimes",
+   "text": "PVS đứng trước \"núi việc\" 10 tỷ USD từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar"
+  },
+  {
+   "source": "CafeF",
+   "text": "TP.HCM công nhận trúng đấu giá 5 lô đất Thủ Thiêm với giá hơn 18.300 tỷ đồng"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:9d9cf97366",
+     "title": "Mở rộng điều tra vụ mua bán hóa đơn khống ở Công ty TNHH Nghệ sĩ Quyền Linh"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e4e63cbbd1",
+     "title": "Đầu tư và Năng lượng OPALS bị xử phạt do vi phạm nghĩa vụ công bố thông tin về trái phiếu và tài chính"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:d631eb9016",
+     "title": "VKS đề nghị 5 án chung thân trong vụ BĐS Nhật Nam lừa 5.000 tỷ đồng"
+    },
+    {
+     "ref": "vnexpress:ce8e0affbc",
+     "title": "Tòa chưa tuyên án, tiếp tục truy hỏi Shark Thủy hơn 8.400 tỷ đồng 'đã đi đâu'"
+    },
+    {
+     "ref": "vnexpress:b26c0a332c",
+     "title": "'Trùm bất động sản' ở TP HCM lĩnh án chung thân trong vụ thứ 6"
+    }
+   ],
+   "source": "VnExpress"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-5,3 điểm (-0,32%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.643,33 điểm"
+   },
+   {
+    "change": "+3,36 điểm (+1,42%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "239,75 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~9,4 nghìn tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng 108,03 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (Vietcombank)",
+    "value": "Mua CK 25.870 · Bán 26.250"
+   }
+  ],
+  "summary": "Phiên 18/12, VN-Index giảm nhẹ 5,3 điểm (-0,32%) về 1.643,33 điểm trong khi HNX-Index tăng 3,36 điểm (+1,42%) lên 239,75 điểm; thanh khoản HOSE đạt khoảng 9,4 nghìn tỷ đồng và khối ngoại mua ròng hơn 108 tỷ đồng. Đêm qua, chứng khoán Mỹ tăng phiên thứ ba liên tiếp với S&P 500 tăng 1,46%, Dow Jones tăng 1,23% và Nasdaq tăng 1,92% nhờ lạc quan về AI, trong khi giá dầu WTI và Brent giảm lần lượt 0,56% và 1,59%. Vàng thế giới giảm 1,59% xuống 3.675 USD/ounce, Bitcoin tăng 1,96% lên 45.650 USD và chỉ số DXY tăng 0,37% lên 106,44 điểm. Tỷ giá USD/VND tại Vietcombank niêm yết mua chuyển khoản 25.870 đồng, bán ra 26.250 đồng; giá vàng SJC trong nước chưa có số liệu cập nhật do nguồn gốc dữ liệu tạm thời không truy cập được.",
+  "tiles": [
+   {
+    "change_pct": 1.46,
+    "label": "S&P 500",
+    "value": "7.301,3"
+   },
+   {
+    "change_pct": 1.23,
+    "label": "Dow Jones",
+    "value": "49.574,6"
+   },
+   {
+    "change_pct": 1.92,
+    "label": "Nasdaq",
+    "value": "24.888,2"
+   },
+   {
+    "change_pct": -0.56,
+    "label": "Dầu WTI",
+    "value": "81,0 USD"
+   },
+   {
+    "change_pct": -1.59,
+    "label": "Dầu Brent",
+    "value": "88,2 USD"
+   },
+   {
+    "change_pct": -1.59,
+    "label": "Vàng thế giới",
+    "value": "3.675 USD"
+   },
+   {
+    "change_pct": 1.96,
+    "label": "Bitcoin",
+    "value": "45.650 USD"
+   },
+   {
+    "change_pct": 0.37,
+    "label": "DXY",
+    "value": "106,44"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:093cbcfb88",
+     "title": "Nợ xấu của các công ty tài chính tăng 14,9% trong nửa đầu năm 2026"
+    },
+    {
+     "ref": "cafef:5899276e07",
+     "title": "Chủ tịch VSDC đề xuất \"chứng khoán hóa các khoản vay bất động sản\""
+    },
+    {
+     "ref": "cafef:3e699f668a",
+     "title": "Chủ tịch FiinGroup: Việt Nam đứng trước cơ hội \"nâng hạng kép\""
+    },
+    {
+     "ref": "cafef:b8d87e72f5",
+     "title": "Doanh nghiệp của tỷ phú Nguyễn Thị Phương Thảo sắp huy động 1.650 tỷ đồng cho dự án tại khu 'đất vàng' TP.HCM khởi công từ 9 năm trước"
+    },
+    {
+     "ref": "cafef:a8d3bada7c",
+     "title": "POM: Nhận thông báo thụ lý đơn yêu cầu phá sản từ chủ nợ"
+    },
+    {
+     "ref": "cafef:01d5fe6532",
+     "title": "Công ty do 5 cá nhân mỗi người góp 1.000 tỷ lập nên: Chính thức được TP.HCM công nhận trúng đấu giá 5 lô đất Thủ Thiêm với giá hơn 18.300 tỷ đồng"
+    },
+    {
+     "ref": "cafef:c30cf2df41",
+     "title": "Nhà máy đóng tàu lớn nhất Việt Nam rộng 100 ha: Nắm đơn hàng 51 tàu chở dầu với tổng trọng tải 3,7 triệu tấn, thu hơn 14.000 tỷ đồng chỉ trong 9 tháng"
+    },
+    {
+     "ref": "cafef:105f2c8267",
+     "title": "BAF: Phát triển chuỗi khép kín từ chăn nuôi đến siêu thị, lãi dự báo tăng gần 250% trong năm 2027"
+    },
+    {
+     "ref": "cafef:d032f78d3f",
+     "title": "Lý do ngân hàng 'đua' tăng vốn"
+    },
+    {
+     "ref": "cafef:4fcaf2e77c",
+     "title": "BSR: Vin Oil & Gas bác tin đồn mua cổ phần"
+    },
+    {
+     "ref": "cafef:a74013c517",
+     "title": "BMS: Một cá nhân mua thêm 9 triệu cổ phiếu, trở thành cổ đông lớn tại Chứng khoán Bảo Minh"
+    },
+    {
+     "ref": "cafef:dd497fba41",
+     "title": "GEX: Khảo sát vùng biển rộng 2.300 ha để làm dự án gần 6.000 tỷ đồng"
+    },
+    {
+     "ref": "cafef:75f8d31448",
+     "title": "HUT: Tasco thâu tóm Cốc Cốc"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:c74bf92cc0",
+     "title": "Vietcap: Làn sóng tái cơ cấu vốn Nhà nước với tâm điểm BSR, GAS và PGV"
+    },
+    {
+     "ref": "vietstock:00017d69a5",
+     "title": "Bài toán vốn không thể chỉ trông vào tín dụng"
+    },
+    {
+     "ref": "vietstock:d9c664c1b2",
+     "title": "Tuần 14-18/12: Tỷ giá trung tâm lập đỉnh mới, USD ngân hàng và tự do trái chiều"
+    },
+    {
+     "ref": "vietstock:be14ff20a8",
+     "title": "Chứng khoán 2027: Định giá thấp nhưng dòng tiền vẫn chờ lãi suất"
+    },
+    {
+     "ref": "vietstock:e5820c7690",
+     "title": "STB: Hơn 5.700 tỷ đồng giao dịch thỏa thuận cổ phiếu chỉ sau 5 phiên"
+    },
+    {
+     "ref": "vietstock:d38fd6a380",
+     "title": "GEX: Thành viên GELEX chuẩn bị làm nhà máy điện gió 129MW ở Cần Thơ"
+    },
+    {
+     "ref": "vietstock:9ad4b8902c",
+     "title": "DHC: Giữ đà tăng trưởng lợi nhuận 80%, sắp chia cổ phiếu thưởng tỷ lệ 10%"
+    },
+    {
+     "ref": "vietstock:a72dcdb5e7",
+     "title": "DCL: Bất ngờ tím trần, khớp lệnh 16 triệu cp sau 21 phiên 'lau sàn'"
+    },
+    {
+     "ref": "vietstock:a3402b20e0",
+     "title": "BIM Energy và Huali Group hợp tác DPPA, hướng tới xanh hóa chuỗi cung ứng toàn cầu"
+    },
+    {
+     "ref": "vietstock:ec0861917d",
+     "title": "SAM: Một hãng bảo hiểm chi hơn 17 tỷ mua cổ phiếu"
+    },
+    {
+     "ref": "vietstock:cb47eb5019",
+     "title": "Hãng hàng không của Bầu Hiển chính thức đổi tên"
+    },
+    {
+     "ref": "vietstock:9e0ffaceb6",
+     "title": "Chính sách ngân hàng 2026: Nâng chuẩn an toàn vốn, củng cố bảo hiểm tiền gửi và điều hành tiền tệ (Kỳ 1)"
+    },
+    {
+     "ref": "vietstock:301ab5c5d0",
+     "title": "KBC: Nhóm Chủ tịch Đặng Thành Tâm dự thầu hai dự án hơn 12.800 tỷ tại hồ Ghềnh Chè, Thái Nguyên"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:f311648ef5",
+     "title": "Áp lực bán của khối ngoại còn kéo dài sang năm 2027 sau khi xả ròng gần 138 nghìn tỷ năm 2026?"
+    },
+    {
+     "ref": "vneconomy:0218aa7d00",
+     "title": "Sản lượng điện khí ước tính tăng gần 80% trong năm 2027, cổ phiếu nào được gọi tên?"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:a4d77e5fe2",
+     "title": "MWG: Bảo lãnh 9.206 tỷ đồng cho chuỗi Bách hoá Xanh trong năm 2027"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:3dfa86a108",
+     "title": "Những thay đổi đáng chú ý trong vận hành thị trường chứng khoán năm 2027"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:b3b5d32ebc",
+     "title": "IJC: Muốn tăng sở hữu tại Becamex – Bình Phước"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:bce42f33e1",
+     "title": "SMC: Lần thứ hai kéo dài thời gian chào bán hơn 36,8 triệu cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:15063b44ca",
+     "title": "PVT: Lập kỷ lục kinh doanh năm 2026, lãi trước thuế 3.000 tỷ đồng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:ca1bea78ba",
+     "title": "MBS chỉ ra 5 chủ đề đầu tư đáng chú ý năm 2027"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:928ea783b2",
+     "title": "Thuế quan dần rõ, chứng khoán chờ động lực mới"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:38b7d2ed0c",
+     "title": "Bất động sản Khu công nghiệp Việt Nam: Nguồn cung mở rộng, lợi thế cạnh tranh từ chất lượng dự án"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:5f8d05634a",
+     "title": "TNH: Hai quỹ đầu tư tăng đăng ký mua trái phiếu gấp 8 lần"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:0d3b7e97fd",
+     "title": "AMY: Đơn vị liên quan Tổng giám đốc đăng ký mua hơn 3,47 triệu cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:549e72dbfe",
+     "title": "HD SAISON hé lộ 4 cổ đông sở hữu trên 1% vốn"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:404f1838f5",
+     "title": "FPT: Mở văn phòng đầu tiên tại Tây Ban Nha, thúc đẩy chuyển đổi AI"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:dac6aad2e1",
+     "title": "Thị trường chứng khoán trước bước ngoặt về cơ chế thanh toán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:385191beac",
+     "title": "Nghị định 378: Tạo hành lang cho khu thương mại tự do, logistics tích hợp"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:cf606cc36c",
+     "title": "HVN: Thuê thêm 2 tàu bay phục vụ cao điểm Tết Nguyên đán Đinh Mùi"
+    },
+    {
+     "ref": "b-o-u-t:40cedcc045",
+     "title": "Đề xuất lùi thời gian khai thác sân bay Long Thành đến tháng 10/2027"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:d79f770492",
+     "title": "SaigonRatings xếp hạng tín nhiệm Thiso: Đòn bẩy cao, dòng tiền kinh doanh chưa ổn định"
+    },
+    {
+     "ref": "markettimes:48dc089dc9",
+     "title": "BSI: Lên kế hoạch tăng vốn vượt 4.000 tỷ đồng"
+    },
+    {
+     "ref": "markettimes:e8107d8524",
+     "title": "Triển vọng thị trường vốn 2027: Cạnh tranh khốc liệt với AI, Việt Nam làm gì để giữ dòng vốn ngoại?"
+    },
+    {
+     "ref": "markettimes:623c9b0aa9",
+     "title": "Phó Chủ tịch UBCKNN: Năm 2027 có nhiều thách thức trong việc thu hút vốn ngoại"
+    },
+    {
+     "ref": "markettimes:a6495c8209",
+     "title": "Chủ tịch VSDC: Nghiên cứu giao dịch chứng khoán xuyên trưa"
+    },
+    {
+     "ref": "markettimes:db354e9d42",
+     "title": "Chủ tịch VFCA chỉ ra \"nút thắt lớn nhất\" của thị trường tài chính Việt Nam"
+    },
+    {
+     "ref": "markettimes:40a2510546",
+     "title": "ACB: Đón đầu dòng vốn FDI hàng chục tỷ USD, đẩy mạnh tài trợ vốn và kết nối doanh nghiệp quốc tế"
+    },
+    {
+     "ref": "markettimes:de0c625e67",
+     "title": "Nam Rạch Chiếc huy động 1.900 tỷ đồng trái phiếu lãi suất 11%, dòng tiền trả nợ đến từ đâu?"
+    },
+    {
+     "ref": "markettimes:5cf2ba98da",
+     "title": "PVS: Đứng trước \"núi việc\" 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:8e4053accb",
+     "title": "Doanh nghiệp bán lẻ của THACO chịu áp lực tài chính khi mở rộng hệ thống Emart"
+    },
+    {
+     "ref": "vnbusiness:67f618f912",
+     "title": "Sau 5 năm thực thi RCEP, vì sao tỷ lệ tận dụng ưu đãi vẫn thấp?"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:eb35dee5ed",
+     "title": "Giải pháp nào xây dựng trung tâm lọc hóa dầu và năng lượng quốc gia ở Dung Quất?"
+    },
+    {
+     "ref": "ti-n-phong:0f2b6e32d4",
+     "title": "Vấn đề Việt Nam cần đặc biệt quan tâm về hiệp định thương mại với Mỹ"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:5c8a51e2bd",
+     "title": "Vinataba nộp ngân sách hơn 24.370 tỷ đồng trong năm 2026"
+    },
+    {
+     "ref": "bnews:87ecc200c9",
+     "title": "Thị trường vàng 2026: Từ hạ nhiệt đầu cơ đến minh bạch hóa giao dịch"
+    },
+    {
+     "ref": "bnews:7ed5ef2b93",
+     "title": "ADB đánh giá tích cực triển vọng tăng trưởng kinh tế Việt Nam"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:d65b0571d2",
+     "title": "TCB: Thông báo về việc giao dịch chứng khoán thay đổi đăng ký niêm yết"
+    },
+    {
+     "ref": "hose:83d14fcccf",
+     "title": "CTR: Biên bản họp và Nghị quyết ĐHĐCĐ bất thường năm 2026"
+    },
+    {
+     "ref": "hose:94720ee97c",
+     "title": "GDA: Quyết định về việc thay đổi đăng ký niêm yết"
+    },
+    {
+     "ref": "hose:15d6e11ded",
+     "title": "BAF: Quyết định về việc thay đổi đăng ký niêm yết"
+    },
+    {
+     "ref": "hose:1eefa4b31b",
+     "title": "SHB: Hiệu chỉnh một số nội dung Báo cáo kết quả đợt chào bán thêm cổ phiếu ra công chúng"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:7a117932c0",
+   "title": "Cơ quan quản lý Phố Wall bãi bỏ quy định Trade-Through về giao dịch cổ phiếu",
+   "translated": true,
+   "original_title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule"
+  },
+  {
+   "ref": "bloomberg:0ccf46d96d",
+   "title": "Các chuyên gia phân tích hàng đầu của Goldman Sachs lý giải vì sao lạm phát sẽ giảm trong năm 2027",
+   "translated": true,
+   "original_title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027"
+  },
+  {
+   "ref": "bloomberg:dac75c6170",
+   "title": "Anthropic tăng vọt 13% lên mức cao kỷ lục khi Phố Wall nối dài chuỗi tăng ba phiên",
+   "translated": true,
+   "original_title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video"
+  },
+  {
+   "ref": "bloomberg:4db9fb01b3",
+   "title": "Chiến lược đầu tư của Phố Wall đảo lộn trong một năm nhiều đảo chiều và xoay trục",
+   "translated": true,
+   "original_title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-playbooks-unravel-in-year-of-reversals-rotations"
+  },
+  {
+   "ref": "bloomberg:218c16bd92",
+   "title": "Khép lại năm 2026: Vượt qua biến động, xu hướng \"tối đa hóa tiền mặt\"",
+   "translated": true,
+   "original_title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video"
+  },
+  {
+   "ref": "tg-marketfeed:1100075",
+   "title": "Niềm tin tiêu dùng Mỹ lên cao nhất 10 tháng, Bitcoin tiếp tục giảm với hơn 400 tỷ USD lỗ chưa thực hiện, lợi suất trái phiếu kỳ hạn 10 năm quanh 4,99%, dầu Brent chạm mốc 90 USD/thùng",
+   "translated": true,
+   "original_title": "US CONSUMER SENTIMENT HIT A 10-MONTH HIGH IN DECEMBER, WHILE BITCOIN EXTENDED ITS DECLINE, LEAVING INVESTORS WITH OVER $400 BILLION IN UNREALIZED LOSSES; THE 10-YEAR TREASURY YIELD HOVERED NEAR 4.99% AND BRENT CRUDE REACHED $90 A BARREL. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100074",
+   "title": "Chứng khoán Mỹ tăng phiên thứ ba liên tiếp, S&P 500 tăng 1,5% trong phiên và hơn 3% trong tuần nhờ lạc quan về AI, Nasdaq 100 tăng 5,8% trong tuần",
+   "translated": true,
+   "original_title": "US STOCKS ROSE FOR A THIRD CONSECUTIVE SESSION, WITH THE S&P 500 GAINING 1.5% ON FRIDAY AND MORE THAN 3% FOR THE WEEK, AS AI OPTIMISM LIFTED SENTIMENT; THE NASDAQ 100 ADVANCED 5.8% WEEKLY, ITS BEST PERFORMANCE SINCE LATE NOVEMBER. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100070",
+   "title": "Trump dọa rút quân Mỹ khỏi Hàn Quốc nếu vấn đề thâm hụt thương mại không được giải quyết, Hàn Quốc muốn tăng chi quốc phòng lên 3,5% GDP",
+   "translated": true,
+   "original_title": "TRUMP THREATENED TO WITHDRAW US TROOPS FROM SOUTH KOREA IF TRADE ISSUES REMAIN UNRESOLVED, SAYING WASHINGTON MUST ADDRESS ITS TRADE DEFICIT WITH SEOUL. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100065",
+   "title": "Trump: Iran sẽ không còn dầu xuất khẩu trong vòng hai tuần tới nếu xung đột không chấm dứt",
+   "translated": true,
+   "original_title": "TRUMP: IN 2 MORE WEEKS, IRAN WILL HAVE NO MORE OIL ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100060",
+   "title": "Trump: Chip \"sản xuất tại Đài Loan\" thực chất được làm tại Trung Quốc, vẫn trao đổi với CEO Nvidia Jensen Huang qua đại diện",
+   "translated": true,
+   "original_title": "TRUMP SAID TAIWAN-MADE CHIPS ARE PRODUCED IN CHINA, ADDED THAT HE COMMUNICATES WITH NVIDIA CEO JENSEN HUANG THROUGH REPRESENTATIVES AND PREDICTED A MAJOR DEVELOPMENT IN CUBA WITHIN TWO YEARS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100058",
+   "title": "Chủ tịch Ủy ban Ngân hàng Thượng viện Mỹ yêu cầu các cơ quan liên bang lưu giữ hồ sơ liên quan Nvidia và Megaspeed",
+   "translated": true,
+   "original_title": "US SENATE BANKING CHAIR ASKS JUSTICE, TREASURY, STATE DEPARTMENTS, AND CIA TO PRESERVE NVIDIA, MEGASPEED RECORDS - COMMITTEE STATEMENT ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100057",
+   "title": "OpenAI đảo ngược quyết định cải tổ an toàn mùa hè sau mâu thuẫn nội bộ giữa các nhà nghiên cứu - WSJ",
+   "translated": true,
+   "original_title": "OPENAI REVERSES SUMMER SAFETY SHAKE-UP AFTER RESEARCHER CLASHES - WSJ ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100039",
+   "title": "Trump: Bộ Tư pháp sẽ là \"lá chắn\" tự động cho AI, để ngỏ khả năng hợp tác với Trung Quốc về vấn đề này",
+   "translated": true,
+   "original_title": "TRUMP SAID THE DOJ WOULD SERVE AS AN AUTOMATIC GUARDRAIL FOR AI, ADDING THAT THE US IS EXPLORING BIPARTISAN AI SAFEGUARDS AND COULD WORK WITH CHINA ON THE ISSUE. ...",
+   "link": null
+  },
+  {
+   "ref": "vneconomy:baa75bf663",
+   "title": "BOJ tăng lãi suất lên cao nhất 31 năm, phát tín hiệu tiếp tục thắt chặt",
+   "translated": false,
+   "original_title": "BOJ tăng lãi suất cao nhất lên cao nhất 31 năm, phát tín hiệu tiếp tục thắt chặt",
+   "link": "https://vneconomy.vn/boj-tang-lai-suat-cao-nhat-len-cao-nhat-31-nam-phat-tin-hieu-tiep-tuc-that-chat.htm"
+  },
+  {
+   "ref": "vneconomy:4cb5da9ef9",
+   "title": "ECB tăng lãi suất, BOE \"án binh bất động\"",
+   "translated": false,
+   "original_title": "ECB tăng lãi suất, BOE “án binh bất động”",
+   "link": "https://vneconomy.vn/ecb-tang-lai-suat-boe-an-binh-bat-dong.htm"
+  },
+  {
+   "ref": "vneconomy:14ec3de93c",
+   "title": "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
+   "translated": false,
+   "original_title": "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
+   "link": "https://vneconomy.vn/nvidia-mat-gan-mot-nua-gia-tri-von-hoa-thi-truong-chi-sau-hon-hai-thang.htm"
+  },
+  {
+   "ref": "tin-nhanh-ch-ng-kho-n:5561144808",
+   "title": "Trung Quốc hạn chế các thương vụ IPO để hỗ trợ thị trường chứng khoán",
+   "translated": false,
+   "original_title": "Trung Quốc hạn chế các thương vụ IPO để hỗ trợ thị trường chứng khoán - Tin nhanh chứng khoán",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2RFR3B2OExramNnRjZsVlNRYjZPd044WnZaOXJqMTFNTG5qMVZHeWZpUmRMNmhhcTExeEZMS2NHZklkZTQ0QVEwaHBmYmZybVNjUUVLdlVFWjZ0MzJENTNPRU1JZjU3d2dhcUhKa25PdGpSbTQzYXh0Ull2TldPVGNNYWZ6SHJXOUVpNTZnQ2hCMnkxSzR6QndYeVlVTktYSnVxdS1tOUR2Qy1Rd0c4TzZNbmw2eUFLaWdJ0gG3AUFVX3lxTE03enlscjhlekJJenROZGpmY3VDNFlmZlBJdHIwV1BkU21qWEJNUTNZRFAwRmV4R2J5UHNYWEltMDNwQnk4Z0NDWURGVjJUS3JuUWxJQTZVUHlFUUdTSTVSYUpvZ1drVFEzNHdIclhtaDVYRUlIRFZXZXBud2dGQUt3cUlMaktabFFOTll2M1A1QkN5aXJ1SFJDMTBuQUUyWms2UElKSXVhakdqc0VQcXhObDdvNlNqdw?oc=5"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:feafbf919c",
+   "title": "AI, từ hưng phấn IPO 107 tỉ USD tới vòng xoáy lo ngại trong năm 2027",
+   "translated": false,
+   "original_title": "AI, từ hưng phấn IPO 107 tỉ USD tới vòng xoáy lo ngại trong năm 2027",
+   "link": "https://bbw.vn/ai-tu-hung-phan-ipo-107-ti-usd-toi-vong-xoay-lo-ngai-trong-nam-2027-62378.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:2e68a56d0d",
+   "title": "Đình chiến thuế quan Mỹ-Trung Quốc và chuỗi cung ứng trước nguy cơ biến động",
+   "translated": false,
+   "original_title": "Đình chiến thuế quan Mỹ-Trung Quốc và chuỗi cung ứng trước nguy cơ biến động",
+   "link": "https://bbw.vn/dinh-chien-thue-quan-my-trung-quoc-va-chuoi-cung-ung-truoc-nguy-co-bien-dong-62373.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:e9017d8007",
+   "title": "Apple bắt tay Micron sản xuất chip nhớ ở Mỹ",
+   "translated": false,
+   "original_title": "Apple bắt tay Micron sản xuất chip nhớ ở Mỹ",
+   "link": "https://bbw.vn/apple-bat-tay-micron-san-xuat-chip-nho-o-my-62350.html"
+  }
+ ],
+ "content_sha": "c78d77141f3d7a322ee8afa7c09fe1da29963baa7da31f68b0ea8cac06c6b7d4"
+}
