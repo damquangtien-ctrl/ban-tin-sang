@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-20",
+ "dividends": [],
+ "edition": "sunday",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Fed có thể không chỉ dựa vào mức hạ nhiệt của thước đo lạm phát ưa thích để quyết định lãi suất"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "4 tàu chở dầu bốc cháy sau vụ nổ tại eo biển Hormuz, dấy lên lo ngại rủi ro nguồn cung dầu toàn cầu"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Houthi Yemen đe dọa tấn công toàn bộ cảng Biển Đỏ của Saudi Arabia sau vụ tập kích cảng Ras Isa"
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Iraq dùng nguồn dầu mỏ dồi dào hút Exxon, Chevron giữa lúc quan hệ với OPEC rạn nứt"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Lãnh đạo ngân hàng Mỹ cảnh báo tin tặc có thể dùng AI tấn công mạng, đe dọa hệ thống tài chính Mỹ"
+  }
+ ],
+ "legal": [],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+3,32 điểm (+0,33%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.676,98 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "HNX-Index",
+    "value": "—"
+   },
+   {
+    "change": "-4,8% so với phiên trước",
+    "direction": "down",
+    "label": "Thanh khoản HOSE",
+    "value": "18.581 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~947 tỷ đồng"
+   },
+   {
+    "change": "-500.000 đồng/lượng",
+    "direction": "down",
+    "label": "Vàng SJC",
+    "value": "131,5 - 135,5 triệu đồng/lượng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.250 đồng"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ đêm qua tăng mạnh, S&P 500 tăng 1,46%, Dow Jones tăng 1,23% và Nasdaq tăng 1,92% giữa kỳ vọng Fed sẽ không chỉ dựa vào mức hạ nhiệt của thước đo lạm phát ưa thích để quyết định lãi suất. Dầu WTI và Brent lần lượt giảm 1,01% và 2,07% dù căng thẳng tại eo biển Hormuz và Biển Đỏ leo thang, vàng thế giới giảm 1,52% trong khi Bitcoin tăng 3,1% và DXY nhích 0,37%. Trong nước, Vietcombank niêm yết USD/VND bán ra 26.250 đồng, vàng SJC giảm 500.000 đồng/lượng xuống còn 131,5-135,5 triệu đồng/lượng. Phiên giao dịch gần nhất tại Việt Nam (18/12, do cuối tuần không giao dịch) ghi nhận VN-Index tăng 3,32 điểm (+0,33%) lên 1.676,98 điểm, thanh khoản HOSE đạt 18.581 tỷ đồng trong khi khối ngoại bán ròng gần 947 tỷ đồng.",
+  "tiles": [
+   {
+    "change_pct": 1.46,
+    "label": "S&P 500",
+    "value": "7.301,3"
+   },
+   {
+    "change_pct": 1.23,
+    "label": "Dow Jones",
+    "value": "49.574,6"
+   },
+   {
+    "change_pct": 1.92,
+    "label": "Nasdaq",
+    "value": "24.888,2"
+   },
+   {
+    "change_pct": -1.01,
+    "label": "Dầu WTI",
+    "value": "80,7 USD"
+   },
+   {
+    "change_pct": -2.07,
+    "label": "Dầu Brent",
+    "value": "87,8 USD"
+   },
+   {
+    "change_pct": -1.52,
+    "label": "Vàng thế giới",
+    "value": "3.678 USD"
+   },
+   {
+    "change_pct": 3.1,
+    "label": "Bitcoin",
+    "value": "47.121 USD"
+   },
+   {
+    "change_pct": 0.37,
+    "label": "DXY",
+    "value": "106,44"
+   }
+  ]
+ },
+ "vietnam": [],
+ "world": [
+  {
+   "ref": "bloomberg:381413e651",
+   "title": "Fed có thể không chỉ dựa vào mức hạ nhiệt của thước đo lạm phát ưa thích để quyết định lãi suất",
+   "translated": true,
+   "original_title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge"
+  },
+  {
+   "ref": "bloomberg:281f528731",
+   "title": "Làn sóng nợ AI bùng nổ, quỹ phòng hộ ngày càng có tiếng nói lớn trên thị trường tín dụng",
+   "translated": true,
+   "original_title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly"
+  },
+  {
+   "ref": "bloomberg:b253954175",
+   "title": "Cổ phiếu tiền số khép lại một năm đầy biến động vì hack, nỗi lo AI và chính trị",
+   "translated": true,
+   "original_title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics"
+  },
+  {
+   "ref": "bloomberg:771926697b",
+   "title": "Iraq dùng nguồn dầu mỏ dồi dào hút Exxon, Chevron giữa lúc quan hệ với OPEC rạn nứt",
+   "translated": true,
+   "original_title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
+  },
+  {
+   "ref": "tg-marketfeed:1100206",
+   "title": "4 tàu chở dầu bốc cháy sau vụ nổ tại eo biển Hormuz, truyền thông Iran đưa tin",
+   "translated": true,
+   "original_title": "FOUR TANKERS CATCH FIRE AFTER EXPLOSIONS IN STRAIT OF HORMUZ, IRANIAN STATE MEDIA REPORTS FOUR OIL TANKERS CAUGHT FIRE FOLLOWING EXPLOSIONS WHILE CONDUCTING OIL TRANSFER OPERATIONS WITH OTHER VESSELS IN THE STRAIT OF HORMUZ ON SATURDAY, ACCORDING TO IRAN'S ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC) NAVY, AS REPORTED BY IRANIAN STATE MEDIA. THE INCIDENT HAS RAISED FRESH CONCERNS OVER MARITIME SAFETY ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100230",
+   "title": "Houthi Yemen đe dọa tấn công toàn bộ cảng Biển Đỏ của Saudi Arabia sau vụ tập kích cảng Ras Isa",
+   "translated": true,
+   "original_title": "YEMEN'S HOUTHIS: ALL SAUDI RED SEA PORTS MAY BE ATTACKED AFTER RAS ISA PORT STRIKE ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100198",
+   "title": "Houthi Yemen nhận tấn công 3 nhà máy điện tại vùng Jazan của Saudi Arabia",
+   "translated": true,
+   "original_title": "YEMEN'S HOUTHIS CLAIM STRIKES ON THREE POWER STATIONS IN SAUDI ARABIA'S JAZAN REGION YEMEN'S IRAN-ALIGNED HOUTHI GROUP CLAIMED ON SATURDAY THAT IT HAD ATTACKED THREE POWER STATIONS IN SAUDI ARABIA'S SOUTHWESTERN JAZAN REGION. THE GROUP SAID ONE OF THE TARGETED FACILITIES WAS LOCATED IN AL MADAYA, WHICH IT CLAIMED TO HAVE STRUCK FOR A SECOND TIME. SAUDI AUTHORITIES HAD NOT IMMEDIATELY CONFIRMED THE",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100233",
+   "title": "Liên quân do Saudi Arabia dẫn đầu đánh chặn tên lửa hành trình của Houthi nhắm vào khu vực Riyadh",
+   "translated": true,
+   "original_title": "SAUDI-LED COALITION: INTERCEPTS AND DESTROYS CRUISE MISSILE LAUNCHED BY YEMEN'S HOUTHIS TOWARD RIYADH REGION ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100195",
+   "title": "Lãnh đạo ngân hàng Mỹ cảnh báo tin tặc có thể dùng AI tấn công mạng, đe dọa hệ thống tài chính Mỹ",
+   "translated": true,
+   "original_title": "JUST IN: 🇺🇸 BANK EXECUTIVES WARN HACKERS MAY BE PREPARING TO DISRUPT THE US FINANCIAL SYSTEM THROUGH AI CYBERATTACKS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100218",
+   "title": "FT: Căng thẳng với Iran đe dọa làm trật bánh dự luật quốc phòng Mỹ lần đầu tiên sau 65 năm",
+   "translated": true,
+   "original_title": "IRAN STAND-OFF THREATENS TO DERAIL US DEFENCE BILL FOR FIRST TIME IN 65 YEARS - FT ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100199",
+   "title": "Romania bắn hạ drone trên Biển Đen giữa lúc các vụ tấn công tàu hàng gia tăng",
+   "translated": true,
+   "original_title": "ROMANIA SHOOTS DOWN DRONE OVER BLACK SEA AMID RISING ATTACKS ON CARGO SHIPS ROMANIA'S DEFENCE MINISTRY HAS CONFIRMED THAT AN F-16 FIGHTER JET SHOT DOWN A DRONE AFTER IT ENTERED THE COUNTRY'S AIRSPACE OVER THE BLACK SEA ON SATURDAY. THE INCIDENT COMES AMID GROWING SECURITY CONCERNS FOLLOWING A SERIES OF ATTACKS ON MERCHANT VESSELS OPERATING IN OR NEAR ROMANIAN TERRITORIAL WATERS. ROMANIAN PRESIDENT",
+   "link": null
+  }
+ ],
+ "content_sha": "95816765847a42490aab0c8a1a1bc2d05d2520ac191350fd709ee404843f50ad"
+}
