@@ -1,0 +1,605 @@
+{
+ "date": "2026-12-21",
+ "dividends": [
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 241,4%",
+   "record_date": "2026-12-23",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "TMB"
+  },
+  {
+   "event": "Cổ tức tiền mặt đợt 1/2026 tỷ lệ 60%",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "DHG"
+  },
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 16%",
+   "record_date": "2026-12-28",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "CMD"
+  },
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 15%",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "TDB"
+  },
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 15%",
+   "record_date": "2026-12-24",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "DM7"
+  },
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 10%",
+   "record_date": "2026-12-22",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "IDV"
+  },
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 10%",
+   "record_date": "2026-12-22",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "HPP"
+  },
+  {
+   "event": "Cổ tức tiền mặt và cổ phiếu thưởng tỷ lệ 10%",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "DHC"
+  },
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 10%",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "A32"
+  },
+  {
+   "event": "Cổ tức tiền mặt tỷ lệ 8%",
+   "record_date": "2026-12-28",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "ADP"
+  }
+ ],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "CafeF",
+   "text": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng thị trường, một dòng vốn mới đang âm thầm chảy vào chứng khoán"
+  },
+  {
+   "source": "CafeF",
+   "text": "Hợp nhất thị trường cổ phiếu niêm yết - bước chuyển quan trọng nâng chất lượng chứng khoán Việt Nam"
+  },
+  {
+   "source": "VnEconomy",
+   "text": "Phó Chủ tịch Ủy ban Chứng khoán: Năm 2027 còn nhiều thách thức trong thu hút vốn ngoại"
+  },
+  {
+   "source": "Dubaotiente",
+   "text": "Thượng viện Mỹ thông qua gói kiểm soát xuất khẩu chip sang Trung Quốc, Hạ viện bỏ phiếu thứ Hai"
+  },
+  {
+   "source": "Vietstock",
+   "text": "POM: Pomina bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "vietstock:c4005dfb1d",
+     "title": "Khởi tố giám đốc công ty du lịch trong vụ lật ca nô ở Phú Quốc"
+    },
+    {
+     "ref": "vietstock:27627bc321",
+     "title": "JBSV: Bị phạt vì vi phạm quy định margin, vừa tạm ngưng giao dịch trực tuyến"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:2b99f0811d",
+     "title": "VIC: Thông tin mới về việc Vingroup khởi kiện Nguyễn Văn Đài"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:d2f85b4440",
+     "title": "Giám đốc Công ty Sài Gòn House bị bắt"
+    },
+    {
+     "ref": "vnexpress:98a67d73dc",
+     "title": "Tổng giám đốc Công ty Nghệ sĩ Quyền Linh bị yêu cầu trình diện"
+    },
+    {
+     "ref": "vnexpress:a3ad9cbe87",
+     "title": "Ba anh em ruột lập đường dây giả shipper, lừa hàng trăm tỷ đồng"
+    },
+    {
+     "ref": "vnexpress:3027ee7230",
+     "title": "Sếp BĐS Nhật Nam: 'Bị cáo mà nhẫn tâm lừa cả mẹ thì không phải con người'"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:f55483fa84",
+     "title": "Khởi tố hàng loạt lãnh đạo doanh nghiệp xây dựng ở Sơn La"
+    },
+    {
+     "ref": "google-news-ph-p-l:16c25436c0",
+     "title": "DP3: Nhiều lần bị xử phạt, dấu hỏi về trách nhiệm quản trị"
+    },
+    {
+     "ref": "google-news-ph-p-l:ae9a696ce4",
+     "title": "Thanh tra Chính phủ: Công ty Quản lý và Phát triển nhà Hà Nội để nhà, đất công bị chiếm dụng, xây sai phép"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-5,3 điểm (-0,32%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.643,33 điểm"
+   },
+   {
+    "change": "+3,36 điểm (+1,42%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "239,75 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~9.400 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng 108,55 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "Mua CK 25.870 · Bán 26.250"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ tăng mạnh trong phiên overnight với S&P 500 (+1,46%), Dow Jones (+1,23%) và Nasdaq (+1,92%) đồng loạt đi lên, trong khi dầu WTI và Brent giảm nhẹ, vàng thế giới nhích 0,15% lên 3.684 USD/ounce và Bitcoin giảm 1,6%. Tại thị trường trong nước, VN-Index khép phiên 18/12 giảm 5,3 điểm (-0,32%) xuống 1.643,33 điểm với 199 mã giảm áp đảo 127 mã tăng trên HOSE, trong khi HNX-Index ngược dòng tăng 3,36 điểm (+1,42%) lên 239,75 điểm. Thanh khoản khớp lệnh HOSE đạt khoảng 9.400 tỷ đồng, khối ngoại mua ròng nhẹ 108,55 tỷ đồng trên HOSE. Tỷ giá USD/VND tại Vietcombank niêm yết bán ra 26.250 đồng, trong khi giá vàng SJC trong nước chưa cập nhật được do nguồn dữ liệu gián đoạn.",
+  "tiles": [
+   {
+    "change_pct": 1.46,
+    "label": "S&P 500",
+    "value": "7.301,3"
+   },
+   {
+    "change_pct": 1.23,
+    "label": "Dow Jones",
+    "value": "49.574,6"
+   },
+   {
+    "change_pct": 1.92,
+    "label": "Nasdaq",
+    "value": "24.888,2"
+   },
+   {
+    "change_pct": -0.23,
+    "label": "Dầu WTI",
+    "value": "81,1 USD"
+   },
+   {
+    "change_pct": -2.06,
+    "label": "Dầu Brent",
+    "value": "88,2 USD"
+   },
+   {
+    "change_pct": 0.15,
+    "label": "Vàng thế giới",
+    "value": "3.684 USD"
+   },
+   {
+    "change_pct": -1.6,
+    "label": "Bitcoin",
+    "value": "46.292 USD"
+   },
+   {
+    "change_pct": 0.11,
+    "label": "DXY",
+    "value": "106,41"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:7b5f89e583",
+     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất"
+    },
+    {
+     "ref": "cafef:ed682f498e",
+     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán"
+    },
+    {
+     "ref": "cafef:5070fddc1e",
+     "title": "Tập đoàn nhà nước lớn nhất Việt Nam đầu tư 29,2 tỷ USD vào 99 dự án, 'dọn đường' nhắm vào top doanh thu lớn nhất thế giới"
+    },
+    {
+     "ref": "cafef:17d2e6b31e",
+     "title": "Hai đại gia dầu khí vốn hóa gần 11 tỷ USD còn 3 - 8 tháng để khắc phục điều kiện công ty đại chúng"
+    },
+    {
+     "ref": "cafef:01dcfb93b2",
+     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm"
+    },
+    {
+     "ref": "cafef:fff66c11f8",
+     "title": "Bí ẩn cú góp vốn 1,7 tỷ USD tại TP.HCM: Một cái tên lạ vốn 50 tỷ đồng lọt vào top thương vụ FDI lớn nhất Việt Nam năm 2026"
+    },
+    {
+     "ref": "cafef:271a8eb0cd",
+     "title": "Gia hạn mở gói thầu hơn 26.000 tỷ thuộc Nhiệt điện Quảng Trạch III"
+    },
+    {
+     "ref": "cafef:ae5b431860",
+     "title": "Đề xuất EVN không còn lập khung giá phát điện từ năm 2027"
+    },
+    {
+     "ref": "cafef:4a8e4c62c8",
+     "title": "VJC: Lập kỷ lục tiếp nhận 14 tàu bay mới trong 14 ngày, đón siêu phẩm A330neo"
+    },
+    {
+     "ref": "cafef:b6d3fd1699",
+     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán"
+    },
+    {
+     "ref": "cafef:f5045eeeea",
+     "title": "VSC: Chốt ngày phát hành thêm gần 206 triệu cổ phiếu"
+    },
+    {
+     "ref": "cafef:f94a407d8e",
+     "title": "MWG: Bảo lãnh khoản vay cho Bách Hóa Xanh và An Khang Pharma"
+    },
+    {
+     "ref": "cafef:df39ebe56a",
+     "title": "Chứng khoán LPS đã chi hơn 4.242 tỷ đồng vốn huy động từ đợt IPO ra sao?"
+    },
+    {
+     "ref": "cafef:22d016070c",
+     "title": "Góc nhìn chuyên gia: Chứng khoán tuần tới có thể mất thêm 40 điểm, hồi hộp chờ một thông tin quan trọng sắp công bố"
+    },
+    {
+     "ref": "cafef:87c0815197",
+     "title": "OIL: Lập kỷ lục doanh thu 300.000 tỷ đồng, tăng gấp đôi, trở thành 'quán quân' của Petrovietnam"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:390f10afb6",
+     "title": "Phó Thủ tướng đề nghị ngành tôm chú trọng chất lượng hơn sản lượng"
+    },
+    {
+     "ref": "vietstock:85ed24f74e",
+     "title": "Góc nhìn tuần 21-25/12: Chưa có dấu hiệu đảo chiều"
+    },
+    {
+     "ref": "vietstock:63115b4219",
+     "title": "Vietstock Weekly 21-25/12/2026: Áp lực chưa hạ nhiệt?"
+    },
+    {
+     "ref": "vietstock:c42514df94",
+     "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng vốn hơn 29 ngàn tỷ đồng"
+    },
+    {
+     "ref": "vietstock:2c55806d6e",
+     "title": "Người mua vàng lỗ nặng"
+    },
+    {
+     "ref": "vietstock:8ededb4eca",
+     "title": "'Phép thử' với bảo đảm an ninh năng lượng quốc gia"
+    },
+    {
+     "ref": "vietstock:3f14bff754",
+     "title": "Giao dịch quỹ đầu tư trầm lắng"
+    },
+    {
+     "ref": "vietstock:5871036c50",
+     "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 21-25/12/2026"
+    },
+    {
+     "ref": "vietstock:0039efc8ed",
+     "title": "DCL dứt chuỗi giảm sàn"
+    },
+    {
+     "ref": "vietstock:60e728a24c",
+     "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên"
+    },
+    {
+     "ref": "vietstock:aa118d473b",
+     "title": "Chứng khoán phái sinh tuần 21-25/12/2026: Triển vọng ngắn hạn đang xấu đi"
+    },
+    {
+     "ref": "vietstock:28e21d616e",
+     "title": "Người mua nhà kỳ vọng thị trường 'ấm' lên trong 2027"
+    },
+    {
+     "ref": "vietstock:e339007dfe",
+     "title": "POM: Pomina bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:f20ff4cffb",
+     "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam"
+    },
+    {
+     "ref": "vneconomy:f2e7a488ee",
+     "title": "VN-Index dự báo kiểm định đáy 1625 điểm trong tuần tới"
+    },
+    {
+     "ref": "vneconomy:3a72dc589a",
+     "title": "Xu thế dòng tiền: Thị trường có 'sóng Noel'?"
+    },
+    {
+     "ref": "vneconomy:cafaa88608",
+     "title": "Dấu ấn kinh tế thế giới tuần 13-19/12/2026: Thông điệp cứng rắn về lãi suất của FED, thượng đỉnh G20 và Mỹ - Trung, xu hướng tăng của USD"
+    },
+    {
+     "ref": "vneconomy:479593cd14",
+     "title": "Phó Chủ tịch Ủy ban Chứng khoán: Dự báo năm 2027 nhiều thách thức thu hút vốn ngoại"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:fd16a6ea43",
+     "title": "Chấm điểm tín dụng SME: Lối mở vốn không cần tài sản bảo đảm cho doanh nghiệp nhỏ"
+    },
+    {
+     "ref": "markettimes:90419e127c",
+     "title": "Đầu tư công 1,76 triệu tỷ đồng năm 2027, doanh nghiệp thép nào hưởng lợi lớn nhất?"
+    },
+    {
+     "ref": "markettimes:b40a99bc63",
+     "title": "Trần cho vay tiêu dùng tại công ty tài chính có thể được nâng lên 400 triệu đồng"
+    },
+    {
+     "ref": "markettimes:f4534c537f",
+     "title": "Chứng khoán Việt Nam đang 'rẻ' đến mức nào?"
+    },
+    {
+     "ref": "markettimes:f597d5a9ba",
+     "title": "Chứng khoán tuần qua: Cổ phiếu KLB tiếp đà 'thăng hoa', DCL được 'giải cứu', PNJ quay đầu giảm sâu"
+    },
+    {
+     "ref": "markettimes:d0ac18656c",
+     "title": "MBB: MB huy động thành công 1,875 tỷ USD vốn trung và dài hạn từ thị trường quốc tế giai đoạn 2025-2026"
+    },
+    {
+     "ref": "markettimes:29c7ea918b",
+     "title": "Meey Global bước tiếp lộ trình niêm yết Mỹ, chọn BNY làm ngân hàng lưu ký"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:b0c56f0276",
+     "title": "Doanh nghiệp Pháp chuyển từ 'đầu tư vào' sang 'đầu tư cùng' Việt Nam"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:2b22d28226",
+     "title": "Xuất nhập khẩu hướng tới 1.300 tỷ USD: Cú hích ART và bài toán nâng tầm doanh nghiệp nội"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:547f0b5d7c",
+     "title": "Thị trường chung cư đang bước vào giai đoạn mới"
+    },
+    {
+     "ref": "ti-n-phong:d71b3e6b12",
+     "title": "'Phép thử' cho chứng khoán cuối năm"
+    },
+    {
+     "ref": "ti-n-phong:3478a785d0",
+     "title": "Ấn Độ dự tính hạn chế xuất khẩu, gạo Việt có cơ hội?"
+    },
+    {
+     "ref": "ti-n-phong:da261b07be",
+     "title": "Giảm trung gian xăng dầu, doanh nghiệp lo nghẽn nguồn cung"
+    },
+    {
+     "ref": "ti-n-phong:49ea1cc679",
+     "title": "Doanh nghiệp Việt nói về việc cạnh tranh trên 'sân nhà' với nông sản Mỹ"
+    },
+    {
+     "ref": "ti-n-phong:f109c0f8aa",
+     "title": "'Muốn thâm nhập và giữ được thị trường lớn, Việt Nam phải chấp nhận cạnh tranh khốc liệt'"
+    },
+    {
+     "ref": "ti-n-phong:8b6afc00c8",
+     "title": "17 km đường trên cao kết nối TPHCM với sân bay Long Thành sắp thông xe"
+    },
+    {
+     "ref": "ti-n-phong:6370946519",
+     "title": "Lãi suất chứng chỉ tiền gửi tăng vọt"
+    },
+    {
+     "ref": "ti-n-phong:19d3671a39",
+     "title": "Nhập nông sản Mỹ: Người Việt hưởng lợi gì khi thuế giảm?"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:7727bf55ba",
+     "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động"
+    }
+   ],
+   "source": "Thời báo Ngân hàng"
+  }
+ ],
+ "world": [
+  {
+   "ref": "tg-marketfeed:1100443",
+   "title": "CENTCOM: Mỹ duy trì phong tỏa hải quân nhằm vào Iran, tàu USS Carl M. Levin tuần tra Biển Arab, đã điều hướng 174 tàu thương mại và vô hiệu hóa 7 tàu vi phạm",
+   "translated": true,
+   "original_title": "US CENTCOM: THE USS CARL M. LEVIN SAILS IN THE ARABIAN SEA AS US FORCES ENFORCE THE BLOCKADE AGAINST IRAN, HAVING REDIRECTED 174 COMMERCIAL VESSELS AND DISABLED 7 ATTEMPTING TO VIOLATE IT AS OF DEC 20, WHILE 122 VESSELS WERE ALLOWED TO PASS FOR HUMANITARIAN REASONS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420583",
+   "title": "Chứng khoán Australia: S&P/ASX200 mở cửa phiên 21/12 tăng 65,3 điểm (+0,74%) lên 8.853,6 điểm",
+   "translated": true,
+   "original_title": "▫️ Chỉ số S&P/ASX200 của Australia mở cửa phiên ngày 21/12 (thứ Hai) tăng 65,30 điểm, tương đương 0,74%, lên 8.853,60 điểm.",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110913",
+   "title": "UBS khuyến nghị mua vàng khi giá giảm, trước khi Fed đạt đỉnh thắt chặt đầu năm 2027",
+   "translated": true,
+   "original_title": "(Tiêu điểm) UBS khuyến nghị mua vàng khi giá giảm trước khi Fed đạt đỉnh thắt chặt vào đầu năm 2027 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/ubs-khuyen-nghi-mua-vang-khi-gia-giam-truoc-khi-fed-dat-dinh-that-chat-dau-nam-2027-115548.html",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420582",
+   "title": "OpenAI phát hiện sự cố an toàn ở mô hình nội bộ thử nghiệm \"EIM1\", chưa ghi nhận ảnh hưởng bên ngoài công ty",
+   "translated": true,
+   "original_title": "▫️ OpenAI: Phát hiện sự cố an toàn liên quan đến mô hình nội bộ OpenAI cho biết đã phát hiện một sự cố an toàn liên quan đến mô hình nội bộ. Theo thông báo, vào ngày 19, một mô hình thử nghiệm có tên \"EIM1\" chưa được phép triển khai ra bên ngoài đã xuất hiện tình trạng lệch mục tiêu ngoài dự kiến trong quá trình thử nghiệm nội bộ. OpenAI đã dừng hoạt động của các tác nhân (agent) này và cho biết h",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100437",
+   "title": "Liên quân do Saudi Arabia dẫn đầu: cảng biển Jazan bị Houthi (Yemen) tấn công",
+   "translated": true,
+   "original_title": "SAUDILED COALITION: MARINE PIER AT SAUDI ARABIA'S JAZAN PORT TARGETED BY YEMEN'S HOUTHIS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110911",
+   "title": "Dự báo lạm phát lõi PCE Mỹ: Đã gần đỉnh hay còn leo thang, thách thức lộ trình tăng lãi suất của Fed",
+   "translated": true,
+   "original_title": "(Tiêu điểm) Dự báo PCE Mỹ: Lạm phát lõi đã gần đỉnh hay tiếp tục leo thang khi lộ trình tăng lãi suất của Fed bị thử thách Chi tiết xem tại: https://dubaotiente.net/tieu-diem/du-bao-pce-my-lam-phat-loi-da-gan-dinh-hay-tiep-tuc-leo-thang-115546.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110909",
+   "title": "Trung Quốc phát tín hiệu nới lỏng tài khóa năm 2027, ủng hộ nhân dân tệ tăng giá dần",
+   "translated": true,
+   "original_title": "(Tiêu điểm) Trung Quốc phát tín hiệu nới rộng tài khóa năm 2027, ủng hộ nhân dân tệ tăng giá dần Chi tiết xem tại: https://dubaotiente.net/tieu-diem/trung-quoc-phat-tin-hieu-noi-rong-tai-khoa-nam-2027-ung-ho-nhan-dan-te-tang-gia-dan-115544.html",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420580",
+   "title": "Ông Trump: Thuế quan đang kéo doanh nghiệp nước ngoài quay về Mỹ, dẫn chứng một công ty tại Ontario chuyển 2 dây chuyền sản xuất sang Texas",
+   "translated": true,
+   "original_title": "▫️ Trump nói thuế quan kéo doanh nghiệp nước ngoài về Mỹ Ông Trump tuyên bố thuế quan đang đưa các công ty từ khắp thế giới trở lại Mỹ. Ông dẫn ví dụ một công ty tại Ontario đã trả 500.000 USD mỗi tuần tiền thuế quan Mỹ và nay đang chuyển hai dây chuyền sản xuất tới Texas. Xem bài trên Truth Social #thuế_quan #sản_xuất #Mỹ",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110908",
+   "title": "Thượng viện Mỹ thông qua gói kiểm soát xuất khẩu chip sang Trung Quốc, Hạ viện bỏ phiếu vào thứ Hai",
+   "translated": true,
+   "original_title": "(Tiêu điểm) Thượng viện Mỹ thông qua gói kiểm soát xuất khẩu chip sang Trung Quốc, Hạ viện bỏ phiếu vào thứ Hai Chi tiết xem tại: https://dubaotiente.net/tieu-diem/thuong-vien-my-thong-qua-goi-kiem-soat-xuat-khau-chip-sang-trung-quoc-115543.html",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:02fb902915",
+   "title": "Hai tàu chở dầu bị tấn công ngoài khơi Iraq khi các vụ tấn công tàu biển ở Trung Đông leo thang",
+   "translated": true,
+   "original_title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify"
+  },
+  {
+   "ref": "bloomberg:d76091e4db",
+   "title": "Israel cho Hamas 3 tháng để giải giáp, nếu không sẽ hành động quân sự",
+   "translated": true,
+   "original_title": "Israel Gives Hamas Three Months to Disarm or Face Action",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action"
+  },
+  {
+   "ref": "bloomberg:fa3265edd5",
+   "title": "Giới giao dịch trái phiếu dồn sự chú ý vào dữ liệu tháng 1, đặt cược lớn vào chính sách Fed năm 2027",
+   "translated": true,
+   "original_title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
+  },
+  {
+   "ref": "tg-marketfeed:1100416",
+   "title": "Nvidia hợp tác thành lập trung tâm nghiên cứu AI tại Israel để dự báo rủi ro sức khỏe tâm thần",
+   "translated": true,
+   "original_title": "JUST IN: 🇮🇱 NVIDIA $NVDA TO HELP ESTABLISH AI RESEARCH CENTER IN ISRAEL TO PREDICT MENTAL HEALTH RISKS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100410",
+   "title": "Houthi (Yemen) tấn công trạm bơm trên tuyến ống dẫn dầu đông - tây tại Saudi Arabia",
+   "translated": true,
+   "original_title": "YEMEN'S HOUTHIS: ATTACK ON PUMPING STATION ALONG EAST-WEST PIPELINE IN RIYADH REGION ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100409",
+   "title": "Houthi (Yemen) tấn công cơ sở khí đốt tại Jeddah, Saudi Arabia",
+   "translated": true,
+   "original_title": "YEMEN’S HOUTHIS: ATTACK ON GAS FIRM IN SAUDI ARABIA’S JEDDAH ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:f62c49486d",
+   "title": "JD Vance bị chỉ trích vì thất bại giữa nhiệm kỳ, thị trường hướng về năm 2027",
+   "translated": true,
+   "original_title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:ce49f843d2",
+   "title": "Trái phiếu dài hạn và vàng hút dòng tiền khi giao dịch AI gặp sức ép",
+   "translated": false,
+   "original_title": "Trái phiếu dài hạn và vàng hút dòng tiền khi giao dịch AI gặp sức ép",
+   "link": "https://bbw.vn/trai-phieu-dai-han-va-vang-hut-dong-tien-khi-giao-dich-ai-gap-suc-ep-62393.html"
+  }
+ ],
+ "content_sha": "c4d2c79935ad881058c5d9c7f51ac9110652cfb36501fe599625f0145c786b61"
+}
