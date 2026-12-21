@@ -608,5 +608,44 @@
    "link": "https://bbw.vn/cac-kich-ban-thue-quan-tac-dong-den-thi-truong-chung-khoan-ra-sao-62420.html"
   }
  ],
- "content_sha": "897b259fe77c7378f36c72cd8feb07ad95f753162ba8a12f00b6b36d8926e592"
+ "content_sha": "897b259fe77c7378f36c72cd8feb07ad95f753162ba8a12f00b6b36d8926e592",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "dafbbd82e257e7600b20e0de85bd48c64a401d83",
+   "published_at": "2026-12-22T06:45:30+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "352",
+   "sent_at": "2026-12-22T06:45:31+07:00",
+   "content_sha": "897b259fe77c7378f36c72cd8feb07ad95f753162ba8a12f00b6b36d8926e592",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "352",
+     "sent_at": "2026-12-22T06:45:31+07:00",
+     "content_sha": "897b259fe77c7378f36c72cd8feb07ad95f753162ba8a12f00b6b36d8926e592"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "ffa97d543d1c0c45550a",
+   "sent_at": "2026-12-22T06:45:32+07:00",
+   "content_sha": "897b259fe77c7378f36c72cd8feb07ad95f753162ba8a12f00b6b36d8926e592",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "ffa97d543d1c0c45550a",
+     "sent_at": "2026-12-22T06:45:32+07:00",
+     "content_sha": "897b259fe77c7378f36c72cd8feb07ad95f753162ba8a12f00b6b36d8926e592"
+    }
+   ]
+  }
+ }
 }
