@@ -1,0 +1,612 @@
+{
+ "date": "2026-12-22",
+ "dividends": [
+  {
+   "event": "Tạm ứng cổ tức tiền mặt tỷ lệ 241,42%",
+   "record_date": "2026-12-23",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "TMB"
+  },
+  {
+   "event": "Tạm ứng cổ tức đợt 1/2026 bằng tiền mặt tỷ lệ 60%",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "DHG"
+  },
+  {
+   "event": "Tạm ứng cổ tức năm 2026 bằng tiền mặt tỷ lệ 5%",
+   "record_date": "2026-12-23",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "BMI"
+  },
+  {
+   "event": "Chốt quyền trả cổ tức tiền mặt tỷ lệ 10%",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "DHC"
+  },
+  {
+   "event": "Chốt quyền trả cổ tức tiền mặt tỷ lệ 5%",
+   "record_date": "2026-12-28",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "VGT"
+  },
+  {
+   "event": "Tạm ứng cổ tức đợt 2/2026 bằng tiền mặt tỷ lệ 15%",
+   "record_date": "2026-12-25",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "TDB"
+  },
+  {
+   "event": "Tạm ứng cổ tức đợt 1/2026 bằng tiền mặt tỷ lệ 7%",
+   "record_date": "2026-12-22",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "THG"
+  },
+  {
+   "event": "Tạm ứng cổ tức năm 2026 bằng tiền mặt tỷ lệ 10%",
+   "record_date": "2026-12-22",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "IDV"
+  },
+  {
+   "event": "Tạm ứng cổ tức năm 2026 bằng tiền mặt tỷ lệ 3,5%",
+   "record_date": "2026-12-22",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "IRC"
+  },
+  {
+   "event": "Chốt quyền trả cổ tức tiền mặt tỷ lệ 6%",
+   "record_date": "2026-12-24",
+   "ref": "vietstock:cfb0c95ff4",
+   "ticker": "CCI"
+  }
+ ],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "CafeF",
+   "text": "VN-Index giảm 24,67 điểm (-1,5%) xuống 1.618,66 điểm phiên đầu tuần, khối ngoại bán ròng khoảng 765 tỷ đồng trên HOSE."
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Quốc hội Mỹ thông qua luật siết xuất khẩu chip AI nhằm vào Trung Quốc, tác động tới NVDA và ASML."
+  },
+  {
+   "source": "Dubaotiente",
+   "text": "Chứng khoán Mỹ nối dài đà phục hồi phiên 21/12, nhưng hạn chế xuất khẩu chip AI đè nặng lên cổ phiếu bán dẫn."
+  },
+  {
+   "source": "Vàng SJC",
+   "text": "Giá vàng SJC trong nước tăng, bán ra quanh 157,1 triệu đồng/lượng, trong khi vàng thế giới giảm về 3.644 USD/ounce."
+  },
+  {
+   "source": "CafeF",
+   "text": "POM: Pomina lên tiếng khẳng định cả 3 nhà máy vẫn hoạt động sau đơn yêu cầu mở thủ tục phá sản."
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:61a6c8d64a",
+     "title": "VIC: Tòa án Mỹ tuyên Hiền Nguyễn thua kiện Vingroup, phải bồi thường 10.000 USD"
+    },
+    {
+     "ref": "cafef:7fca3ba882",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa"
+    },
+    {
+     "ref": "cafef:1659f1fdfc",
+     "title": "AAA: Nhựa An Phát Xanh bị phạt do vi phạm trong lĩnh vực hải quan"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:dc56f59572",
+     "title": "ITA: Vụ khiếu kiện khoản tiền thuê đất và chậm nộp hơn 126 tỷ đồng được xét xử phúc thẩm lại"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:a84b5967dd",
+     "title": "Thanh tra Ngân hàng Nhà nước chỉ ra nhiều hạn chế trong hoạt động cho vay tại PVcomBank Quảng Nam"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:dea98bde31",
+     "title": "Thanh tra Chính phủ chỉ loạt dấu hiệu vi phạm ở Công ty Quản lý và Phát triển nhà Hà Nội"
+    },
+    {
+     "ref": "google-news-ph-p-l:d9f51c170b",
+     "title": "Hà Nội tồn đọng hơn 761 tỷ đồng nợ phải thu từ các quỹ nhà, đất công"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-24,67 (-1,5%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.618,66"
+   },
+   {
+    "change": "-1,07 (-0,45%)",
+    "direction": "down",
+    "label": "HNX-Index",
+    "value": "238,68"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~9.600 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~765 tỷ đồng"
+   },
+   {
+    "change": "+700.000 đồng",
+    "direction": "up",
+    "label": "Vàng SJC",
+    "value": "157,1 triệu đồng/lượng (bán)"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.340 đồng"
+   }
+  ],
+  "summary": "Thị trường chứng khoán Mỹ tiếp tục đà phục hồi trong phiên 21/12 (giờ Mỹ) với S&P 500 tăng 0,66%, Dow Jones tăng 0,45% và Nasdaq tăng 0,52%, trong khi giá dầu WTI nhích nhẹ và vàng thế giới giảm gần 1%. Tại Việt Nam, VN-Index giảm 24,67 điểm (-1,5%) xuống 1.618,66 điểm trong phiên đầu tuần 21/12 do áp lực bán tháo lan rộng, HNX-Index cũng giảm 0,45% xuống 238,68 điểm. Thanh khoản khớp lệnh trên HOSE đạt khoảng 9.600 tỷ đồng, trong khi khối ngoại tiếp tục bán ròng gần 765 tỷ đồng. Giá vàng SJC trong nước tăng nhẹ lên quanh 157,1 triệu đồng/lượng bán ra, còn tỷ giá USD/VND tại Vietcombank niêm yết bán ra 26.340 đồng.",
+  "tiles": [
+   {
+    "change_pct": 0.66,
+    "label": "S&P 500",
+    "value": "7.349,2"
+   },
+   {
+    "change_pct": 0.45,
+    "label": "Dow Jones",
+    "value": "49.799,8"
+   },
+   {
+    "change_pct": 0.52,
+    "label": "Nasdaq",
+    "value": "25.017,3"
+   },
+   {
+    "change_pct": 0.62,
+    "label": "Dầu WTI",
+    "value": "81,8 USD"
+   },
+   {
+    "change_pct": -1.46,
+    "label": "Dầu Brent",
+    "value": "88,7 USD"
+   },
+   {
+    "change_pct": -0.91,
+    "label": "Vàng thế giới",
+    "value": "3.644 USD"
+   },
+   {
+    "change_pct": -3.41,
+    "label": "Bitcoin",
+    "value": "44.822 USD"
+   },
+   {
+    "change_pct": -0.14,
+    "label": "DXY",
+    "value": "106,14"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:4d0ebdd9b2",
+     "title": "VCB: CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027"
+    },
+    {
+     "ref": "cafef:c6a4d80495",
+     "title": "POM: Pomina lên tiếng về đơn yêu cầu mở thủ tục phá sản, khẳng định cả 3 nhà máy đang hoạt động"
+    },
+    {
+     "ref": "cafef:dd6260610b",
+     "title": "Doanh nghiệp Việt lắp đặt thành công cụm thiết bị nặng 187,5 tấn tại nhà máy lọc dầu 9 tỷ USD lớn nhất Việt Nam"
+    },
+    {
+     "ref": "cafef:94b714d5fc",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài"
+    },
+    {
+     "ref": "cafef:08bdf7c5ee",
+     "title": "PNJ: Cổ phiếu PNJ bất ngờ giảm sàn giữa phiên bán tháo toàn thị trường"
+    },
+    {
+     "ref": "cafef:f5956aa362",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:72ff9e7ad7",
+     "title": "FPT: Khối ngoại mua ròng FPT tuần thứ tư liên tiếp, Mirae Asset dự báo lợi nhuận 2027 tăng 14,4%"
+    },
+    {
+     "ref": "vietstock:45aab27b69",
+     "title": "FPT: Hợp tác Pasqal triển khai máy tính lượng tử 140 qubit tại Việt Nam"
+    },
+    {
+     "ref": "vietstock:87a4843ae6",
+     "title": "Aqua One do Shark Liên làm Chủ tịch báo lỗ 31 tỷ đồng nửa đầu năm 2026"
+    },
+    {
+     "ref": "vietstock:4520e50afd",
+     "title": "Phê duyệt Chiến lược dự trữ năng lượng quốc gia đến năm 2030, tầm nhìn đến năm 2045"
+    },
+    {
+     "ref": "vietstock:d9135c9a10",
+     "title": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản"
+    },
+    {
+     "ref": "vietstock:5f3ef48c22",
+     "title": "Khu kinh tế đặc biệt: Quy hoạch phải đi trước một bước để tạo lợi thế cạnh tranh"
+    },
+    {
+     "ref": "vietstock:7ead53d389",
+     "title": "HDX: Chứng khoán HD lên sàn HOSE, chốt giá 38.900 đồng/cp trong ngày đầu giao dịch"
+    },
+    {
+     "ref": "vietstock:b17a1b4767",
+     "title": "VLB: Có lịch nộp gần 516 tỷ đồng tiền cấp quyền khai thác đá đến năm 2041"
+    },
+    {
+     "ref": "vietstock:a0ddccbca2",
+     "title": "Góc nhìn 22/12: Ưu tiên quản trị rủi ro"
+    },
+    {
+     "ref": "vietstock:80f8ed22c5",
+     "title": "HPI: Lãnh đạo mua bán cổ phiếu - Tuấn Lộc rút khỏi HPI sau 10 năm, bốn lãnh đạo VTZ nâng sở hữu lên gần 62% vốn"
+    },
+    {
+     "ref": "vietstock:24067e3909",
+     "title": "Vietstock Daily 22/12/2026: Rủi ro tăng cao?"
+    },
+    {
+     "ref": "vietstock:9e5de131e4",
+     "title": "Vừa huy động 540 tỷ đồng trái phiếu, Phú Thịnh Land không còn là công ty liên kết của Sunshine"
+    },
+    {
+     "ref": "vietstock:fb9d0355aa",
+     "title": "STH: Thái Hưng sắp rút hết vốn khỏi STH sau 16 năm gắn bó"
+    },
+    {
+     "ref": "vietstock:5a805319ed",
+     "title": "Dự án gần 27.000 tỷ tại Lăng Cô được chấp thuận chủ trương cho doanh nghiệp liên quan Sunshine"
+    },
+    {
+     "ref": "vietstock:e00da45d8a",
+     "title": "ELC: Tổ chức liên quan Chủ tịch Elcom hoàn tất thoái cổ phiếu khi giá đang quanh mệnh"
+    },
+    {
+     "ref": "vietstock:f4091717b5",
+     "title": "BAB: Giữa làn sóng bán ra của lãnh đạo và người nhà, cổ phiếu BAB vẫn tăng trần"
+    },
+    {
+     "ref": "vietstock:7717a0043e",
+     "title": "CTR: Viettel Construction làm nhà ở xã hội đầu tiên tại Phú Thọ, nghiên cứu 11 dự án khác vốn hơn 10 ngàn tỷ"
+    },
+    {
+     "ref": "vietstock:6d4ac56fee",
+     "title": "Xuất khẩu nông sản cao kỷ lục, vì sao lợi nhuận của người dân bị bào mòn?"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:e5eebf537d",
+     "title": "Công ty chứng khoán nhận định gì về đáy 1600 điểm?"
+    },
+    {
+     "ref": "vneconomy:97127208a7",
+     "title": "Ông Petri Deryng vừa viết thư xin lỗi nhà đầu tư khi quỹ Pyn Elite lỗ nặng 16% trong năm"
+    },
+    {
+     "ref": "vneconomy:b00391d854",
+     "title": "\"Việt Nam là một trong những nền kinh tế tiếp tục được lợi từ siêu chu kỳ đầu tư AI của thế giới\""
+    },
+    {
+     "ref": "vneconomy:d6024fdead",
+     "title": "Chủ tịch VSDC: Cần chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng"
+    },
+    {
+     "ref": "vneconomy:baf17f97c8",
+     "title": "Dòng vốn ETF toàn cầu bùng nổ, Việt Nam ngược chiều bị rút hơn 7.000 tỷ từ đầu năm"
+    },
+    {
+     "ref": "vneconomy:0e09aca136",
+     "title": "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?"
+    },
+    {
+     "ref": "vneconomy:369914f85e",
+     "title": "Chủ tịch Fiingroup: Doanh nghiệp Việt Nam phải vay ngoại tệ lãi suất đắt gấp đôi Indonesia"
+    },
+    {
+     "ref": "vneconomy:f20ff4cffb",
+     "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:1b397fcbc6",
+     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn"
+    },
+    {
+     "ref": "markettimes:a3045e0e5f",
+     "title": "Lãi suất liên ngân hàng phân hóa, NHNN hút ròng hơn 15.000 tỷ đồng trong tuần 14/12 - 18/12"
+    },
+    {
+     "ref": "markettimes:5d4cce8de6",
+     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán"
+    },
+    {
+     "ref": "markettimes:702c861f3b",
+     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:9c9ce04f91",
+     "title": "Dòng tiền, vốn vay, biên lợi nhuận: Bộ ba quyết định việc mở rộng sản xuất"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:e1f3df1b5e",
+     "title": "[Interactive] Cập nhật tiến độ giải ngân vốn đầu tư công của 34 tỉnh, thành và 20 bộ, ngành"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:12117f53df",
+     "title": "Thị trường bảo hiểm tiếp tục tăng, vốn đầu tư trở lại nền kinh tế vượt 1 triệu tỷ"
+    },
+    {
+     "ref": "ti-n-phong:e4ee5f19a9",
+     "title": "Việt Nam năm 2027: Những thách thức mới cần đặc biệt quan tâm"
+    },
+    {
+     "ref": "ti-n-phong:188a7c8d93",
+     "title": "Vì sao ngân hàng rốt ráo phát hành trái phiếu?"
+    },
+    {
+     "ref": "ti-n-phong:f98abca5d8",
+     "title": "Thủ tướng nói về đàm phán thương mại Việt - Mỹ: Có những cuộc gọi lúc nửa đêm"
+    },
+    {
+     "ref": "ti-n-phong:7e52fc6ed8",
+     "title": "BSR: Sáng kiến làm lợi 13,4 triệu USD của BSR giành giải Nhì cuộc thi ngành Công Thương"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:b961779b20",
+     "title": "Sáng 21/12: Tỷ giá trung tâm giảm 5 đồng - Thời Báo Ngân Hàng"
+    },
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:7727bf55ba",
+     "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động - Thời Báo Ngân Hàng"
+    }
+   ],
+   "source": "Thời báo Ngân hàng"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:2c8126d929",
+     "title": "VIC: Vingroup đề xuất phương án mới triển khai Trục không gian Quốc lộ 1A"
+    },
+    {
+     "ref": "bnews:3e435bc9ca",
+     "title": "Quy định mới về sáp nhập, hợp nhất tổ chức tài chính vi mô"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:a618a26d02",
+     "title": "DCL: Báo cáo kết quả giao dịch cổ phiếu của người có liên quan đến Người nội bộ Nguyễn Thành Bích Đào"
+    },
+    {
+     "ref": "hose:1137409cc8",
+     "title": "SHB: Quyết định về việc thay đổi đăng ký niêm yết"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:2b5902a279",
+   "title": "Hàn Quốc tìm đến CEO đứng sau cú tăng 1.800% để chấn chỉnh thị trường chứng khoán",
+   "translated": true,
+   "original_title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market"
+  },
+  {
+   "ref": "bloomberg:1591ea9c02",
+   "title": "Nỗi lo dư thừa LNG trở lại giữa làn sóng đầu tư 300 tỷ USD",
+   "translated": true,
+   "original_title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge"
+  },
+  {
+   "ref": "bloomberg:f07fae0f7e",
+   "title": "Cổ phiếu công nghệ châu Á có thể giảm khi đà tăng của AI chững lại",
+   "translated": true,
+   "original_title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "tg-marketfeed:1100778",
+   "title": "CEO Hugging Face phản đối lời kêu gọi Bộ Tư pháp Mỹ điều tra thương vụ 13 tỷ USD với Nvidia",
+   "translated": true,
+   "original_title": "HUGGING FACE CEO CLEMENT DELANGUE CRITICIZED CALLS FOR DOJ SCRUTINY OF ITS PROPOSED $13 BILLION NVIDIA DEAL, WARNING THAT PROLONGED REGULATORY REVIEW COULD HURT THE COMPANY’S COMPETITIVENESS AND THE OPEN-SOURCE AI ECOSYSTEM. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100777",
+   "title": "Vệ binh Cách mạng Iran: Iran tấn công căn cứ ở Kuwait và trận địa tên lửa Patriot của Mỹ sau vụ Mỹ xâm phạm không phận Iran",
+   "translated": true,
+   "original_title": "IRAN'S REVOLUTIONARY GUARDS SAY IRAN TARGETED KUWAIT BASE AND US PATRIOT MISSILE POSITIONS AFTER US VIOLATION OF IRANIAN AIR SPACE -IRANIAN MEDIA ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100775",
+   "title": "Kim Jong Un: Triều Tiên quyết thêm biện pháp tăng cường năng lực hạt nhân",
+   "translated": true,
+   "original_title": "NORTH KOREA'S KIM JONG UN SAYS THE PARTY HAS DECIDED ON ADDITIONAL MEASURES TO STRENGTHEN THE COUNTRY'S NUCLEAR POSTURE; DECLARES NUCLEAR RESPONSE READINESS 'VERY SATISFACTORY', KCNA REPORTS. KIM SAYS THERE WILL BE NO CHANGE IN THE MILITARY AND FOREIGN POLICY OUTLINED AT THE PARTY CONGRESS, KCNA REPORTS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100774",
+   "title": "Ông Trump áp thuế 100% lên than antraxit nhập khẩu, có hiệu lực từ 11/1/2027",
+   "translated": true,
+   "original_title": "TRUMP IMPOSES 100% TARIFF ON U.S. ANTHRACITE COAL IMPORTS PRESIDENT TRUMP HAS SIGNED A PROCLAMATION IMPOSING A 100% TARIFF ON ANTHRACITE COAL IMPORTS, CITING NATIONAL SECURITY CONCERNS OVER DOMESTIC STEEL PRODUCTION, REUTERS REPORTS. THE TARIFF TAKES EFFECT JANUARY 11, 2027, AND COMES ON TOP OF EXISTING DUTIES. KEY EXEMPTIONS: IMPORTS FROM THE EU, JAPAN, SOUTH KOREA, TAIWAN, SWITZERLAND AND LIECHT",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100771",
+   "title": "Quốc hội Mỹ thông qua luật siết xuất khẩu chip AI nhằm vào Trung Quốc, tác động NVDA, ASML",
+   "translated": true,
+   "original_title": "$NVDA $ASML - U.S. CONGRESS PASSES SWEEPING AI CHIP EXPORT RESTRICTIONS TARGETING CHINA THE U.S. HOUSE HAS APPROVED NEW SEMICONDUCTOR EXPORT-CONTROL LEGISLATION, FOLLOWING SUNDAY’S SENATE PASSAGE, REUTERS REPORTS. THE BILL WOULD GIVE CONGRESS GREATER AUTHORITY OVER ADVANCED AI CHIP EXPORTS, REQUIRE STRICTER CHIP TRACKING TO PREVENT SMUGGLING AND PRESSURE U.S. ALLIES TO RESTRICT SALES OF SEMICONDUC",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100764",
+   "title": "Thị trường chờ báo cáo lạm phát PCE để dò đường lãi suất của Fed",
+   "translated": true,
+   "original_title": "MARKETS AWAIT THE US PCE INFLATION REPORT FOR CLUES ON THE FED'S RATE-HIKING PATH, WITH INVESTORS ASSESSING WHETHER AI-RELATED INVESTMENT CAN GENERATE SUFFICIENT RETURNS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100763",
+   "title": "Dầu giữ đà tăng, WTI lên 81,75 USD/thùng; vàng giảm 1,1% còn 3.618 USD/ounce",
+   "translated": true,
+   "original_title": "OIL HOLDS ITS RECENT GAINS, WITH WTI RISING 1.3% TO $81.75 A BARREL; SPOT GOLD FALLS 1.1% TO $3,618 AN OUNCE AS INVESTOR RISK APPETITE IMPROVES. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100753",
+   "title": "Fed giữ nguyên yêu cầu vốn bổ sung với các ngân hàng lớn đến hết năm 2027",
+   "translated": true,
+   "original_title": "FED TO MAINTAIN LARGE BANKS’ ADDITIONAL CAPITAL REQUIREMENTS AT 2026 LEVELS THROUGH 2027 ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100749",
+   "title": "Chính phủ Mỹ còn 448,5 tỷ USD hạn mức vay trước khi chạm trần nợ 41,1 nghìn tỷ USD",
+   "translated": true,
+   "original_title": "US GOVERNMENT HAS $448.5 BILLION IN REMAINING BORROWING CAPACITY BEFORE REACHING ITS $41.1 TRILLION DEBT LIMIT AS OF DECEMBER 18, TREASURY SAYS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1100746",
+   "title": "Michael Burry tuyên bố đã bán hết quyền chọn mua Nvidia, không còn nắm vị thế",
+   "translated": true,
+   "original_title": "MICHAEL BURRY SAYS HE HAS SOLD HIS NVIDIA CALL OPTIONS AND CURRENTLY HOLDS NO POSITION IN THE STOCK. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110965",
+   "title": "Barclays nghi ngờ kịch bản dư thừa dầu năm 2027, thấy rủi ro tăng với dự báo Brent 88 USD",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Barclays nghi ngờ kịch bản dư thừa dầu năm 2027, thấy rủi ro tăng với dự báo Brent 88 USD Chi tiết xem tại: https://dubaotiente.net/tieu-diem/barclays-nghi-ngo-kich-ban-du-thua-dau-nam-2027-thay-rui-ro-tang-voi-du-bao-brent-88-usd-115591.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110964",
+   "title": "ING dự báo giá vàng đạt trung bình 4.500 USD vào cuối năm 2027 khi đặt cược Fed đảo chiều",
+   "translated": false,
+   "original_title": "(Tiêu điểm) ING dự báo giá vàng đạt trung bình 4,500 USD vào cuối năm 2027 khi đặt cược Fed đảo chiều Chi tiết xem tại: https://dubaotiente.net/tieu-diem/ing-du-bao-gia-vang-dat-trung-binh-4500-usd-vao-cuoi-nam-2027-115590.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110963",
+   "title": "Goldman Sachs Asset Management: Fed còn dư địa tăng lãi suất hai lần trong năm 2027",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Goldman Sachs Asset Management: Fed còn dư địa tăng lãi suất hai lần trong năm 2027 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/goldman-sachs-asset-management-fed-con-du-dia-tang-lai-suat-hai-lan-trong-nam-2027-115589.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110961",
+   "title": "Tổng kết phiên Mỹ 21/12: Chứng khoán tăng, cổ phiếu chip gặp khó",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Tổng kết phiên Mỹ 21/12: Chứng khoán tăng, cổ phiếu chip gặp khó Chi tiết xem tại: https://dubaotiente.net/tieu-diem/tong-ket-phien-my-21-12-chung-khoan-tang-co-phieu-chip-gap-kho-115587.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:110958",
+   "title": "Lịch kinh tế châu Á thứ Ba 22/12/2026: Tâm điểm là RBA",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Lịch kinh tế châu Á thứ Ba 22/12/2026: Tâm điểm là RBA Chi tiết xem tại: https://dubaotiente.net/tieu-diem/lich-kinh-te-chau-a-thu-ba-22-12-2026-tam-diem-la-rba-115584.html",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:420727",
+   "title": "JPMorgan: Tài trợ chip AI sẽ là thách thức cốt lõi của thị trường tín dụng năm 2027",
+   "translated": false,
+   "original_title": "▫️ JPMorgan: Tài trợ chip AI sẽ là thách thức cốt lõi của thị trường tín dụng năm 2027 JPMorgan nhận định việc tìm kiếm các phương thức tài trợ mới để đáp ứng nhu cầu chi tiêu vốn khổng lồ cho chip AI rất có thể sẽ trở thành thách thức lớn nhất đối với thị trường tín dụng đầu tư trong năm tới. Ngân hàng này dự báo khối lượng phát hành trái phiếu đầu tư liên quan đến AI sẽ tăng từ gần 300 tỷ USD nă",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:d3bb7d4e88",
+   "title": "Các kịch bản thuế quan tác động đến thị trường chứng khoán ra sao?",
+   "translated": false,
+   "original_title": "Các kịch bản thuế quan tác động đến thị trường chứng khoán ra sao?",
+   "link": "https://bbw.vn/cac-kich-ban-thue-quan-tac-dong-den-thi-truong-chung-khoan-ra-sao-62420.html"
+  }
+ ],
+ "content_sha": "897b259fe77c7378f36c72cd8feb07ad95f753162ba8a12f00b6b36d8926e592"
+}
