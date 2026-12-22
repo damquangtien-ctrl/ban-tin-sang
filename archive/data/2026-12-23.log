@@ -1,0 +1,36 @@
+
+########## CHAY LUC 2026-12-23 06:47:15 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-23, ban daily)
+   the gioi 18 tin · Viet Nam 64 tin / 9 bao · phap ly 9 tin · chot quyen 0 ma
+   CANH BAO [C9] world[17]: tin lấy từ nguồn trong nước 'Vietstock'
+   THAT BAI: 1 loi
+      [C4] world[17]: URL không hợp lệ 'http://vietstock.vn/2026/12/van-phong-ngan-sach-quoc-hoi-my-' (nguồn web phải https)
+DUNG: kiem dinh that bai (exit 20)
+
+########## CHAY LUC 2026-12-23 06:47:52 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-23, ban daily)
+   the gioi 17 tin · Viet Nam 65 tin / 9 bao · phap ly 9 tin · chot quyen 0 ma
+   DAT: khong loi, 0 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-23 · the gioi 17 · Viet Nam 65 · phap ly 9
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-23.html
+
+=== 3/5 XUAT BAN ===
+Trang da phuc vu dung noi dung moi (lan kiem 4/6)
+Da xuat ban 2026-12-23: commit 712adc3f9b5e · sha noi dung e44e376b8d908d1e
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 23/12 | content_sha 4eadf1c416f6 | commit 712adc3f9b5e
+   telegram user/928f6fc4179d OK message_id=353
+   zalo     user/593dd2adbb87 OK message_id=887c9e37769b47c21e8d
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-23.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-23 06:48:43 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===

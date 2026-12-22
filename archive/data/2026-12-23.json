@@ -588,5 +588,44 @@
    "link": "https://bbw.vn/httpswwwyoutubecomwatchvgcznvyaiqqm-62447.html"
   }
  ],
- "content_sha": "4eadf1c416f6268b753dc47d4912dae34753dd3f3c2346d0149fcaa186746c6d"
+ "content_sha": "4eadf1c416f6268b753dc47d4912dae34753dd3f3c2346d0149fcaa186746c6d",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "712adc3f9b5e65ed642b20fea02043bc9002d8f0",
+   "published_at": "2026-12-23T06:48:41+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "353",
+   "sent_at": "2026-12-23T06:48:42+07:00",
+   "content_sha": "4eadf1c416f6268b753dc47d4912dae34753dd3f3c2346d0149fcaa186746c6d",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "353",
+     "sent_at": "2026-12-23T06:48:42+07:00",
+     "content_sha": "4eadf1c416f6268b753dc47d4912dae34753dd3f3c2346d0149fcaa186746c6d"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "887c9e37769b47c21e8d",
+   "sent_at": "2026-12-23T06:48:43+07:00",
+   "content_sha": "4eadf1c416f6268b753dc47d4912dae34753dd3f3c2346d0149fcaa186746c6d",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "887c9e37769b47c21e8d",
+     "sent_at": "2026-12-23T06:48:43+07:00",
+     "content_sha": "4eadf1c416f6268b753dc47d4912dae34753dd3f3c2346d0149fcaa186746c6d"
+    }
+   ]
+  }
+ }
 }
