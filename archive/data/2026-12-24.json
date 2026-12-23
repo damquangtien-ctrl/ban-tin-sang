@@ -1,0 +1,580 @@
+{
+ "date": "2026-12-24",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Vietstock",
+   "text": "VN-Index giảm 14 điểm về 1.605,59 điểm phiên 23/12, thanh khoản HOSE sụt mạnh, khối ngoại bán ròng gần 230 tỷ đồng"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Mỹ - Trung chính thức gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng đến 10/7/2027"
+  },
+  {
+   "source": "VN Wall Street",
+   "text": "Chứng khoán Mỹ lập kỷ lục mới: Dow Jones, S&P 500, Nasdaq đồng loạt tăng điểm phiên 23/12"
+  },
+  {
+   "source": "Tiền Phong",
+   "text": "Giá vàng SJC trong nước tiếp tục neo ở vùng đỉnh lịch sử 157-159 triệu đồng/lượng"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Sam Altman kêu gọi Mỹ lập cơ quan liên bang quản lý AI, cảnh báo AI đã vượt trí tuệ con người ở một số lĩnh vực"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:8a1de0698e",
+     "title": "Thanh tra Chính phủ phát hiện sai phạm trong quản lý đất, thoái vốn tại LILAMA"
+    },
+    {
+     "ref": "cafef:f1e76e6dda",
+     "title": "Trưởng đoàn tiết lộ hậu trường cuộc thanh tra 260 doanh nghiệp xăng dầu"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:db913665a1",
+     "title": "ANT: Rau quả Thực phẩm An Giang bị xử phạt khi không báo cáo thay đổi mục đích sử dụng vốn huy động"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:74042ddd0f",
+     "title": "Toàn cảnh phiên tòa xét xử cựu lãnh đạo tỉnh Lào Cai, Tổng công ty Thép Việt Nam"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:8935c1d010",
+     "title": "Cựu Bí thư, cựu Chủ tịch tỉnh Thanh Hóa nộp 3 tỷ đồng khắc phục vụ \"Bầu Đoan\""
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:54b5a38643",
+     "title": "Bốn giám đốc bị khởi tố vì đổ \"bậy\" 4.600 tấn chất thải ra môi trường"
+    },
+    {
+     "ref": "vnexpress:f30c4381e3",
+     "title": "Nhận hối lộ hơn 70 tỷ đồng, tổng giám đốc trả lại 1,5 tỷ khi bên đưa thua lỗ"
+    },
+    {
+     "ref": "vnexpress:8a7411b6f1",
+     "title": "Lý do cơ quan điều tra giữ nguyên đề nghị truy tố \"Bầu Đoan\""
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:7456efa7ee",
+     "title": "DPM: Thanh tra phát hiện sai phạm tại Tổng công ty Phân bón và Hóa chất Dầu khí"
+    },
+    {
+     "ref": "google-news-ph-p-l:d9f28dd36a",
+     "title": "Thi hành lệnh bắt tạm giam giám đốc công ty bất động sản Trần Tấn Đạt"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-14,00 (-0,86%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.605,59 điểm"
+   },
+   {
+    "change": "+1,48 (+0,61%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "245,72 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~342 triệu CP, ~6.700 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Bán ròng ~229,64 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "157,0 - 159,0 triệu đồng/lượng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (Vietcombank)",
+    "value": "Mua CK 25.870 · Bán 26.250"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ khởi sắc phiên 23/12 nhờ Mỹ - Trung gia hạn đình chiến thương mại 6 tháng, với Dow Jones, S&P 500 và Nasdaq đồng loạt tăng điểm; dầu WTI và Brent giảm mạnh trong khi vàng thế giới tăng gần 1%. Trong nước, VN-Index đóng cửa phiên 23/12 giảm 14 điểm (-0,86%) về 1.605,59 điểm, thanh khoản HOSE sụt giảm còn khoảng 6.700 tỷ đồng, khối ngoại tiếp tục bán ròng gần 230 tỷ đồng. Trong khi đó, HNX-Index ngược dòng tăng nhẹ 0,61%. Giá vàng SJC trong nước vẫn neo quanh vùng đỉnh lịch sử 157-159 triệu đồng/lượng.",
+  "tiles": [
+   {
+    "change_pct": 0.4,
+    "label": "S&P 500",
+    "value": "7.378,4"
+   },
+   {
+    "change_pct": 0.62,
+    "label": "Dow Jones",
+    "value": "50.106,5"
+   },
+   {
+    "change_pct": 0.05,
+    "label": "Nasdaq",
+    "value": "25.029,0"
+   },
+   {
+    "change_pct": -3.72,
+    "label": "Dầu WTI",
+    "value": "81,2 USD"
+   },
+   {
+    "change_pct": -5.93,
+    "label": "Dầu Brent",
+    "value": "88,3 USD"
+   },
+   {
+    "change_pct": 0.95,
+    "label": "Vàng thế giới",
+    "value": "3.642 USD"
+   },
+   {
+    "change_pct": -1.91,
+    "label": "Bitcoin",
+    "value": "47.066 USD"
+   },
+   {
+    "change_pct": 0.18,
+    "label": "DXY",
+    "value": "106,35"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:adea68f7e2",
+     "title": "PDR: Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng \"bắt đáy\" 20 triệu cổ phiếu Phát Đạt"
+    },
+    {
+     "ref": "cafef:455cc361f0",
+     "title": "DXS: Dat Xanh Services muốn \"rót\" thêm 276 tỷ đồng cho một công ty con"
+    },
+    {
+     "ref": "cafef:11be4c87e7",
+     "title": "PNJ: Lại gặp biến phút chót"
+    },
+    {
+     "ref": "cafef:cc9553535c",
+     "title": "Hôm nay, 299 cổ phiếu sàn HNX sẽ chuyển sang HoSE"
+    },
+    {
+     "ref": "cafef:97fad9e554",
+     "title": "Tuyển 40.000 lao động trong một năm, nhưng 39.000 người nghỉ việc: Canon Việt Nam đề xuất nới trần làm thêm giờ"
+    },
+    {
+     "ref": "cafef:87cbcfd7dc",
+     "title": "Bamboo Airways chấp nhận nhường 90% lợi nhuận cho nhà đầu tư nào sẵn sàng \"giải cứu\""
+    },
+    {
+     "ref": "cafef:9ff8a99d2c",
+     "title": "CEO Sơn Kim Capital: Nhà đầu tư bất động sản hiện muốn rút ngắn thời gian cấp vốn từ 7-20 năm xuống còn 3-5 năm"
+    },
+    {
+     "ref": "cafef:8e0bb66129",
+     "title": "MWG: Bán lẻ cuối năm tăng tốc, DGW sớm hoàn thành kế hoạch, FRT lãi tăng gấp đôi"
+    },
+    {
+     "ref": "cafef:db5c68e336",
+     "title": "DXG: Nhà sáng lập Lương Trí Thìn muốn chi hơn 190 tỷ đồng mua thêm cổ phiếu"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:a416a61c31",
+     "title": "TVN: VNSteel sắp chi 339 tỷ tạm ứng cổ tức năm 2026, SCIC \"bỏ túi\" hơn 318 tỷ"
+    },
+    {
+     "ref": "vietstock:1f468bfd67",
+     "title": "Bộ Tài chính: 100% doanh nghiệp xuất khẩu thuộc diện hoàn thuế VAT"
+    },
+    {
+     "ref": "vietstock:764a544362",
+     "title": "Điện sản xuất và nhập khẩu năm 2026 ước tăng 10,4%, tháo gỡ điểm nghẽn để tạo nền tảng cho tăng trưởng hai con số"
+    },
+    {
+     "ref": "vietstock:70133dc7ec",
+     "title": "VGT: Vinatex ước lãi kỷ lục khi ngành sợi phục hồi"
+    },
+    {
+     "ref": "vietstock:c5b6f7c218",
+     "title": "SMC: Lãnh đạo gom thêm cổ phiếu, cổ đông Nhật Bản giảm sở hữu"
+    },
+    {
+     "ref": "vietstock:ad7c0a146a",
+     "title": "Ví Ngân Lượng của Shark Bình thông báo dừng hoạt động từ 10/02/2027"
+    },
+    {
+     "ref": "vietstock:9c0a78a76e",
+     "title": "VSC: Công ty con của Viconship dành 50 tỷ để mua trái phiếu Vinhomes qua Chứng khoán LPS"
+    },
+    {
+     "ref": "vietstock:6f7e8e6ffe",
+     "title": "VSC: Viconship sắp phát hành gần 206 triệu cp, huy động gần 1,9 ngàn tỷ trả nợ và đóng tàu"
+    },
+    {
+     "ref": "vietstock:8c964b5916",
+     "title": "SGR: Hai Phó Tổng Giám đốc Saigonres cùng xin từ nhiệm"
+    },
+    {
+     "ref": "vietstock:844a355229",
+     "title": "Áp thuế với tôm: Vì sao mỗi nơi một kiểu?"
+    },
+    {
+     "ref": "vietstock:313cf50769",
+     "title": "ABB: Tổng Giám đốc Lê Mạnh Hùng đăng ký thực hiện quyền mua hơn 1,21 triệu cp"
+    },
+    {
+     "ref": "vietstock:8a15eb62e3",
+     "title": "Giải ngân hơn 23.000 tỷ đồng từ chương trình cho vay nhà ở xã hội"
+    },
+    {
+     "ref": "vietstock:397844d0c5",
+     "title": "BCE hạ 55% mục tiêu lãi và giảm cổ tức dự kiến năm 2026"
+    },
+    {
+     "ref": "vietstock:7faa1bdd54",
+     "title": "Vietstock Daily 24/12/2026: Thị trường ảm đạm"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:21ef55fa6f",
+     "title": "Việt Nam bước vào chu kỳ chuyển động mới của dòng vốn"
+    },
+    {
+     "ref": "vneconomy:1a29dffd34",
+     "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:71c1b44b60",
+     "title": "Thanh toán không tiền mặt tăng hơn 33%, QR xuyên biên giới mở rộng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:eb191e919f",
+     "title": "Nhà quản lý PYN Elite vay tiền đầu tư vào chính quỹ mình: Khi kỳ vọng đúng nhưng lợi nhuận chưa đến"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:56ea59a635",
+     "title": "HDX: Chứng khoán HD được chấp thuận niêm yết gần 1,22 tỷ cổ phiếu trên sàn HOSE"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:c643306123",
+     "title": "Chuyên gia VPS: Sóng 2026 tập trung, cơ hội 2027 còn chờ dòng tiền"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:300ea2778d",
+     "title": "Doanh nghiệp được gỡ vướng về cấp C/O cho hàng xuất khẩu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:6f0092d9fd",
+     "title": "Lượng gạo hàng hóa phục vụ xuất khẩu 2027 dự kiến gần 8,3 triệu tấn"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:57330ea59e",
+     "title": "Đua tăng vốn trước thềm 2027: Ngân hàng \"dày\" bộ đệm đón làn sóng hạ tầng tỷ USD"
+    },
+    {
+     "ref": "markettimes:641b5d77b6",
+     "title": "Đại Quang Minh hút 2.000 tỷ đồng trái phiếu với lãi suất cố định 11%/năm giữa lúc nợ phải trả \"phình to\" vượt 51.500 tỷ"
+    },
+    {
+     "ref": "markettimes:094d56ddc8",
+     "title": "Tăng trưởng tín dụng 2026 đạt 15,62%, NHNN định hướng giảm lãi suất và kiểm soát lạm phát năm 2027"
+    },
+    {
+     "ref": "markettimes:a642dd80a2",
+     "title": "NAB: Nam A Bank mở rộng hợp tác hệ sinh thái với UBOT, thu hút hơn 10 định chế tài chính quốc tế cho khoản vay hợp vốn 100 triệu USD"
+    },
+    {
+     "ref": "markettimes:a8f57b1841",
+     "title": "HPG: Hòa Phát sắp khởi công 2 tòa tháp cao 28 tầng tại Hà Nội, tổng vốn đầu tư 4.000 tỷ"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:0643e1a64b",
+     "title": "Bức tranh tuyển dụng năm 2026: Xây dựng, sản xuất tăng vọt, nhu cầu ngành IT giảm 34%"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:d03c6b9f2f",
+     "title": "Người mua vàng \"bốc hơi\" hơn 60 triệu đồng/lượng ra sao?"
+    },
+    {
+     "ref": "ti-n-phong:9870e59b8f",
+     "title": "Tiền vào chứng khoán \"chạm đáy\""
+    },
+    {
+     "ref": "ti-n-phong:92f1867e81",
+     "title": "Vì sao mua bán vàng từ 5 triệu đồng không được dùng tiền mặt?"
+    },
+    {
+     "ref": "ti-n-phong:11f1ecb162",
+     "title": "Vàng miếng ngừng giảm, vàng nhẫn mỗi nơi một giá"
+    },
+    {
+     "ref": "ti-n-phong:45aa9ec305",
+     "title": "Xuất nhập khẩu lần đầu vượt mốc 1.000 tỷ USD: Sức bật hàng Việt"
+    },
+    {
+     "ref": "ti-n-phong:6556a1bb74",
+     "title": "Ngân hàng phải giảm lãi vay thực chất"
+    },
+    {
+     "ref": "ti-n-phong:e46b3b699d",
+     "title": "FPT: Hợp tác cùng ExperienceFlow thúc đẩy chuyển đổi AI cho doanh nghiệp toàn cầu"
+    },
+    {
+     "ref": "ti-n-phong:b15fdd94d5",
+     "title": "Đề xuất thu hẹp diện bị hoãn xuất cảnh, Bộ Tài chính nói gì?"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:2fdf0f51f1",
+     "title": "Chính sách tiền tệ sẽ điều hành thế nào trước những thách thức của năm 2027?"
+    }
+   ],
+   "source": "Thời báo Ngân hàng"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:2d87fbe610",
+     "title": "BSR: Quyết định về việc giao dịch với người có liên quan PVOIL"
+    },
+    {
+     "ref": "hose:71352e5f0d",
+     "title": "SBA: Nghị quyết HĐQT về việc thông qua KQSX quý III và kế hoạch quý IV.2026"
+    },
+    {
+     "ref": "hose:06ac523a8e",
+     "title": "DAH: Báo cáo về ngày không còn là cổ đông lớn Trần Minh Tuấn"
+    },
+    {
+     "ref": "hose:074c5b1e5f",
+     "title": "NLG: Thông báo giao dịch cổ phiếu của Người nội bộ Nguyễn Xuân Quang, Châu Ngọc Ánh Nguyệt"
+    },
+    {
+     "ref": "hose:7b8a140ea2",
+     "title": "SRC: Giải trình nguyên nhân cổ phiếu giảm sàn 05 phiên liên tiếp"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:3fa41258d9",
+   "title": "Chứng khoán châu Á dự báo tăng điểm nhờ thỏa thuận đình chiến thương mại và đà hồi phục công nghệ",
+   "translated": true,
+   "original_title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:c314f392a0",
+   "title": "Toàn cảnh thị trường dầu mỏ thế giới ngày 24/12",
+   "translated": true,
+   "original_title": "Latest Oil Market News and Analysis for Dec. 24",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24"
+  },
+  {
+   "ref": "bloomberg:74faf0fcba",
+   "title": "Morgan Stanley dự báo chứng khoán Mỹ sẽ tăng mạnh đến hết năm 2027",
+   "translated": true,
+   "original_title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video"
+  },
+  {
+   "ref": "tg-marketfeed:1101515",
+   "title": "Bộ trưởng Tài chính Mỹ Bessent: Mỹ - Trung gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng đến 10/7/2027",
+   "translated": true,
+   "original_title": "US TSY SEC BESSENT: US AND CHINA AGREE SIX-MONTH EXTENSION OF BUSAN AGREEMENT TO JULY 10, 2027 - WILL CONTINUE TALKS TO BRING PRODUCTION BACK TO US WHILE SAFEGUARDING NATIONAL SECURITY ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421087",
+   "title": "Chốt phiên 23/12 (giờ Mỹ): Dow Jones tăng 0,65% lên 50.106,04 điểm, S&P 500 tăng 0,82% lên 7.378,43 điểm, Nasdaq tăng 1,14% lên 25.028,96 điểm",
+   "translated": false,
+   "original_title": "▫️ Chốt phiên ngày 23/12 (giờ Mỹ), chỉ số Dow Jones tăng 324,81 điểm, tương đương 0,65%, lên 50.106,04 điểm. Chỉ số S&P 500 tăng 60,36 điểm, tương đương 0,82%, lên 7.378,43 điểm. Chỉ số Nasdaq Composite tăng 282,98 điểm, tương đương 1,14%, lên 25.028,96 điểm.",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111059",
+   "title": "Fed được dự báo tăng lãi suất trong tháng 1, các ngân hàng lớn lệch nhau 125 điểm cơ bản về dự báo lãi suất cuối năm 2027",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Fed được dự báo tăng lãi suất trong tháng 1, nhưng các ngân hàng lớn lệch nhau 125 điểm cơ bản về lãi suất cuối 2027 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/fed-duoc-du-bao-tang-lai-suat-trong-thang-1-cac-ngan-hang-lon-lech-nhau-125-diem-co-ban-ve-lai-suat-cuoi-2027-115677.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111061",
+   "title": "Lạm phát lõi của Mỹ đã đạt đỉnh? Mức tăng tháng 11 chỉ 0,2%, suýt được làm tròn thành 0,3%",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Lạm phát lõi của Mỹ đã đạt đỉnh? Mức tăng 0.2% trong tháng 11 suýt được làm tròn thành 0.3% Chi tiết xem tại: https://dubaotiente.net/tieu-diem/lam-phat-loi-cua-my-da-dat-dinh-muc-tang-02-trong-thang-11-suyt-duoc-lam-tron-thanh-03-115679.html",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111062",
+   "title": "Vàng phục hồi sau nhịp giảm vì lạm phát Mỹ, các ngân hàng lớn dự báo giá vàng 4.500-5.000 USD vào cuối năm 2027",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Vàng phục hồi sau nhịp giảm vì lạm phát Mỹ, các ngân hàng lớn dự báo 4,500 - 5,000 USD vào cuối 2027 Chi tiết xem tại: https://dubaotiente.net/tieu-diem/vang-phuc-hoi-sau-nhip-giam-vi-lam-phat-my-cac-ngan-hang-lon-du-bao-4500-5000-usd-vao-cuoi-2027-115680.html",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421085",
+   "title": "Cổ phiếu nhóm đất hiếm tại Mỹ giảm mạnh: US Antimony thu hẹp đà tăng còn 3%, MP Materials quay đầu giảm giá",
+   "translated": false,
+   "original_title": "Cổ phiếu nhóm khái niệm đất hiếm tại Mỹ giảm mạnh. Công ty Đất hiếm Mỹ (USAR.O) thu hẹp mức tăng xuống còn 3%, trong khi MP Materials (MP.N) chuyển sang giảm giá.",
+   "link": null
+  },
+  {
+   "ref": "vneconomy:3f3bf11a03",
+   "title": "Iran mở rộng tấn công tàu chở dầu, rủi ro gián đoạn nguồn cung dầu gia tăng",
+   "translated": false,
+   "original_title": "Iran mở rộng tấn công tàu chở dầu, rủi ro gián đoạn nguồn cung đang gia tăng",
+   "link": "https://vneconomy.vn/iran-mo-rong-tan-cong-tau-cho-dau-rui-ro-gian-doan-nguon-cung-dang-gia-tang.htm"
+  },
+  {
+   "ref": "tg-vnwallstreet:421093",
+   "title": "SK Hynix dự kiến rót 13,4 nghìn tỷ won (khoảng 10 tỷ USD) vào quỹ đầu tư AI và bán dẫn mới",
+   "translated": false,
+   "original_title": "▫️ SK Hynix dự kiến đầu tư 10 tỷ USD vào quỹ AI và bán dẫn SK Hynix có kế hoạch rót 13,4 nghìn tỷ won (khoảng 10 tỷ USD) vào một quỹ đầu tư mới chuyên về trí tuệ nhân tạo và bán dẫn, nhằm nắm bắt cơ hội đầu tư từ tăng trưởng dài hạn của ngành bán dẫn. Theo hồ sơ quản lý nộp ngày thứ Năm, khoản đầu tư này sẽ được thực hiện gián tiếp qua quỹ bên ngoài, với vốn giải ngân theo quý từ tháng 1 đến tháng",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421088",
+   "title": "Micron Technology nắm giữ 9,6% cổ phần thụ động tại Wolfspeed theo hồ sơ gửi SEC",
+   "translated": false,
+   "original_title": "▫️ Theo hồ sơ của Ủy ban Chứng khoán và Giao dịch Hoa Kỳ (SEC), tính đến ngày 18/12/2026, Micron Technology (mã MU.O) đang nắm 9,6% cổ phần thụ động tại Wolfspeed.",
+   "link": null
+  },
+  {
+   "ref": "cafef:92f4824ff4",
+   "title": "Nvidia bị hạ mức tín nhiệm dù đang nắm trong tay gần 30 tỷ USD tiền mặt",
+   "translated": false,
+   "original_title": "Nvidia bị hạ mức tín nhiệm dù nắm trong tay gần 30 tỷ USD tiền mặt",
+   "link": "https://cafef.vn/nvidia-bi-ha-muc-tin-nhiem-du-nam-trong-tay-gan-30-ty-usd-tien-mat-188261223153418244.chn"
+  },
+  {
+   "ref": "tg-marketfeed:1101529",
+   "title": "Sam Altman kêu gọi lập cơ quan liên bang quản lý AI với tiêu chuẩn an toàn chung, cảnh báo AI đã vượt trí tuệ con người ở một số lĩnh vực",
+   "translated": true,
+   "original_title": "SAM ALTMAN CALLS FOR FEDERAL AI REGULATOR WITH COMMON SAFETY STANDARDS PROPOSES A FEDERAL AI AGENCY WITH A DUAL MANDATE: PROTECTING THE PUBLIC FROM AI-RELATED RISKS AND ENSURING ACCESS TO THE TECHNOLOGY. AGENCY SHOULD SET COMMON CAPABILITY LIMITS FOR POWERFUL AI SYSTEMS, WITH SAFETY-CASE REQUIREMENTS FOR COMPANIES SEEKING TO EXCEED THEM. OVERSIGHT SHOULD FOCUS ON A HANDFUL OF COMPANIES DEVELOPING ",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111060",
+   "title": "Nhật Bản dự kiến bán 15,5 nghìn tỷ yên trái phiếu cho nhà đầu tư cá nhân, gấp 2,6 lần mục tiêu",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Nhật Bản dự kiến bán 15.5 nghìn tỷ yên trái phiếu cho nhà đầu tư cá nhân, gấp 2.6 lần mục tiêu Chi tiết xem tại: https://dubaotiente.net/tieu-diem/nhat-ban-du-kien-ban-15-5-nghin-ty-yen-trai-phieu-cho-nha-dau-tu-ca-nhan-gap-2-6-lan-muc-tieu-115678.html",
+   "link": null
+  },
+  {
+   "ref": "vneconomy:f9d22ed20e",
+   "title": "Mối lo từ lợi suất trái phiếu siêu thấp của Trung Quốc",
+   "translated": false,
+   "original_title": "Mối lo từ lợi suất trái phiếu siêu thấp của Trung Quốc",
+   "link": "https://vneconomy.vn/moi-lo-tu-loi-suat-trai-phieu-sieu-thap-cua-trung-quoc.htm"
+  },
+  {
+   "ref": "vneconomy:2b3ae9b857",
+   "title": "Đồng euro sắp hoàn tất năm mất giá mạnh nhất hơn một thập kỷ",
+   "translated": false,
+   "original_title": "Đồng euro sắp hoàn tất năm mất giá mạnh nhất hơn một thập kỷ",
+   "link": "https://vneconomy.vn/dong-euro-sap-hoan-tat-nam-mat-gia-manh-nhat-hon-mot-thap-ky.htm"
+  },
+  {
+   "ref": "vneconomy:ad8618f55b",
+   "title": "5 thách thức đối với các ngân hàng trung ương lớn trong năm 2027",
+   "translated": false,
+   "original_title": "5 thách thức đối với các ngân hàng trung ương lớn trong năm 2027",
+   "link": "https://vneconomy.vn/5-thach-thuc-doi-voi-cac-ngan-hang-trung-uong-lon-trong-nam-2027.htm"
+  },
+  {
+   "ref": "vneconomy:a2ece8fb50",
+   "title": "Trở thành \"hầm trú ẩn\" trước rủi ro AI, chứng khoán Ấn Độ phục hồi ngoạn mục",
+   "translated": false,
+   "original_title": "Trở thành \"hầm trú ẩn\" trước rủi ro AI, chứng khoán Ấn Độ phục hồi ngoạn mục",
+   "link": "https://vneconomy.vn/tro-thanh-ham-tru-an-truoc-rui-ro-ai-chung-khoan-an-do-phuc-hoi-ngoan-muc.htm"
+  },
+  {
+   "ref": "vneconomy:32bb792c8d",
+   "title": "Bitcoin sắp khép lại quý giảm mạnh nhất kể từ \"mùa đông tiền số\" 2022",
+   "translated": false,
+   "original_title": "Bitcoin sắp khép lại quý giảm mạnh nhất kể từ “mùa đông tiền số” 2022",
+   "link": "https://vneconomy.vn/bitcoin-sap-khep-lai-quy-giam-manh-nhat-ke-tu-mua-dong-tien-so-2022.htm"
+  },
+  {
+   "ref": "tg-marketfeed:1101528",
+   "title": "Nga và Ukraine bắt đầu lệnh ngừng bắn tạm thời 48 giờ dịp lễ",
+   "translated": true,
+   "original_title": "RUSSIA AND UKRAINE START A 48-HOUR HOLIDAY TRUCE ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101539",
+   "title": "Ông Trump: Mỹ sẽ xuất khẩu chip ở mức thấp hơn một chút so với trước",
+   "translated": true,
+   "original_title": "TRUMP SAYS THE US WILL EXPORT CHIPS AT A SLIGHTLY LOWER LEVEL. ...",
+   "link": null
+  }
+ ],
+ "content_sha": "5bdae5456c964ccda90fb5e1c0d0dfd263417e91bc4db32e1b70162ef04a60fb"
+}
