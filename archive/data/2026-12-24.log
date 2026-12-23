@@ -1,0 +1,50 @@
+
+########## CHAY LUC 2026-12-24 06:45:43 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-24, ban daily)
+   the gioi 22 tin · Viet Nam 51 tin / 9 bao · phap ly 10 tin · chot quyen 0 ma
+   CANH BAO [C9] world[9]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[12]: tin lấy từ nguồn trong nước 'CafeF'
+   CANH BAO [C9] world[15]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[16]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[17]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[18]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[19]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[21]: tin lấy từ nguồn trong nước 'Vietstock'
+   THAT BAI: 1 loi
+      [C4] world[21]: URL không hợp lệ 'http://vietstock.vn/2026/12/ong-trump-lo-chien-tranh-thuong-' (nguồn web phải https)
+DUNG: kiem dinh that bai (exit 20)
+
+########## CHAY LUC 2026-12-24 06:46:27 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-24, ban daily)
+   the gioi 22 tin · Viet Nam 51 tin / 9 bao · phap ly 10 tin · chot quyen 0 ma
+   CANH BAO [C9] world[9]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[12]: tin lấy từ nguồn trong nước 'CafeF'
+   CANH BAO [C9] world[15]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[16]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[17]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[18]: tin lấy từ nguồn trong nước 'VnEconomy'
+   CANH BAO [C9] world[19]: tin lấy từ nguồn trong nước 'VnEconomy'
+   DAT: khong loi, 7 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-24 · the gioi 22 · Viet Nam 51 · phap ly 10
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-24.html
+
+=== 3/5 XUAT BAN ===
+Trang da phuc vu dung noi dung moi (lan kiem 3/6)
+Da xuat ban 2026-12-24: commit b82ad6f55ac1 · sha noi dung daeded9c34bad709
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 24/12 | content_sha 5bdae5456c96 | commit b82ad6f55ac1
+   telegram user/928f6fc4179d OK message_id=354
+   zalo     user/593dd2adbb87 OK message_id=70f761c0a752970bce44
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-24.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-24 06:47:02 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===
