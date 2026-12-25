@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-26",
+ "dividends": [
+  {
+   "event": "Chi cổ tức tiền mặt hơn 514 tỷ đồng",
+   "record_date": "2026-12-30",
+   "ref": "google-news-ph-p-l:2d72fb7734",
+   "ticker": "KSV"
+  },
+  {
+   "event": "Cổ tức tiền mặt 10% (1.000 đồng/cổ phiếu)",
+   "record_date": "2026-12-30",
+   "ref": "vietstock:be7fa520ce",
+   "ticker": "PTM"
+  },
+  {
+   "event": "Chào bán thêm cổ phiếu cho cổ đông hiện hữu, giá 10.000 đồng/cổ phiếu",
+   "record_date": "2026-12-31",
+   "ref": "hose:7749936109",
+   "ticker": "DSH"
+  }
+ ],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "VN-Index",
+   "text": "VN-Index đóng cửa phiên 25/12 tại 1.573,14 điểm, tăng 2,03 điểm, tạm chấm dứt chuỗi giảm sâu trước đó"
+  },
+  {
+   "source": "Thế giới",
+   "text": "Trung Quốc dọa trả đũa nếu ông Trump ký dự luật siết xuất khẩu chip AI"
+  },
+  {
+   "source": "Pháp lý",
+   "text": "Shark Thủy bị tuyên án chung thân vì lừa đảo chiếm đoạt tài sản, đưa hối lộ"
+  },
+  {
+   "source": "Doanh nghiệp",
+   "text": "PNJ có thể lỗ 6.500 tỷ đồng trong quý 4/2026 dù vào mùa cưới, lễ hội"
+  },
+  {
+   "source": "Vĩ mô",
+   "text": "NHNN dự kiến bơm gần 24.500 tỷ đồng thanh khoản trước thềm Tết 2027"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:c3439e8c0d",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân"
+    },
+    {
+     "ref": "cafef:d95ffad66a",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA"
+    },
+    {
+     "ref": "cafef:b8ecaa909a",
+     "title": "DRC: Thành viên HĐQT Lê Hoàng Khánh Nhựt bị khởi tố về tội tham ô tài sản"
+    },
+    {
+     "ref": "cafef:6c2fe9c630",
+     "title": "Cựu Tổng giám đốc VTM dùng 52 tỷ đồng nhận hối lộ vào mục đích cá nhân"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:4b1fe8ad7d",
+     "title": "DPM: Nghiêm túc thực hiện Kết luận của Thanh tra Chính phủ"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:2f6bf372db",
+     "title": "Thanh tra Chính phủ kết luận loạt vi phạm của Handico"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:ec37409c57",
+     "title": "Chứng khoán Capital bị xử phạt 200 triệu đồng do vi phạm quy định về hạn chế cho vay"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:4d32d5dda0",
+     "title": "VIC: Vingroup thắng kiện tại Mỹ, \"không ai có quyền tự đặt mình lên trên pháp luật\""
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:da17262659",
+     "title": "Tòa tuyên 5 án chung thân trong vụ bất động sản Nhật Nam lừa 5.000 tỷ đồng"
+    },
+    {
+     "ref": "vnexpress:b9c0318672",
+     "title": "Cựu Bí thư Bình Dương Trần Văn Nam bị cáo buộc \"ưu ái\" doanh nghiệp thân quen"
+    }
+   ],
+   "source": "VnExpress"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+2,03 (+0,13%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.573,14"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "HNX-Index",
+    "value": "—"
+   },
+   {
+    "change": "+20,6% so với phiên trước",
+    "direction": "up",
+    "label": "Thanh khoản HOSE",
+    "value": "13.121 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "down",
+    "label": "Khối ngoại",
+    "value": "Bán ròng ~499 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (Vietcombank)",
+    "value": "Mua CK 25.720 · Bán 26.100"
+   }
+  ],
+  "summary": "Thị trường Mỹ đêm qua tăng điểm trong phiên giao dịch thanh khoản mỏng dịp lễ, với S&P 500 tăng 0,71%, Dow Jones tăng 0,86% và Nasdaq tăng 0,63%. Giá dầu WTI và Brent giảm lần lượt 0,44% và 2,68%, trong khi vàng thế giới tăng 0,78% lên 3.647 USD/ounce và Bitcoin nhích 1,26% lên gần 49.810 USD. Trong nước, VN-Index đóng cửa phiên 25/12 tại 1.573,14 điểm, tăng nhẹ 2,03 điểm, tạm chấm dứt chuỗi giảm sâu trước đó; thanh khoản HOSE đạt hơn 13.100 tỷ đồng, tăng 20,6% so với phiên trước. Khối ngoại tiếp tục bán ròng gần 500 tỷ đồng, tập trung bán một cổ phiếu vốn hóa lớn.",
+  "tiles": [
+   {
+    "change_pct": 0.71,
+    "label": "S&P 500",
+    "value": "7.430,9"
+   },
+   {
+    "change_pct": 0.86,
+    "label": "Dow Jones",
+    "value": "50.539,2"
+   },
+   {
+    "change_pct": 0.63,
+    "label": "Nasdaq",
+    "value": "25.187,2"
+   },
+   {
+    "change_pct": -0.44,
+    "label": "Dầu WTI",
+    "value": "80,9 USD"
+   },
+   {
+    "change_pct": -2.68,
+    "label": "Dầu Brent",
+    "value": "88,2 USD"
+   },
+   {
+    "change_pct": 0.78,
+    "label": "Vàng thế giới",
+    "value": "3.647 USD"
+   },
+   {
+    "change_pct": 1.26,
+    "label": "Bitcoin",
+    "value": "49.810 USD"
+   },
+   {
+    "change_pct": -0.29,
+    "label": "DXY",
+    "value": "106,06"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:49a635b2a7",
+     "title": "Quỹ đầu tư Singapore thâu tóm doanh nghiệp lớn nhất Việt Nam sản xuất thứ \"vàng đen\" giá tới 50 triệu đồng/kg"
+    },
+    {
+     "ref": "cafef:6efa90eb3a",
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027"
+    },
+    {
+     "ref": "cafef:5626648e29",
+     "title": "SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số"
+    },
+    {
+     "ref": "cafef:94e56b34e1",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng"
+    },
+    {
+     "ref": "cafef:662b3e2e19",
+     "title": "SMC: Bị nhắc nhở vì chậm công bố thông tin"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:81f1f6ef91",
+     "title": "TKV ước tiêu thụ kỷ lục hơn 54 triệu tấn than"
+    },
+    {
+     "ref": "vietstock:85133a4e27",
+     "title": "Một doanh nghiệp bất động sản bất ngờ mua lại trước hạn toàn bộ 11.000 tỷ đồng trái phiếu"
+    },
+    {
+     "ref": "vietstock:ead6421b14",
+     "title": "Tham tán thương mại Việt Nam tại Hoa Kỳ: Cạnh tranh tại Hoa Kỳ không còn chỉ nằm ở giá"
+    },
+    {
+     "ref": "vietstock:6abe7a1b52",
+     "title": "Quản lý quỹ Việt Cát đổi tên thành Tiên Phong (TPCapital)"
+    },
+    {
+     "ref": "vietstock:c48f70f544",
+     "title": "Xuất nhập khẩu 2026-2030 dự kiến đặt mục tiêu tăng 15-16%/năm, giảm phụ thuộc một thị trường"
+    },
+    {
+     "ref": "vietstock:9097e67970",
+     "title": "VGT: Vinatex điều chỉnh nhân sự trước thềm 2027"
+    },
+    {
+     "ref": "vietstock:67602ce4a7",
+     "title": "Xuất nhập khẩu TPHCM vượt 217 tỷ USD, bài toán mới từ tuân thủ và nội địa hóa"
+    },
+    {
+     "ref": "vietstock:27395411ff",
+     "title": "Từ năm 2027, thuế GTGT với nhiều hàng hóa, dịch vụ trở lại mức 10%"
+    },
+    {
+     "ref": "vietstock:feeeb0398c",
+     "title": "KLB: KienlongBank lên kế hoạch phát hành tối đa 2.000 tỷ đồng trái phiếu tăng vốn cấp 2"
+    },
+    {
+     "ref": "vietstock:406ee0b2be",
+     "title": "COIMEX có gì khi SCIC đấu giá 34,3% vốn?"
+    },
+    {
+     "ref": "vietstock:bf05f211cc",
+     "title": "Mỹ công bố mức trợ cấp trong vụ rà soát thuế chống trợ cấp tôm nước ấm đông lạnh của Việt Nam"
+    },
+    {
+     "ref": "vietstock:5b0e8dc136",
+     "title": "Dragon Capital: Lựa chọn doanh nghiệp quan trọng hơn dự đoán lãi suất trong năm 2027"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:91f8a2df4f",
+     "title": "Chứng khoán Kafi: Lãnh đạo đăng ký mua 1,5 triệu cổ phiếu ESOP"
+    },
+    {
+     "ref": "vneconomy:e99018b2c5",
+     "title": "PNJ: Mùa cưới, mùa lễ hội không \"cứu\" được lợi nhuận, có thể lỗ 6.500 tỷ trong quý 4/2026?"
+    },
+    {
+     "ref": "vneconomy:6d5cd63605",
+     "title": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt"
+    },
+    {
+     "ref": "vneconomy:43908527c8",
+     "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?"
+    },
+    {
+     "ref": "vneconomy:125cf0fe3b",
+     "title": "Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu"
+    },
+    {
+     "ref": "vneconomy:8462686a6d",
+     "title": "Dynam Capital: \"Không thể dự báo khi nào thị trường tăng tốc nhưng định giá đang rất rẻ\""
+    },
+    {
+     "ref": "vneconomy:8a5e3d8808",
+     "title": "Lợi nhuận ngành Điện: Cổ phiếu nào \"sáng\" nhất?"
+    },
+    {
+     "ref": "vneconomy:d7e579cd68",
+     "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:17824a92d5",
+     "title": "PLP: Muốn thoái toàn bộ vốn công ty con trong lĩnh vực sản xuất sản phẩm từ Plastic"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:62db478a41",
+     "title": "Nhiều biến số trong lộ trình khai thác sân bay Long Thành"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:af2d02dd48",
+     "title": "Chính thức: Chính phủ ban hành quy định các trường hợp sẽ tạm ngưng áp dụng tạm hoãn xuất cảnh, có hiệu lực từ hôm nay"
+    },
+    {
+     "ref": "markettimes:56a32ccca0",
+     "title": "MBB: Được cấp giấy phép thành lập ngân hàng thành viên tại Trung tâm tài chính quốc tế (VIFC)"
+    },
+    {
+     "ref": "markettimes:a4e73b0bc2",
+     "title": "Luxury Living huy động thành công 4.100 tỷ đồng trái phiếu"
+    },
+    {
+     "ref": "markettimes:132bd8b86e",
+     "title": "\"Kho báu\" 544 triệu tấn lớn nhất Đông Nam Á tại Hà Tĩnh có diễn biến mới"
+    },
+    {
+     "ref": "markettimes:2cbf3aa6d6",
+     "title": "NLG: Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:5e148b6e27",
+     "title": "Lợi nhuận tăng, vì sao cổ phiếu chưa khởi sắc?"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:9c71eaa1c9",
+     "title": "NHNN dự kiến bơm gần 24.500 tỷ đồng trước thềm năm mới 2027"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:c3adb26300",
+     "title": "Giá lợn hơi xuống dưới 50.000 đồng/kg"
+    },
+    {
+     "ref": "ti-n-phong:0fc8a5465c",
+     "title": "Hơn 3.700 nhân viên ngân hàng mất việc vì AI"
+    },
+    {
+     "ref": "ti-n-phong:ce14d45355",
+     "title": "BSPPT lập kỷ lục doanh thu, tăng hơn gấp đôi so với năm 2025"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:e6fd187800",
+     "title": "TPC: Quyết định về việc thay đổi đăng ký niêm yết"
+    },
+    {
+     "ref": "hose:7749936109",
+     "title": "DSH: Thông báo ngày ĐKCC chào bán thêm cổ phiếu ra công chúng cho cổ đông hiện hữu"
+    },
+    {
+     "ref": "hose:af59d0c51b",
+     "title": "VPX: Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "tg-marketfeed:1101974",
+   "title": "Trung Quốc cảnh báo sẽ \"hỗn loạn\" nếu ông Trump ký dự luật hạn chế Trung Quốc tiếp cận chip AI tiên tiến, đe dọa trả đũa quyết liệt",
+   "translated": true,
+   "original_title": "JUST IN: 🇨🇳 🇺🇸 CHINA WARNS OF \"CHAOS\" IF PRESIDENT TRUMP SIGNS BILL RESTRICTING ITS ACCESS TO ADVANCED AI CHIPS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101970",
+   "title": "Nhóm Kataib Hezbollah (Iraq) tuyên bố đã tấn công một căn cứ quân sự Mỹ tại Kuwait hôm thứ Năm",
+   "translated": true,
+   "original_title": "IRAQ'S KATAIB HEZBOLLAH: TARGETED US BASE IN KUWAIT ON THURSDAY - GROUP'S TELEGRAM PAGE ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101968",
+   "title": "Ngân hàng trên toàn cầu đối mặt làn sóng tấn công mạng bằng AI, theo Financial Times",
+   "translated": true,
+   "original_title": "JUST IN: BANKS FACE \"ONSLAUGHT\" OF AI CYBERATTACKS, FT REPORTS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421232",
+   "title": "Musk: SpaceX đang huấn luyện mô hình AI hồi tiếp 3,6 nghìn tỷ tham số, dự kiến hoàn tất sau khoảng 20 ngày",
+   "translated": false,
+   "original_title": "Musk cho biết SpaceX (SPCX.O) đang huấn luyện mô hình hồi tiếp với quy mô tham số 3,6 nghìn tỷ, dự kiến hoàn tất sau khoảng 20 ngày. Mô hình dùng kiến trúc hồi tiếp k=2, khối lượng dữ liệu huấn luyện khoảng 130 nghìn tỷ token và sử dụng 220.000 chip GB300. SpaceX tự phát triển ngăn xếp phần mềm huấn luyện C/C++, giúp nâng đáng kể hiệu suất; trong khi đó, ngăn xếp phần mềm JAX phiên bản cũ bị hạn c",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421231",
+   "title": "Ông Trump dẫn tin cho rằng ông Kevin Warsh của Fed khó tránh được vụ Lisa Cook lâu hơn nữa",
+   "translated": false,
+   "original_title": "▫️ Ông Trump dẫn tin về Fed và vụ Lisa Cook Ông Donald Trump dẫn một liên kết của CNBC với nội dung cho rằng Warsh của Fed có thể không tránh được vụ Cook lâu hơn nữa. Xem bài trên Truth Social #Fed #Lisa_Cook #Kevin_Warsh",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111093",
+   "title": "S&P 500 sẽ kết thúc năm 2027 ở đâu? Trung vị của 34 dự báo là 8.300 điểm",
+   "translated": false,
+   "original_title": "(Tiêu điểm) S&P 500 sẽ kết thúc năm 2027 ở đâu? Trung vị của 34 dự báo là 8,300 điểm Chi tiết xem tại: https://dubaotiente.net/tieu-diem/sp-500-se-ket-thuc-nam-2027-o-dau-trung-vi-cua-34-du-bao-la-8300-diem-115707.html",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421229",
+   "title": "Bộ Chỉ huy châu Âu của Mỹ: Thỏa thuận ngừng bắn Giáng sinh giữa Nga và Ukraine hiện vẫn đang được duy trì",
+   "translated": false,
+   "original_title": "▫️ Bộ Chỉ huy châu Âu của Mỹ: Thỏa thuận ngừng bắn Giáng sinh Nga-Ukraine hiện vẫn đang được duy trì Bộ Chỉ huy châu Âu của Mỹ, đơn vị chỉ huy lực lượng quân sự Mỹ tại châu Âu, hôm thứ Sáu cho biết thỏa thuận ngừng bắn giữa Nga và Ukraine hiện vẫn đang được duy trì. Trong bài đăng trên nền tảng mạng xã hội X, Bộ Chỉ huy châu Âu của Mỹ viết: “Trong 24 giờ qua, thỏa thuận ngừng bắn Giáng sinh giữa N",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101965",
+   "title": "Các ngân hàng Phố Wall dự báo vàng sẽ phục hồi trong năm 2027 sau đợt bán tháo mạnh cuối năm",
+   "translated": true,
+   "original_title": "GOLD TO RECOVER IN 2027 AFTER SAVAGE YEAR-END SELL-OFF, SAY WALL STREET BANKS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421228",
+   "title": "Theo Kyodo, Honda đang cân nhắc mua một lượng nhỏ cổ phần của Nissan",
+   "translated": false,
+   "original_title": "▫️ Theo Kyodo, Honda đang cân nhắc mua một lượng nhỏ cổ phần của Nissan.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101956",
+   "title": "Coinbase xác nhận bị hack 80 triệu USD tiền mặt của công ty qua một lỗ hổng phần mềm đã được vá",
+   "translated": true,
+   "original_title": "JUST IN: COINBASE CONFIRMS $80 MILLION WORTH OF CORPORATE CASH WAS HACKED THROUGH A NOW-PATCHED BUG. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101944",
+   "title": "Ông Trump ký sắc lệnh áp thuế 100% với than antraxit nhập khẩu, đồng thời cam kết sớm ký quy định mới siết xuất khẩu chip khiến Trung Quốc phản ứng gay gắt",
+   "translated": true,
+   "original_title": "🌅 Market News Digest [Dec 24-25, 2026 EST] 🔥 Top Stories • Trump signs 100% tariff on anthracite coal imports — direct hit to trade flows; also vowed to sign new U.S. chip export controls, drawing sharp China pushback • Japan inflation stays hot, boosting BOJ hike bets — Tokyo core CPI rose 3.1% y/y; December inflation and energy costs keep pressure on policymakers • Iran-Hormuz tensions flare as ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101944",
+   "title": "Lạm phát Nhật Bản vẫn nóng, CPI lõi Tokyo tăng 3,1% so với cùng kỳ, củng cố kỳ vọng BOJ sẽ tăng lãi suất",
+   "translated": true,
+   "original_title": "🌅 Market News Digest [Dec 24-25, 2026 EST] 🔥 Top Stories • Trump signs 100% tariff on anthracite coal imports — direct hit to trade flows; also vowed to sign new U.S. chip export controls, drawing sharp China pushback • Japan inflation stays hot, boosting BOJ hike bets — Tokyo core CPI rose 3.1% y/y; December inflation and energy costs keep pressure on policymakers • Iran-Hormuz tensions flare as ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101939",
+   "title": "Chủ tịch Trung Quốc Tập Cận Bình phát tín hiệu tiếp tục đẩy mạnh chiến dịch chống tham nhũng",
+   "translated": true,
+   "original_title": "CHINA’S XI SIGNALS HE’LL PRESS AHEAD WITH ANTI-GRAFT CAMPAIGN ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1101932",
+   "title": "Tổng thống Putin ra lệnh gọi nhập ngũ 286.000 tân binh trong năm 2027, tăng 10% so với năm trước",
+   "translated": true,
+   "original_title": "PUTIN ORDERS CALL-UP OF 286,000 CONSCRIPTS IN 2027, UP 10% Y/Y ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:e2c0e5e653",
+   "title": "Nhìn lại một năm lạm phát phi mã, giá dầu lại hạ nhiệt",
+   "translated": true,
+   "original_title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video"
+  },
+  {
+   "ref": "tg-vnwallstreet:421227",
+   "title": "Amazon lần đầu cho phép AI agent bên thứ ba truy cập nền tảng, đang cân nhắc đàm phán với Meta và OpenAI",
+   "translated": false,
+   "original_title": "▫️ Amazon lần đầu cho phép AI agent bên thứ ba truy cập nền tảng, đang cân nhắc đàm phán với Meta và OpenAI Theo Financial Times, Amazon trong tháng này đã thay đổi lập trường chống lại AI agent tồn tại từ lâu, lần đầu tiên cho phép các AI agent tự chủ truy cập nền tảng của mình, bước đầu chấp nhận công nghệ có thể đe dọa mảng quảng cáo giàu lợi nhuận. Đầu tuần này, Amazon công bố hợp tác với star",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:f05441024e",
+   "title": "Ngân hàng trung ương Trung Quốc cảnh báo rủi ro thị trường trái phiếu sau khi lợi suất lao dốc",
+   "translated": true,
+   "original_title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
+  },
+  {
+   "ref": "tg-marketfeed:1101927",
+   "title": "Tổng thống Phần Lan Stubb cho biết nước này đã bắn hạ một tên lửa nghi của Nga trong tuần này",
+   "translated": true,
+   "original_title": "STUBB SAYS FINLAND SHOT DOWN A LIKELY RUSSIAN MISSILE THIS WEEK ...",
+   "link": null
+  },
+  {
+   "ref": "vneconomy:9cc240b15f",
+   "title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
+   "translated": false,
+   "original_title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
+   "link": "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm"
+  },
+  {
+   "ref": "vneconomy:25f67c8af6",
+   "title": "Dòng vốn cho AI đối mặt phép thử lớn trong năm 2027",
+   "translated": false,
+   "original_title": "Dòng vốn cho AI đối mặt phép thử lớn trong năm 2027",
+   "link": "https://vneconomy.vn/dong-von-cho-ai-doi-mat-phep-thu-lon-trong-nam-2027.htm"
+  },
+  {
+   "ref": "tin-nhanh-ch-ng-kho-n:4d18005396",
+   "title": "Các quốc gia nhập khẩu năng lượng phải chi thêm 680 tỷ USD cho nhiên liệu trong năm 2026",
+   "translated": false,
+   "original_title": "Các quốc gia nhập khẩu năng lượng phải chi thêm 680 tỷ USD cho nhiên liệu trong năm 2026 - Tin nhanh chứng khoán",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNajdvaHk4cDNvY0xKYVltOVdTMGJIaGI2TG1mMGxaMjYxMkEyekVaYXhqT3dTWmRKc2tDWklYZUgyX1J0STB2UFJJWVJiU2NRWGxkWmhkeFZWRWlMTF83VDhqTG9oNmhTLXp5QktYTkJrZTA3UE1xVDBmNVBUcXI0ME9hb2JsaXNsOU9BZ2FNUFY4YnBWM2Nzb0Q1S0tyT1M3Z290d1RLUF9aOGhyb3FIWEhwVkc3TlNzLUxSTEpOaDRQZUZoVWZHcVdTTl9TbGVxYmZMWNIB0AFBVV95cUxNTUk3UGNpQlB1V1dPTFMwb2ExLTVvbF80OTktZXdwRTRTUWRVZjlxZ25mTnMyWG5QcXM1LXpYR2l1YzBCTVl1ZVZ2VjdyNngwZ1oyZjlsOFo5RGNCbEdKaHRuME1BR2dyRGljSWczQ3NBTkdhZUJBVzBPSl9SeUtJZEhPQXFzTDFlX1RYQWlJUzNiRHJFcW5XNHBaa3puQU5SY3lyZ21FdTNQUFFKMHNPY0RFTG9kYnRWMmFzeFpLYVdoTU5PWmdzQ2F"
+  },
+  {
+   "ref": "tin-nhanh-ch-ng-kho-n:0bc733d8b9",
+   "title": "Bitcoin áp sát mốc 50.000 USD, tín hiệu đảo chiều vẫn chưa rõ",
+   "translated": false,
+   "original_title": "Bitcoin áp sát mốc 50.000 USD, tín hiệu đảo chiều vẫn chưa rõ - Tin nhanh chứng khoán",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3FnMl82QlBHczB2UzhJU29XdWJYXzRIXy1OclhmaTc4eUtzTXQ3QXhrZWJkelZoVUdPUXRjc0ZhbVVSUjRkMmt4UmRuRWxxTGJLekVrNjZZX1VWcFFQVXFneXp4aVNUS2p2d3lJQWlDTFl4Y2ZTQ1p3WFR2ZG0yUVdiWWNiUmE0Z2lxbC1lWndPeVBVTHdYaEJmWTBNbFlGYzJfY192Q011ZWRBMnfSAaoBQVVfeXFMTVNyYzJtYmV5aFJLRzJhQkg3UlJOcUpWb2VCZnphd1B2Um5WeElKclNsLVVlRWV3TndBS0xOZ3gtRVN3a3NGNFBCaUFxcm5HZHFXQlM1UWd0RG4yWkx5dlR0YTJtUEtmQ2RjaWxLMVJEYUQ1LUFfM1hDRm5Vd3hqdU4zWFM2UnE2ZUgxZm02TmJEcDNFaFA3cDVOa2FYVFZCUDlBUHhmSTB2NlE?oc=5"
+  }
+ ],
+ "content_sha": "c6f832899c1b99d08e4f5acb10de41ba693f1570f4c9c6705483edad12152cb0"
+}

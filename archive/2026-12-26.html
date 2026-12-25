@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- KHUNG GIAO DIỆN — tools/render.py chỉ thay nội dung giữa các cặp marker
+     BEGIN/END bên dưới. KHÔNG sửa marker, KHÔNG sửa CSS khi soạn bản tin. -->
+<title><!-- BEGIN:TITLE -->
+Bản tin Chứng khoán Sáng — 26/12/2026
+<!-- END:TITLE --></title>
+<style>
+  :root {
+    color-scheme: light;
+    --page:        #f9f9f7;
+    --surface:     #fcfcfb;
+    --ink:         #0b0b0b;
+    --ink-2:       #52514e;
+    --muted:       #898781;
+    --hairline:    #e1e0d9;
+    --border:      rgba(11,11,11,0.10);
+    --up:          #006300;
+    --down:        #d03b3b;
+    --accent:      #2a78d6;
+    --legal-bg:    #fdf3f3;
+    --legal-edge:  #d03b3b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --page:        #0d0d0d;
+      --surface:     #1a1a19;
+      --ink:         #ffffff;
+      --ink-2:       #c3c2b7;
+      --muted:       #898781;
+      --hairline:    #2c2c2a;
+      --border:      rgba(255,255,255,0.10);
+      --up:          #0ca30c;
+      --down:        #e66767;
+      --accent:      #3987e5;
+      --legal-bg:    #261717;
+      --legal-edge:  #e66767;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page:        #0d0d0d;
+    --surface:     #1a1a19;
+    --ink:         #ffffff;
+    --ink-2:       #c3c2b7;
+    --muted:       #898781;
+    --hairline:    #2c2c2a;
+    --border:      rgba(255,255,255,0.10);
+    --up:          #0ca30c;
+    --down:        #e66767;
+    --accent:      #3987e5;
+    --legal-bg:    #261717;
+    --legal-edge:  #e66767;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 14px 48px; }
+
+  header { padding: 18px 0 10px; }
+  .masthead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  h1 { font-size: 1.25rem; margin: 0; letter-spacing: -0.01em; }
+  h1 .logo { margin-right: 6px; }
+  .dateline { color: var(--ink-2); font-size: 0.88rem; margin-top: 2px; }
+  .updated { color: var(--muted); font-size: 0.8rem; }
+  #themeBtn {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+    font-size: 1rem; padding: 4px 10px; cursor: pointer; color: var(--ink);
+  }
+
+  nav.toc {
+    position: sticky; top: 0; z-index: 5;
+    background: var(--page);
+    display: flex; gap: 6px; overflow-x: auto;
+    padding: 8px 0; margin-bottom: 6px;
+    border-bottom: 1px solid var(--hairline);
+    scrollbar-width: none;
+  }
+  nav.toc::-webkit-scrollbar { display: none; }
+  nav.toc a {
+    flex: 0 0 auto; text-decoration: none; color: var(--ink-2);
+    font-size: 0.84rem; padding: 4px 10px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface);
+  }
+  nav.toc a:active { color: var(--accent); }
+
+  .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 12px 0; }
+  @media (min-width: 560px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
+  .tile {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .tile .label { color: var(--ink-2); font-size: 0.78rem; }
+  .tile .value { font-weight: 600; font-size: 1.06rem; margin-top: 2px; }
+  .tile .delta { font-size: 0.8rem; margin-top: 1px; }
+  .delta.up   { color: var(--up); }
+  .delta.down { color: var(--down); }
+  .delta.flat { color: var(--muted); }
+
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px; border-top: 1px solid var(--hairline); }
+  thead th { border-top: none; color: var(--ink-2); font-weight: 600; font-size: 0.8rem; background: var(--surface); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .chg-up { color: var(--up); }
+  .chg-down { color: var(--down); }
+
+  section { margin-top: 26px; scroll-margin-top: 52px; }
+  h2 {
+    font-size: 1.02rem; margin: 0 0 4px;
+    padding-bottom: 6px; border-bottom: 2px solid var(--ink);
+  }
+  h3.src {
+    font-size: 0.85rem; margin: 18px 0 0; padding: 2px 0 2px 8px;
+    border-left: 3px solid var(--accent); color: var(--ink-2);
+    text-transform: uppercase; letter-spacing: 0.03em;
+  }
+  .sec-note { color: var(--muted); font-size: 0.8rem; margin: 4px 0 10px; }
+
+  ol.news { list-style: none; margin: 10px 0 0; padding: 0; }
+  ol.news li {
+    display: flex; gap: 10px;
+    padding: 9px 2px; border-bottom: 1px solid var(--hairline);
+  }
+  ol.news .n {
+    flex: 0 0 26px; text-align: right;
+    color: var(--muted); font-variant-numeric: tabular-nums; font-size: 0.85rem; padding-top: 1px;
+  }
+  ol.news .t { flex: 1; }
+  ol.news .t a { color: var(--ink); text-decoration: none; }
+  ol.news .t a:hover { color: var(--accent); text-decoration: underline; }
+  ol.news .meta { color: var(--muted); font-size: 0.78rem; margin-top: 1px; }
+  li.legal { background: var(--legal-bg); border-left: 3px solid var(--legal-edge); border-radius: 4px; padding-left: 8px; }
+
+  .notice {
+    background: var(--surface); border: 1px dashed var(--border); border-radius: 10px;
+    padding: 8px 12px; color: var(--ink-2); font-size: 0.85rem; margin: 10px 0;
+  }
+
+  footer { margin-top: 34px; padding-top: 12px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 0.8rem; }
+  footer a { color: var(--accent); }
+  .prev-link { display: inline-block; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="masthead">
+    <div>
+      <h1><span class="logo">📈</span>Bản tin Chứng khoán Sáng</h1>
+      <div class="dateline"><!-- BEGIN:DATELINE -->
+Thứ Bảy, 26/12/2026 · <span class="updated">cập nhật 06:47</span>
+<!-- END:DATELINE --></div>
+    </div>
+    <button id="themeBtn" title="Đổi giao diện sáng/tối">🌙</button>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#so-lieu">Số liệu</a>
+  <a href="#the-gioi">Thế giới</a>
+  <a href="#viet-nam">Việt Nam</a>
+  <a href="#phap-ly">Pháp lý</a>
+  <a href="#chot-quyen">Chốt quyền</a>
+</nav>
+
+<section id="so-lieu">
+  <h2>I. Số liệu qua đêm</h2>
+  <div class="tiles">
+<!-- BEGIN:TILES -->
+<div class="tile"><div class="label">S&amp;P 500</div><div class="value">7.430,9</div><div class="delta up">▲ +0,71%</div></div>
+<div class="tile"><div class="label">Dow Jones</div><div class="value">50.539,2</div><div class="delta up">▲ +0,86%</div></div>
+<div class="tile"><div class="label">Nasdaq</div><div class="value">25.187,2</div><div class="delta up">▲ +0,63%</div></div>
+<div class="tile"><div class="label">Dầu WTI</div><div class="value">80,9 USD</div><div class="delta down">▼ −0,44%</div></div>
+<div class="tile"><div class="label">Dầu Brent</div><div class="value">88,2 USD</div><div class="delta down">▼ −2,68%</div></div>
+<div class="tile"><div class="label">Vàng thế giới</div><div class="value">3.647 USD</div><div class="delta up">▲ +0,78%</div></div>
+<div class="tile"><div class="label">Bitcoin</div><div class="value">49.810 USD</div><div class="delta up">▲ +1,26%</div></div>
+<div class="tile"><div class="label">DXY</div><div class="value">106,06</div><div class="delta down">▼ −0,29%</div></div>
+<!-- END:TILES -->
+  </div>
+
+  <table>
+    <thead><tr><th>Trong nước &amp; tỷ giá</th><th class="num">Giá trị</th><th class="num">Thay đổi</th></tr></thead>
+    <tbody>
+<!-- BEGIN:DOMESTIC -->
+<tr><td>VN-Index</td><td class="num">1.573,14</td><td class="num chg-up">▲ +2,03 (+0,13%)</td></tr>
+<tr><td>HNX-Index</td><td class="num">—</td><td class="num"></td></tr>
+<tr><td>Thanh khoản HOSE</td><td class="num">13.121 tỷ đồng</td><td class="num chg-up">▲ +20,6% so với phiên trước</td></tr>
+<tr><td>Khối ngoại</td><td class="num">Bán ròng ~499 tỷ đồng</td><td class="num chg-down"></td></tr>
+<tr><td>Vàng SJC</td><td class="num">—</td><td class="num"></td></tr>
+<tr><td>USD/VND (Vietcombank)</td><td class="num">Mua CK 25.720 · Bán 26.100</td><td class="num"></td></tr>
+<!-- END:DOMESTIC -->
+    </tbody>
+  </table>
+<!-- BEGIN:SUMMARY -->
+<p>Thị trường Mỹ đêm qua tăng điểm trong phiên giao dịch thanh khoản mỏng dịp lễ, với S&amp;P 500 tăng 0,71%, Dow Jones tăng 0,86% và Nasdaq tăng 0,63%. Giá dầu WTI và Brent giảm lần lượt 0,44% và 2,68%, trong khi vàng thế giới tăng 0,78% lên 3.647 USD/ounce và Bitcoin nhích 1,26% lên gần 49.810 USD. Trong nước, VN-Index đóng cửa phiên 25/12 tại 1.573,14 điểm, tăng nhẹ 2,03 điểm, tạm chấm dứt chuỗi giảm sâu trước đó; thanh khoản HOSE đạt hơn 13.100 tỷ đồng, tăng 20,6% so với phiên trước. Khối ngoại tiếp tục bán ròng gần 500 tỷ đồng, tập trung bán một cổ phiếu vốn hóa lớn.</p>
+<!-- END:SUMMARY -->
+</section>
+
+<section id="the-gioi">
+  <h2>II. Tin tức thế giới</h2>
+  <p class="sec-note">Tối đa 30 tin · mới nhất trước · tin dịch ghi "(dịch)" · nguồn Bloomberg/Reuters kèm link bài gốc</p>
+<!-- BEGIN:WORLD -->
+<ol class="news">
+  <li><span class="n">1.</span><div class="t">Trung Quốc cảnh báo sẽ &quot;hỗn loạn&quot; nếu ông Trump ký dự luật hạn chế Trung Quốc tiếp cận chip AI tiên tiến, đe dọa trả đũa quyết liệt (dịch)<div class="meta">Market News Feed · 05:25</div></div></li>
+  <li><span class="n">2.</span><div class="t">Nhóm Kataib Hezbollah (Iraq) tuyên bố đã tấn công một căn cứ quân sự Mỹ tại Kuwait hôm thứ Năm (dịch)<div class="meta">Market News Feed · 03:12</div></div></li>
+  <li><span class="n">3.</span><div class="t">Ngân hàng trên toàn cầu đối mặt làn sóng tấn công mạng bằng AI, theo Financial Times (dịch)<div class="meta">Market News Feed · 00:16</div></div></li>
+  <li><span class="n">4.</span><div class="t">Musk: SpaceX đang huấn luyện mô hình AI hồi tiếp 3,6 nghìn tỷ tham số, dự kiến hoàn tất sau khoảng 20 ngày<div class="meta">VN Wall Street · 00:14</div></div></li>
+  <li><span class="n">5.</span><div class="t">Ông Trump dẫn tin cho rằng ông Kevin Warsh của Fed khó tránh được vụ Lisa Cook lâu hơn nữa<div class="meta">VN Wall Street · 00:12</div></div></li>
+  <li><span class="n">6.</span><div class="t">S&amp;P 500 sẽ kết thúc năm 2027 ở đâu? Trung vị của 34 dự báo là 8.300 điểm<div class="meta">Dubaotiente · 21:46 25/12</div></div></li>
+  <li><span class="n">7.</span><div class="t">Bộ Chỉ huy châu Âu của Mỹ: Thỏa thuận ngừng bắn Giáng sinh giữa Nga và Ukraine hiện vẫn đang được duy trì<div class="meta">VN Wall Street · 21:26 25/12</div></div></li>
+  <li><span class="n">8.</span><div class="t">Các ngân hàng Phố Wall dự báo vàng sẽ phục hồi trong năm 2027 sau đợt bán tháo mạnh cuối năm (dịch)<div class="meta">Market News Feed · 21:15 25/12</div></div></li>
+  <li><span class="n">9.</span><div class="t">Theo Kyodo, Honda đang cân nhắc mua một lượng nhỏ cổ phần của Nissan<div class="meta">VN Wall Street · 20:34 25/12</div></div></li>
+  <li><span class="n">10.</span><div class="t">Coinbase xác nhận bị hack 80 triệu USD tiền mặt của công ty qua một lỗ hổng phần mềm đã được vá (dịch)<div class="meta">Market News Feed · 20:07 25/12</div></div></li>
+  <li><span class="n">11.</span><div class="t">Ông Trump ký sắc lệnh áp thuế 100% với than antraxit nhập khẩu, đồng thời cam kết sớm ký quy định mới siết xuất khẩu chip khiến Trung Quốc phản ứng gay gắt (dịch)<div class="meta">Market News Feed · 19:00 25/12</div></div></li>
+  <li><span class="n">12.</span><div class="t">Lạm phát Nhật Bản vẫn nóng, CPI lõi Tokyo tăng 3,1% so với cùng kỳ, củng cố kỳ vọng BOJ sẽ tăng lãi suất (dịch)<div class="meta">Market News Feed · 19:00 25/12</div></div></li>
+  <li><span class="n">13.</span><div class="t">Chủ tịch Trung Quốc Tập Cận Bình phát tín hiệu tiếp tục đẩy mạnh chiến dịch chống tham nhũng (dịch)<div class="meta">Market News Feed · 18:46 25/12</div></div></li>
+  <li><span class="n">14.</span><div class="t">Tổng thống Putin ra lệnh gọi nhập ngũ 286.000 tân binh trong năm 2027, tăng 10% so với năm trước (dịch)<div class="meta">Market News Feed · 18:12 25/12</div></div></li>
+  <li><span class="n">15.</span><div class="t"><a href="https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video">Nhìn lại một năm lạm phát phi mã, giá dầu lại hạ nhiệt (dịch)</a><div class="meta">Bloomberg · 18:10 25/12</div></div></li>
+  <li><span class="n">16.</span><div class="t">Amazon lần đầu cho phép AI agent bên thứ ba truy cập nền tảng, đang cân nhắc đàm phán với Meta và OpenAI<div class="meta">VN Wall Street · 18:08 25/12</div></div></li>
+  <li><span class="n">17.</span><div class="t"><a href="https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide">Ngân hàng trung ương Trung Quốc cảnh báo rủi ro thị trường trái phiếu sau khi lợi suất lao dốc (dịch)</a><div class="meta">Bloomberg · 18:06 25/12</div></div></li>
+  <li><span class="n">18.</span><div class="t">Tổng thống Phần Lan Stubb cho biết nước này đã bắn hạ một tên lửa nghi của Nga trong tuần này (dịch)<div class="meta">Market News Feed · 17:51 25/12</div></div></li>
+  <li><span class="n">19.</span><div class="t"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNajdvaHk4cDNvY0xKYVltOVdTMGJIaGI2TG1mMGxaMjYxMkEyekVaYXhqT3dTWmRKc2tDWklYZUgyX1J0STB2UFJJWVJiU2NRWGxkWmhkeFZWRWlMTF83VDhqTG9oNmhTLXp5QktYTkJrZTA3UE1xVDBmNVBUcXI0ME9hb2JsaXNsOU9BZ2FNUFY4YnBWM2Nzb0Q1S0tyT1M3Z290d1RLUF9aOGhyb3FIWEhwVkc3TlNzLUxSTEpOaDRQZUZoVWZHcVdTTl9TbGVxYmZMWNIB0AFBVV95cUxNTUk3UGNpQlB1V1dPTFMwb2ExLTVvbF80OTktZXdwRTRTUWRVZjlxZ25mTnMyWG5QcXM1LXpYR2l1YzBCTVl1ZVZ2VjdyNngwZ1oyZjlsOFo5RGNCbEdKaHRuME1BR2dyRGljSWczQ3NBTkdhZUJBVzBPSl9SeUtJZEhPQXFzTDFlX1RYQWlJUzNiRHJFcW5XNHBaa3puQU5SY3lyZ21FdTNQUFFKMHNPY0RFTG9kYnRWMmFzeFpLYVdoTU5PWmdzQ2F">Các quốc gia nhập khẩu năng lượng phải chi thêm 680 tỷ USD cho nhiên liệu trong năm 2026</a><div class="meta">Tin nhanh Chứng khoán · 16:29 25/12</div></div></li>
+  <li><span class="n">20.</span><div class="t"><a href="https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm">Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc</a><div class="meta">VnEconomy · 13:20 25/12</div></div></li>
+  <li><span class="n">21.</span><div class="t"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3FnMl82QlBHczB2UzhJU29XdWJYXzRIXy1OclhmaTc4eUtzTXQ3QXhrZWJkelZoVUdPUXRjc0ZhbVVSUjRkMmt4UmRuRWxxTGJLekVrNjZZX1VWcFFQVXFneXp4aVNUS2p2d3lJQWlDTFl4Y2ZTQ1p3WFR2ZG0yUVdiWWNiUmE0Z2lxbC1lWndPeVBVTHdYaEJmWTBNbFlGYzJfY192Q011ZWRBMnfSAaoBQVVfeXFMTVNyYzJtYmV5aFJLRzJhQkg3UlJOcUpWb2VCZnphd1B2Um5WeElKclNsLVVlRWV3TndBS0xOZ3gtRVN3a3NGNFBCaUFxcm5HZHFXQlM1UWd0RG4yWkx5dlR0YTJtUEtmQ2RjaWxLMVJEYUQ1LUFfM1hDRm5Vd3hqdU4zWFM2UnE2ZUgxZm02TmJEcDNFaFA3cDVOa2FYVFZCUDlBUHhmSTB2NlE?oc=5">Bitcoin áp sát mốc 50.000 USD, tín hiệu đảo chiều vẫn chưa rõ</a><div class="meta">Tin nhanh Chứng khoán · 09:51 25/12</div></div></li>
+  <li><span class="n">22.</span><div class="t"><a href="https://vneconomy.vn/dong-von-cho-ai-doi-mat-phep-thu-lon-trong-nam-2027.htm">Dòng vốn cho AI đối mặt phép thử lớn trong năm 2027</a><div class="meta">VnEconomy · 08:55 24/12</div></div></li>
+</ol>
+<!-- END:WORLD -->
+</section>
+
+<section id="viet-nam">
+  <h2>III. Tin tức Việt Nam</h2>
+  <p class="sec-note">Nhóm theo báo, báo phổ biến trước · trong mỗi báo tin mới nhất trước · ưu tiên doanh nghiệp lớn · mỗi sự kiện chỉ đưa một lần</p>
+<!-- BEGIN:VIETNAM -->
+<h3 class="src">CafeF</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://cafef.vn/quy-dau-tu-singapore-thau-tom-doanh-nghiep-lon-nhat-viet-nam-san-xuat-thu-vang-den-gia-toi-50-trieu-dong-kg-188261225233950996.chn">Quỹ đầu tư Singapore thâu tóm doanh nghiệp lớn nhất Việt Nam sản xuất thứ &quot;vàng đen&quot; giá tới 50 triệu đồng/kg</a><div class="meta">00:03</div></div></li>
+  <li><span class="n">2.</span><div class="t"><a href="https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn">Dragon Capital dự báo bất ngờ về chứng khoán năm 2027</a><div class="meta">00:02</div></div></li>
+  <li><span class="n">3.</span><div class="t"><a href="https://cafef.vn/sbi-holdings-fpt-gelex-va-vixex-bat-tay-hop-tac-mo-duong-cho-mot-thuong-vu-bom-tan-trong-linh-vuc-tai-san-so-188261225185145207.chn">SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số</a><div class="meta">18:51 25/12</div></div></li>
+  <li><span class="n">4.</span><div class="t"><a href="https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn"><b>MBS:</b> Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng</a><div class="meta">15:44 25/12</div></div></li>
+  <li><span class="n">5.</span><div class="t"><a href="https://cafef.vn/smc-bi-nhac-nho-vi-cham-cong-bo-thong-tin-188261225144013018.chn"><b>SMC:</b> Bị nhắc nhở vì chậm công bố thông tin</a><div class="meta">15:43 25/12</div></div></li>
+</ol>
+<h3 class="src">Vietstock</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="http://vietstock.vn/2026/12/tkv-uoc-tieu-thu-ky-luc-hon-54-trieu-tan-than-768-1527912.htm">TKV ước tiêu thụ kỷ lục hơn 54 triệu tấn than</a><div class="meta">23:02 25/12</div></div></li>
+  <li><span class="n">2.</span><div class="t"><a href="http://vietstock.vn/2026/12/mot-doanh-nghiep-bat-dong-san-bat-ngo-mua-lai-truoc-han-toan-bo-11000-ty-dong-trai-phieu-3118-1527904.htm">Một doanh nghiệp bất động sản bất ngờ mua lại trước hạn toàn bộ 11.000 tỷ đồng trái phiếu</a><div class="meta">21:50 25/12</div></div></li>
+  <li><span class="n">3.</span><div class="t"><a href="http://vietstock.vn/2026/12/tham-tan-thuong-mai-viet-nam-tai-hoa-ky-canh-tranh-tai-hoa-ky-khong-con-chi-nam-o-gia-768-1527829.htm">Tham tán thương mại Việt Nam tại Hoa Kỳ: Cạnh tranh tại Hoa Kỳ không còn chỉ nằm ở giá</a><div class="meta">20:02 25/12</div></div></li>
+  <li><span class="n">4.</span><div class="t"><a href="http://vietstock.vn/2026/12/quan-ly-quy-viet-cat-doi-ten-thanh-tien-phong-tpcapital-737-1527458.htm">Quản lý quỹ Việt Cát đổi tên thành Tiên Phong (TPCapital)</a><div class="meta">18:08 25/12</div></div></li>
+  <li><span class="n">5.</span><div class="t"><a href="http://vietstock.vn/2026/12/xuat-nhap-khau-2026-2030-du-kien-dat-muc-tieu-tang-15-16nam-giam-phu-thuoc-mot-thi-truong-768-1527728.htm">Xuất nhập khẩu 2026-2030 dự kiến đặt mục tiêu tăng 15-16%/năm, giảm phụ thuộc một thị trường</a><div class="meta">18:05 25/12</div></div></li>
+  <li><span class="n">6.</span><div class="t"><a href="http://vietstock.vn/2026/12/vinatex-dieu-chinh-nhan-su-truoc-them-2027-214-1527723.htm"><b>VGT:</b> Vinatex điều chỉnh nhân sự trước thềm 2027</a><div class="meta">18:03 25/12</div></div></li>
+  <li><span class="n">7.</span><div class="t"><a href="http://vietstock.vn/2026/12/xuat-nhap-khau-tphcm-vuot-217-ty-usd-bai-toan-moi-tu-tuan-thu-va-noi-dia-hoa-768-1527633.htm">Xuất nhập khẩu TPHCM vượt 217 tỷ USD, bài toán mới từ tuân thủ và nội địa hóa</a><div class="meta">17:03 25/12</div></div></li>
+  <li><span class="n">8.</span><div class="t"><a href="http://vietstock.vn/2026/12/tu-nam-2027-thue-gtgt-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-758-1527639.htm">Từ năm 2027, thuế GTGT với nhiều hàng hóa, dịch vụ trở lại mức 10%</a><div class="meta">17:03 25/12</div></div></li>
+  <li><span class="n">9.</span><div class="t"><a href="http://vietstock.vn/2026/12/kienlongbank-len-ke-hoach-phat-hanh-toi-da-2000-ty-dong-trai-phieu-tang-von-cap-2-3118-1527585.htm"><b>KLB:</b> KienlongBank lên kế hoạch phát hành tối đa 2.000 tỷ đồng trái phiếu tăng vốn cấp 2</a><div class="meta">16:45 25/12</div></div></li>
+  <li><span class="n">10.</span><div class="t"><a href="http://vietstock.vn/2026/12/coimex-co-gi-khi-scic-dau-gia-343-von-739-1527230.htm">COIMEX có gì khi SCIC đấu giá 34,3% vốn?</a><div class="meta">15:09 25/12</div></div></li>
+  <li><span class="n">11.</span><div class="t"><a href="http://vietstock.vn/2026/12/my-cong-bo-muc-tro-cap-trong-vu-ra-soat-thue-chong-tro-captom-nuoc-am-dong-lanh-cua-viet-nam-768-1527409.htm">Mỹ công bố mức trợ cấp trong vụ rà soát thuế chống trợ cấp tôm nước ấm đông lạnh của Việt Nam</a><div class="meta">13:20 25/12</div></div></li>
+  <li><span class="n">12.</span><div class="t"><a href="http://vietstock.vn/2026/12/dragon-capital-lua-chon-doanh-nghiep-quan-trong-hon-du-doan-lai-suat-trong-nam-2027-757-1527439.htm">Dragon Capital: Lựa chọn doanh nghiệp quan trọng hơn dự đoán lãi suất trong năm 2027</a><div class="meta">12:52 25/12</div></div></li>
+</ol>
+<h3 class="src">VnEconomy</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://vneconomy.vn/chung-khoan-kafi-lanh-dao-dang-ky-mua-15-trieu-co-phieu-esop.htm">Chứng khoán Kafi: Lãnh đạo đăng ký mua 1,5 triệu cổ phiếu ESOP</a><div class="meta">18:24 25/12</div></div></li>
+  <li><span class="n">2.</span><div class="t"><a href="https://vneconomy.vn/mua-cuoi-mua-le-hoi-khong-cuu-duoc-loi-nhuan-pnj-co-the-lo-6500-ty-trong-quy-42026.htm"><b>PNJ:</b> Mùa cưới, mùa lễ hội không &quot;cứu&quot; được lợi nhuận, có thể lỗ 6.500 tỷ trong quý 4/2026?</a><div class="meta">14:14 25/12</div></div></li>
+  <li><span class="n">3.</span><div class="t"><a href="https://vneconomy.vn/uoc-tinh-loi-nhuan-13-ngan-hang-tang-153-trong-quy-42026-nhom-thuong-mai-co-phan-dan-dat.htm">Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt</a><div class="meta">09:04 25/12</div></div></li>
+  <li><span class="n">4.</span><div class="t"><a href="https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm">Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?</a><div class="meta">07:37 25/12</div></div></li>
+  <li><span class="n">5.</span><div class="t"><a href="https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm">Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu</a><div class="meta">13:45 24/12</div></div></li>
+  <li><span class="n">6.</span><div class="t"><a href="https://vneconomy.vn/dynam-capital-khong-the-du-bao-khi-nao-thi-truong-tang-toc-nhung-dinh-gia-dang-rat-re.htm">Dynam Capital: &quot;Không thể dự báo khi nào thị trường tăng tốc nhưng định giá đang rất rẻ&quot;</a><div class="meta">13:43 24/12</div></div></li>
+  <li><span class="n">7.</span><div class="t"><a href="https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm">Lợi nhuận ngành Điện: Cổ phiếu nào &quot;sáng&quot; nhất?</a><div class="meta">10:13 24/12</div></div></li>
+  <li><span class="n">8.</span><div class="t"><a href="https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm">Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead</a><div class="meta">10:09 24/12</div></div></li>
+</ol>
+<h3 class="src">Tin nhanh Chứng khoán</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHhtektucFp5cURXdEpyV2dhQ1RfQ1JJRVY0NUdGQ0t1d2xqNlBJYkJHbDA0ajI0SXVtbEVzcXhSbnVkZjlhemY3MTJhMEhyS0VRWllaSjR5dlRpajlwTHA5UDNMeUYySDhtMDduRUpFY2otampncVk2UW8zTVNHQTFwZkNEQVRfckxVSUJfY1JhVXVsc2hleTdyd0lnNzVaTTJrTU52RUV5b21uVlVHcWU0ZGR0S1ZFMzhuRUpsM1UtRHFLSDlLUTdoUV9rVTY5VVZfUkwySW9kU2J00gHYAUFVX3lxTFBLc3JIdGcyUmI2Y3Y3Z2V2VmRseE1MVU5BaGZJUHR6THFxZXB6UjdCbGlzZHY1QVVLQ3E1QVlyX1VZbkVRYlIyTVhlTUF6QXhBaGdlbXZqaHdYVlNraS1SSjRkLXB5NWd0enRLUGRKbHVTVGpBY0FPbDVmNUJCVC1iR01ZTm9LOGc3X3NQbVdhTnJpZFpUdy1MNVIyR19Ob3BOdUFpUzRieFBXeHBxMzVhYnhfN2ljWlY1VVVTYXRJZjd"><b>PLP:</b> Muốn thoái toàn bộ vốn công ty con trong lĩnh vực sản xuất sản phẩm từ Plastic</a><div class="meta">10:07 25/12</div></div></li>
+  <li><span class="n">2.</span><div class="t"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3Z2T0hDM2ZzUTJVc0tyQnAwSVJWSFdyd09LSmF1Si1kYWd0MHRxVFp1THRBXzYxQWJPSG9YVUhJVU12bTlMbFM3UXZvbHRCbEc2V0w2OVhrLW5VRE9SZEFrajdGYzNmVDhuVGRjT0RDUXBRY2NQdDk0V0Z1V1NNQy02Z28zUldNM1Z1M0p5TjZTenEtczRfV2kyMkNzbE4wRkJuUHpTeDFRZTTSAacBQVVfeXFMT0J1a21hamNzSXkzV3FrOWVLX2JKeXM1RkE1WjZoUTVhaFBwZmUxUzRlQmJ3YzNtN0xYWEZkLVpkUEdWYWUwZlBpNDl3ZmliVnpXMldocUdvZDR1eUs2T3NoYjBvQlJwQ2RQZHZCRWJTTkc5cE5vU1NjWlptQWNCSml3MVNyVEtHb3ZiSGFhdTNaTEJBMjhaZWFkaTdqTDZkZ2dWZkFnRVE?oc=5">Nhiều biến số trong lộ trình khai thác sân bay Long Thành</a><div class="meta">09:37 25/12</div></div></li>
+</ol>
+<h3 class="src">MarketTimes</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://markettimes.vn/chinh-thuc-chinh-phu-ban-hanh-quy-dinh-cac-truong-hop-se-tam-ngung-ap-dung-tam-hoan-xuat-canh-co-hieu-luc-tu-hom-nay-136794.html">Chính thức: Chính phủ ban hành quy định các trường hợp sẽ tạm ngưng áp dụng tạm hoãn xuất cảnh, có hiệu lực từ hôm nay</a><div class="meta">22:40 25/12</div></div></li>
+  <li><span class="n">2.</span><div class="t"><a href="https://markettimes.vn/mb-duoc-cap-giay-phep-thanh-lap-ngan-hang-thanh-vien-tai-trung-tam-tai-chinh-quoc-te-vifc-136780.html"><b>MBB:</b> Được cấp giấy phép thành lập ngân hàng thành viên tại Trung tâm tài chính quốc tế (VIFC)</a><div class="meta">19:03 25/12</div></div></li>
+  <li><span class="n">3.</span><div class="t"><a href="https://markettimes.vn/luxury-living-huy-dong-thanh-cong-4-100-ty-dong-trai-phieu-136752.html">Luxury Living huy động thành công 4.100 tỷ đồng trái phiếu</a><div class="meta">14:14 25/12</div></div></li>
+  <li><span class="n">4.</span><div class="t"><a href="https://markettimes.vn/kho-bau-544-trieu-tan-lon-nhat-dong-nam-a-tai-ha-tinh-co-dien-bien-moi-136737.html">&quot;Kho báu&quot; 544 triệu tấn lớn nhất Đông Nam Á tại Hà Tĩnh có diễn biến mới</a><div class="meta">10:15 25/12</div></div></li>
+  <li><span class="n">5.</span><div class="t"><a href="https://markettimes.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-1-35-trieu-co-phieu-136695.html"><b>NLG:</b> Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu</a><div class="meta">20:20 24/12</div></div></li>
+</ol>
+<h3 class="src">Bloomberg Businessweek VN</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://bbw.vn/loi-nhuan-tang-vi-sao-co-phieu-chua-khoi-sac-62513.html">Lợi nhuận tăng, vì sao cổ phiếu chưa khởi sắc?</a><div class="meta">18:30 24/12</div></div></li>
+</ol>
+<h3 class="src">VnBusiness</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://vnbusiness.vn//nhnn-du-kien-bom-gan-24500-ty-dong-truoc-them-nam-moi-2027.html">NHNN dự kiến bơm gần 24.500 tỷ đồng trước thềm năm mới 2027</a><div class="meta">17:47 25/12</div></div></li>
+</ol>
+<h3 class="src">Tiền Phong</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://tienphong.vn/gia-lon-hoi-xuong-duoi-50000-dongkg-post1906284.tpo">Giá lợn hơi xuống dưới 50.000 đồng/kg</a><div class="meta">17:24 25/12</div></div></li>
+  <li><span class="n">2.</span><div class="t"><a href="https://tienphong.vn/hon-3700-nhan-vien-ngan-hang-mat-viec-vi-ai-post1906260.tpo">Hơn 3.700 nhân viên ngân hàng mất việc vì AI</a><div class="meta">17:22 25/12</div></div></li>
+  <li><span class="n">3.</span><div class="t"><a href="https://tienphong.vn/bsppt-lap-ky-luc-doanh-thu-tang-hon-gap-doi-so-voi-nam-2025-post1906274.tpo">BSPPT lập kỷ lục doanh thu, tăng hơn gấp đôi so với năm 2025</a><div class="meta">14:47 25/12</div></div></li>
+</ol>
+<h3 class="src">HOSE</h3>
+<ol class="news">
+  <li><span class="n">1.</span><div class="t"><a href="https://api.hsx.vn/tin-tuc/tpc-quyet-dinh-ve-viec-thay-doi-dang-ky-niem-yet/2524704"><b>TPC:</b> Quyết định về việc thay đổi đăng ký niêm yết</a><div class="meta">19:32 25/12</div></div></li>
+  <li><span class="n">2.</span><div class="t"><a href="https://api.hsx.vn/tin-tuc/dsh-thong-bao-ngay-dkcc-chao-ban-them-cp-ra-cong-chung-cho-co-dong-hien-huu/2524702"><b>DSH:</b> Thông báo ngày ĐKCC chào bán thêm cổ phiếu ra công chúng cho cổ đông hiện hữu</a><div class="meta">19:27 25/12</div></div></li>
+  <li><span class="n">3.</span><div class="t"><a href="https://api.hsx.vn/tin-tuc/vpx-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung/2524699"><b>VPX:</b> Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng</a><div class="meta">19:22 25/12</div></div></li>
+</ol>
+<!-- END:VIETNAM -->
+</section>
+
+<section id="phap-ly">
+  <h2>IV. 🚨 Pháp lý – Thanh tra – Khởi tố</h2>
+  <p class="sec-note">Xếp theo báo · ưu tiên doanh nghiệp lớn, vụ án lớn</p>
+<!-- BEGIN:LEGAL -->
+<h3 class="src">CafeF</h3>
+<ol class="news">
+  <li class="legal"><span class="n">1.</span><div class="t"><a href="https://cafef.vn/cuu-tong-giam-doc-vtm-dung-52-ty-dong-nhan-hoi-lo-vao-muc-dich-ca-nhan-188261225165732845.chn">🚨 Cựu Tổng giám đốc VTM dùng 52 tỷ đồng nhận hối lộ vào mục đích cá nhân</a><div class="meta">17:55 25/12</div></div></li>
+  <li class="legal"><span class="n">2.</span><div class="t"><a href="https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn">🚨 <b>DRC:</b> Thành viên HĐQT Lê Hoàng Khánh Nhựt bị khởi tố về tội tham ô tài sản</a><div class="meta">14:33 25/12</div></div></li>
+  <li class="legal"><span class="n">3.</span><div class="t"><a href="https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn">🚨 Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân</a><div class="meta">15:54 24/12</div></div></li>
+  <li class="legal"><span class="n">4.</span><div class="t"><a href="https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn">🚨 Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA</a><div class="meta">15:13 24/12</div></div></li>
+</ol>
+<h3 class="src">Vietstock</h3>
+<ol class="news">
+  <li class="legal"><span class="n">1.</span><div class="t"><a href="http://vietstock.vn/2026/12/pvfcco-nghiem-tuc-thuc-hien-ket-luan-cua-thanh-tra-chinh-phu-737-1526900.htm">🚨 <b>DPM:</b> Nghiêm túc thực hiện Kết luận của Thanh tra Chính phủ</a><div class="meta">08:41 24/12</div></div></li>
+</ol>
+<h3 class="src">VnEconomy</h3>
+<ol class="news">
+  <li class="legal"><span class="n">1.</span><div class="t"><a href="https://vneconomy.vn/thanh-tra-chinh-phu-ket-luan-loat-vi-pham-cua-handico.htm">🚨 Thanh tra Chính phủ kết luận loạt vi phạm của Handico</a><div class="meta">20:23 24/12</div></div></li>
+</ol>
+<h3 class="src">Tin nhanh Chứng khoán</h3>
+<ol class="news">
+  <li class="legal"><span class="n">1.</span><div class="t"><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWJBRk5vY2p1d3FRbEFaTGpxNjFpMVpwbmlHUVhnSHJpQ2JjNzB4Z0Q3WGdBVWRvVlJwWUgzMWU4V21neEZvaE1RNEtCaTNSR2tsdEJRVmc0RlVUdnNzWjRxZnVkSF9HWUxVWklWNkl6d1NLeHJVS09zWjJ5Vzh2Y0VHUUYzUDFiM3Z1VjU4UHVTLWVMdHUxdzhEZ2VCWU05M2N1ZW5raVJvd0o2U0JJREF5MkhseU1BaVVRRjRkT0VudVZybmhVazBGb0JGQk3SAcsBQVVfeXFMTS1JcmpTaG0tNUpaQzdFN2ZJbk5aQ2w4Z1ZsZmNWTElnVnBncEo4Y0J4enFMcnpIWDIteWhocHFBNzYxSWNycDRxMjY3TXdpbElRSmNSRHRZaFVfQWFhS1hzVmN5cjlUd1FmRGc5Y2pQbGNJNkE1WnZGVVViX3N2aDQ4Q2dESjFobldIZmRaNm9WY0F4NzAwYkk0Y2xadkd6MUdtMUtWZ1FGTTZ2cDBybXdIM0NWMDlZYTJtUjB6eXFRUVVmYXFtLVlVcjQ?oc=">🚨 Chứng khoán Capital bị xử phạt 200 triệu đồng do vi phạm quy định về hạn chế cho vay</a><div class="meta">10:03 24/12</div></div></li>
+</ol>
+<h3 class="src">Tiền Phong</h3>
+<ol class="news">
+  <li class="legal"><span class="n">1.</span><div class="t"><a href="https://tienphong.vn/vu-vingroup-thang-kien-tai-my-khong-ai-co-quyen-tu-dat-minh-len-tren-phap-luat-post1906224.tpo">🚨 <b>VIC:</b> Vingroup thắng kiện tại Mỹ, &quot;không ai có quyền tự đặt mình lên trên pháp luật&quot;</a><div class="meta">12:57 25/12</div></div></li>
+</ol>
+<h3 class="src">VnExpress</h3>
+<ol class="news">
+  <li class="legal"><span class="n">1.</span><div class="t"><a href="https://vnexpress.net/toa-tuyen-5-an-chung-than-trong-vu-bds-nhat-nam-lua-5-000-ty-dong-5160060.html">🚨 Tòa tuyên 5 án chung thân trong vụ bất động sản Nhật Nam lừa 5.000 tỷ đồng</a><div class="meta">15:48 25/12</div></div></li>
+  <li class="legal"><span class="n">2.</span><div class="t"><a href="https://vnexpress.net/cuu-bi-thu-binh-duong-tran-van-nam-bi-cao-buoc-uu-ai-doanh-nghiep-than-quen-5160105.html">🚨 Cựu Bí thư Bình Dương Trần Văn Nam bị cáo buộc &quot;ưu ái&quot; doanh nghiệp thân quen</a><div class="meta">13:08 25/12</div></div></li>
+</ol>
+<!-- END:LEGAL -->
+</section>
+
+<section id="chot-quyen">
+  <h2>📅 Lịch chốt quyền cổ tức</h2>
+  <table>
+    <thead><tr><th>Mã</th><th>Sự kiện</th><th class="num">Ngày ĐKCC</th></tr></thead>
+    <tbody>
+<!-- BEGIN:DIVIDENDS -->
+<tr><td><b>KSV</b></td><td>Chi cổ tức tiền mặt hơn 514 tỷ đồng</td><td class="num">30/12</td></tr>
+<tr><td><b>PTM</b></td><td>Cổ tức tiền mặt 10% (1.000 đồng/cổ phiếu)</td><td class="num">30/12</td></tr>
+<tr><td><b>DSH</b></td><td>Chào bán thêm cổ phiếu cho cổ đông hiện hữu, giá 10.000 đồng/cổ phiếu</td><td class="num">31/12</td></tr>
+<!-- END:DIVIDENDS -->
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  Bản tin điểm tin tự động, tổng hợp từ nguồn công khai có dẫn link gốc — chỉ mang tính tham khảo, không phải khuyến nghị đầu tư.<br>
+<!-- BEGIN:PREVLINK -->
+<a class="prev-link" href="archive/2026-12-25.html">← Bản tin hôm trước</a>
+<!-- END:PREVLINK -->
+</footer>
+
+</div>
+<script>
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  var saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
+  function cur() {
+    return root.dataset.theme ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  }
+  function paint() { btn.textContent = cur() === 'dark' ? '☀️' : '🌙'; }
+  btn.addEventListener('click', function () {
+    var next = cur() === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>
