@@ -191,5 +191,44 @@
    "link": null
   }
  ],
- "content_sha": "f341e3e55f954e2687ee5afc52328d0e80d24104c77f83453ba9facd011bcb73"
+ "content_sha": "f341e3e55f954e2687ee5afc52328d0e80d24104c77f83453ba9facd011bcb73",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "09d8bc19c187aa70efa025e65b852e3fdb56ea70",
+   "published_at": "2026-12-27T06:36:37+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "357",
+   "sent_at": "2026-12-27T06:36:38+07:00",
+   "content_sha": "f341e3e55f954e2687ee5afc52328d0e80d24104c77f83453ba9facd011bcb73",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "357",
+     "sent_at": "2026-12-27T06:36:38+07:00",
+     "content_sha": "f341e3e55f954e2687ee5afc52328d0e80d24104c77f83453ba9facd011bcb73"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "1b235b3f4f207a792336",
+   "sent_at": "2026-12-27T06:36:39+07:00",
+   "content_sha": "f341e3e55f954e2687ee5afc52328d0e80d24104c77f83453ba9facd011bcb73",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "1b235b3f4f207a792336",
+     "sent_at": "2026-12-27T06:36:39+07:00",
+     "content_sha": "f341e3e55f954e2687ee5afc52328d0e80d24104c77f83453ba9facd011bcb73"
+    }
+   ]
+  }
+ }
 }
