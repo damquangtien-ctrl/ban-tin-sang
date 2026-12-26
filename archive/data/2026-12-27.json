@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-27",
+ "dividends": [],
+ "edition": "sunday",
+ "highlights": [
+  {
+   "source": "VN Wall Street",
+   "text": "Trump: vấn đề lớn nhất của kinh tế Mỹ là Fed và lãi suất, muốn hạ xuống thấp nhất thế giới"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Nvidia sẽ tự xây mô hình AI nền tảng, cạnh tranh trực tiếp với OpenAI, Anthropic và Google"
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Nga nối lại tên lửa tấn công Ukraine bằng tên lửa đạn đạo Triều Tiên sau khi ngừng bắn Giáng sinh kết thúc"
+  },
+  {
+   "source": "Thị trường",
+   "text": "Chứng khoán Mỹ tăng nhẹ phiên cuối tuần: S&P 500 +0,71%, Dow +0,86%, Nasdaq +0,63%; dầu giảm, vàng tăng"
+  }
+ ],
+ "legal": [],
+ "market_data": {
+  "domestic": [
+   {
+    "change": null,
+    "direction": null,
+    "label": "VN-Index",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "HNX-Index",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Khối ngoại (HOSE)",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.100"
+   }
+  ],
+  "summary": "Chứng khoán Mỹ tăng nhẹ trong phiên giao dịch cuối tuần trước Giáng sinh: S&P 500 tăng 0,71%, Dow Jones tăng 0,86%, Nasdaq tăng 0,63%. Giá dầu giảm (WTI -0,81%, Brent -2,99%) trong khi vàng tăng 0,78% và Bitcoin giảm 1,21%. Thị trường chứng khoán Việt Nam nghỉ giao dịch cuối tuần; đây là ấn bản Chủ Nhật rút gọn, chỉ cập nhật tin thế giới.",
+  "tiles": [
+   {
+    "change_pct": 0.71,
+    "label": "S&P 500",
+    "value": "7.430,9"
+   },
+   {
+    "change_pct": 0.86,
+    "label": "Dow Jones",
+    "value": "50.539,2"
+   },
+   {
+    "change_pct": 0.63,
+    "label": "Nasdaq",
+    "value": "25.187,2"
+   },
+   {
+    "change_pct": -0.81,
+    "label": "Dầu WTI",
+    "value": "80,6 USD"
+   },
+   {
+    "change_pct": -2.99,
+    "label": "Dầu Brent",
+    "value": "87,9 USD"
+   },
+   {
+    "change_pct": 0.78,
+    "label": "Vàng thế giới",
+    "value": "3.647 USD"
+   },
+   {
+    "change_pct": -1.21,
+    "label": "Bitcoin",
+    "value": "49.252 USD"
+   },
+   {
+    "change_pct": -0.23,
+    "label": "DXY",
+    "value": "106,12"
+   }
+  ]
+ },
+ "vietnam": [],
+ "world": [
+  {
+   "ref": "tg-vnwallstreet:421240",
+   "title": "Trump: Vấn đề lớn nhất của kinh tế Mỹ là Fed và lãi suất, cần đưa lãi suất xuống thấp nhất thế giới",
+   "translated": false,
+   "original_title": "🔴 Ông Trump: Vấn đề lớn nhất là Fed và lãi suất Ông Donald J. Trump tuyên bố vấn đề lớn nhất không phải là Trung Quốc mà là Fed cùng các đợt tăng lãi suất \"vô lý\". Ông cho rằng Mỹ nên có lãi suất thấp nhất thế giới, qua đó nhanh chóng giảm nợ và chi phí. Xem bài trên Truth Social #Fed #lãi_suất #kinh_tế_Mỹ",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:18710ba668",
+   "title": "Thống đốc BoC Macklem: Mọi khả năng điều chỉnh lãi suất của Canada đều đang để ngỏ",
+   "translated": true,
+   "original_title": "Every Canada Rate Move ‘Is Live,’ Macklem Tells Globe and Mail",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail"
+  },
+  {
+   "ref": "tg-marketfeed:1102076",
+   "title": "CEO Nvidia Jensen Huang: Nvidia sẽ tự xây mô hình AI nền tảng, cạnh tranh trực tiếp với OpenAI, Anthropic và Google",
+   "translated": true,
+   "original_title": "$NVDA $ANT $GOOGL JENSEN HUANG SAYS NVIDIA PLANS TO BUILD ITS OWN FRONTIER AI MODELS, PUTTING IT IN DIRECT COMPETITION WITH OPENAI, ANTHROPIC AND GOOGLE - KALSHI ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102063",
+   "title": "Tổng thống Zelensky: Nga dùng tên lửa đạn đạo Triều Tiên tấn công nhà máy điện ở Kyiv sau khi lệnh ngừng bắn Giáng sinh kết thúc",
+   "translated": true,
+   "original_title": "ZELENSKYY: RUSSIA USED NORTH KOREAN BALLISTIC MISSILES TODAY TO TARGET A POWER PLANT IN KYIV. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421237",
+   "title": "Quân đội Ba Lan: Máy bay không người lái của Nga xâm phạm không phận Ba Lan lúc 19h24, nghi do tác chiến điện tử từ Ukraine",
+   "translated": false,
+   "original_title": "▫️ Quân đội Ba Lan nói rằng máy bay không người lái của Nga xâm phạm không phận Ba Lan Quân đội Ba Lan cho biết: vào lúc 19 giờ 24 phút hôm nay, một máy bay không người lái của Nga đã xâm phạm không phận Ba Lan. Kết quả điều tra sơ bộ cho thấy vật thể bay này tiến vào không phận Ba Lan có khả năng cao là do bị nhiễu bởi các biện pháp tác chiến điện tử của Ukraine.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102072",
+   "title": "Israel xác nhận không kích nhằm vào Tham mưu trưởng Hezbollah tại Lebanon",
+   "translated": true,
+   "original_title": "ISRAELI MILITARY OFFICIAL: MILITARY TARGETED HEZBOLLAH CHIEF OF STAFF BILAL ABU ISSA ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:44c6f158d7",
+   "title": "Hơn chục máy bay tiếp dầu của Không quân Mỹ hạ cánh xuống Florida giữa lúc căng thẳng Mỹ - Cuba leo thang",
+   "translated": true,
+   "original_title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald"
+  },
+  {
+   "ref": "tg-marketfeed:1102051",
+   "title": "Saudi Arabia chặn 4 tàu chở hàng tiếp tế cho cảng do lực lượng Houthi kiểm soát",
+   "translated": true,
+   "original_title": "SAUDI ARABIA: FOUR SHIPS SMUGGLING SUPPLIES TO A PORT UNDER HOUTHI CONTROL WERE INTERCEPTED. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102056",
+   "title": "Goldman Sachs: Những cổ phiếu này quá hấp dẫn để bỏ qua trong năm 2027",
+   "translated": true,
+   "original_title": "GOLDMAN SACHS SAYS THESE STOCKS ARE TOO ATTRACTIVE TO IGNORE IN 2027 - CNBC ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102053",
+   "title": "Giá nhà thực toàn cầu trải qua chuỗi giảm dài nhất kể từ năm 2008",
+   "translated": true,
+   "original_title": "GLOBAL REAL HOUSE PRICES SUFFER LONGEST LOSING STREAK SINCE 2008 - FT ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421238",
+   "title": "Trump ký Đạo luật Nông nghiệp, Thực phẩm và An ninh Quốc gia 2026",
+   "translated": false,
+   "original_title": "🔴 Trump ký Đạo luật Nông nghiệp, Thực phẩm và An ninh Quốc gia 2026 Ông Donald J. Trump thông báo đã ký Đạo luật Nông nghiệp, Thực phẩm và An ninh Quốc gia năm 2026, kèm liên kết video trên YouTube. Xem bài trên Truth Social #nông_nghiệp #an_ninh_quốc_gia #lập_pháp",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102052",
+   "title": "Hơn 50 công ty thanh toán Trung Quốc bị tấn công mạng bằng AI, tin tặc đánh cắp hàng triệu nhân dân tệ",
+   "translated": true,
+   "original_title": "JUST IN: 🇨🇳 OVER 50 CHINESE PAYMENT FIRMS HIT BY AI CYBERATTACK AS HACKERS STEAL MILLIONS OF YUAN. ...",
+   "link": null
+  }
+ ],
+ "content_sha": "f341e3e55f954e2687ee5afc52328d0e80d24104c77f83453ba9facd011bcb73"
+}
