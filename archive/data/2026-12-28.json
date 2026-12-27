@@ -659,5 +659,44 @@
    "link": "https://bbw.vn/tuong-lai-cong-nghe-my-nam-2027-se-ra-sao-62537.html"
   }
  ],
- "content_sha": "0cf9ea0d95cf691a960650e2168053495ef4f98f197a76589a7e2813fba03f5e"
+ "content_sha": "0cf9ea0d95cf691a960650e2168053495ef4f98f197a76589a7e2813fba03f5e",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "8624725b5a0f65d9d01225c2565357ec041bc97c",
+   "published_at": "2026-12-28T06:46:07+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "358",
+   "sent_at": "2026-12-28T06:46:08+07:00",
+   "content_sha": "0cf9ea0d95cf691a960650e2168053495ef4f98f197a76589a7e2813fba03f5e",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "358",
+     "sent_at": "2026-12-28T06:46:08+07:00",
+     "content_sha": "0cf9ea0d95cf691a960650e2168053495ef4f98f197a76589a7e2813fba03f5e"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "6660f12d9e63aa3af375",
+   "sent_at": "2026-12-28T06:46:10+07:00",
+   "content_sha": "0cf9ea0d95cf691a960650e2168053495ef4f98f197a76589a7e2813fba03f5e",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "6660f12d9e63aa3af375",
+     "sent_at": "2026-12-28T06:46:10+07:00",
+     "content_sha": "0cf9ea0d95cf691a960650e2168053495ef4f98f197a76589a7e2813fba03f5e"
+    }
+   ]
+  }
+ }
 }
