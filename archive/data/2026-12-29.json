@@ -1,0 +1,551 @@
+{
+ "date": "2026-12-29",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "VN-Index",
+   "text": "VN-Index giảm 16,2 điểm (-1,03%) còn 1.556,94 điểm trong phiên đầu tuần, khối ngoại vẫn mua ròng gần 177 tỷ đồng"
+  },
+  {
+   "source": "Thị trường quốc tế",
+   "text": "Mỹ không kích Cuba, căng thẳng thương mại chip Mỹ-Trung leo thang khiến chứng khoán Mỹ và vàng đồng loạt giảm, USD tăng giá"
+  },
+  {
+   "source": "VnEconomy",
+   "text": "299 mã cổ phiếu HNX chính thức chuyển sang giao dịch tại HOSE, HNX-Index dừng tính toán từ 28/12"
+  },
+  {
+   "source": "Vietstock",
+   "text": "Chủ tịch Đoàn Nguyên Đức đăng ký mua thêm 50 triệu cổ phiếu HAG"
+  },
+  {
+   "source": "CafeF",
+   "text": "Việt Nam chính thức cấp phép sàn giao dịch tài sản mã hóa đầu tiên"
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "vietstock:cbfb65ce5b",
+     "title": "HTG: Bị xử phạt và truy thu gần 766 triệu"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:6299fe970e",
+     "title": "Thanh tra Chính phủ phát hiện 8 doanh nghiệp, tổ chức làm giả 718 hồ sơ, tài liệu quan trắc môi trường"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "-16,2 điểm (-1,03%)",
+    "direction": "down",
+    "label": "VN-Index",
+    "value": "1.556,94 điểm"
+   },
+   {
+    "change": "+1,48 điểm (+0,61%)",
+    "direction": "up",
+    "label": "HNX-Index",
+    "value": "245,72 (phiên cuối 23/12)"
+   },
+   {
+    "change": "+5,9% so với phiên trước",
+    "direction": "up",
+    "label": "Thanh khoản HOSE",
+    "value": "~13.802 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng ~177 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "Bán 26.160 · Mua CK 25.780"
+   }
+  ],
+  "summary": "Phố Wall đóng cửa phiên 28/12 giảm điểm sau vụ Mỹ không kích Cuba và căng thẳng thương mại chip Mỹ-Trung leo thang, với Dow Jones giảm 0,11%, S&P 500 giảm 0,16% và Nasdaq giảm 0,38%; USD mạnh lên trong khi vàng giảm về 3.610 USD/ounce. Dầu Brent và WTI đồng loạt giảm, lần lượt mất 3,03% và 0,99%. Trong nước, VN-Index giảm 16,2 điểm (-1,03%) xuống 1.556,94 điểm trong phiên đầu tuần, thanh khoản HOSE đạt khoảng 13.802 tỷ đồng, tăng 5,9% so với phiên trước, trong khi khối ngoại mua ròng khoảng 177 tỷ đồng. HNX-Index chính thức dừng tính toán từ 28/12 sau khi gần 300 mã cổ phiếu HNX chuyển sang giao dịch tại HOSE.",
+  "tiles": [
+   {
+    "change_pct": -0.16,
+    "label": "S&P 500",
+    "value": "7.419,0"
+   },
+   {
+    "change_pct": -0.11,
+    "label": "Dow Jones",
+    "value": "50.481,9"
+   },
+   {
+    "change_pct": -0.38,
+    "label": "Nasdaq",
+    "value": "25.090,6"
+   },
+   {
+    "change_pct": -0.99,
+    "label": "Dầu WTI",
+    "value": "80,1 USD"
+   },
+   {
+    "change_pct": -3.03,
+    "label": "Dầu Brent",
+    "value": "88,0 USD"
+   },
+   {
+    "change_pct": -1.01,
+    "label": "Vàng thế giới",
+    "value": "3.610 USD"
+   },
+   {
+    "change_pct": -0.37,
+    "label": "Bitcoin",
+    "value": "49.053 USD"
+   },
+   {
+    "change_pct": 0.34,
+    "label": "DXY",
+    "value": "106,42"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:a0a95a67ce",
+     "title": "Gần 10 năm mới có một doanh nghiệp FDI lên sàn chứng khoán Việt Nam: Làm gần 4 tỷ chiếc đinh, ốc vít, bán cho cả Samsung, VinFast, thu hơn 550 tỷ đồng/năm"
+    },
+    {
+     "ref": "cafef:160e6e061f",
+     "title": "CTCK chỉ tên 3 nhóm cổ phiếu đang được \"ưu ái\""
+    },
+    {
+     "ref": "cafef:df3cda6962",
+     "title": "\"Diễn biến lạ\" ở cổ phiếu ngân hàng tăng dựng đứng 170% trong 1 tháng"
+    },
+    {
+     "ref": "cafef:3953dfff1a",
+     "title": "Chứng khoán Châu Á 2026: Nơi thăng hoa, nơi chìm sâu, Việt Nam ở đâu?"
+    },
+    {
+     "ref": "cafef:f1741dcef7",
+     "title": "GAS: PV Gas khởi công kho cảng khí hóa lỏng lớn nhất cả nước hơn 30.000 tỷ đồng, đắp 1,5 km đê chắn sóng, đón được tàu 123.000 tấn"
+    },
+    {
+     "ref": "cafef:3dcb4ff5c8",
+     "title": "BAB: Cổ phiếu BacABank nằm sàn, \"trắng bên mua\" trong ngày đầu lên sàn HoSE"
+    },
+    {
+     "ref": "cafef:9b17175d26",
+     "title": "TVC: Không hoàn tất mua cổ phiếu TVB như đăng ký"
+    },
+    {
+     "ref": "cafef:2f9c96605d",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp"
+    },
+    {
+     "ref": "cafef:66ad85cee2",
+     "title": "Chính thức: Việt Nam có sàn tài sản mã hóa đầu tiên được cấp phép hoạt động"
+    },
+    {
+     "ref": "cafef:94231b50ac",
+     "title": "ACV: Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?"
+    },
+    {
+     "ref": "cafef:0febc7378d",
+     "title": "VJC: VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?"
+    },
+    {
+     "ref": "cafef:2b418f6912",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán"
+    },
+    {
+     "ref": "cafef:a3ccd2abc0",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới"
+    },
+    {
+     "ref": "cafef:c161211df2",
+     "title": "Vinachem đổi tên và những con số bất ngờ: Bớt 0,1 mm làm lợi gần 8 tỷ đồng, cải tiến lò tiết kiệm gần 2.800 tấn than và gần 1 triệu kWh điện"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:e55c54b852",
+     "title": "Cổ phiếu chứng khoán hút tiền, bất động sản ngược chiều"
+    },
+    {
+     "ref": "vietstock:2d597993d3",
+     "title": "Thuế VAT trở lại 10% từ năm 2027: Chuyển sang chính sách hỗ trợ có trọng tâm"
+    },
+    {
+     "ref": "vietstock:98e45ba8a6",
+     "title": "NLG: Thêm thành viên HĐQT Nam Long đăng ký mua cổ phiếu NLG"
+    },
+    {
+     "ref": "vietstock:227450d73b",
+     "title": "KLB: Ba thành viên HĐQT KienlongBank xin từ nhiệm, ngân hàng bước vào giai đoạn chuyển đổi mô hình tổ chức"
+    },
+    {
+     "ref": "vietstock:2e3141e912",
+     "title": "Góc nhìn 29/12: Áp lực bán có thể đến ngay đầu phiên"
+    },
+    {
+     "ref": "vietstock:5c5d6c2a49",
+     "title": "PDV: Tiếp tục chào bán 12,4 triệu cổ phiếu \"ế\" để tài trợ kế hoạch mở rộng đội tàu"
+    },
+    {
+     "ref": "vietstock:aa9806b472",
+     "title": "TNG: \"Trùm may mặc\" Thái Nguyên tạm ứng cổ tức đợt 3 bằng tiền"
+    },
+    {
+     "ref": "vietstock:28d0d547e9",
+     "title": "TPHCM thông qua thêm 23 khu đất làm nhà ở thương mại thí điểm, vốn đăng ký hơn 33.500 tỷ"
+    },
+    {
+     "ref": "vietstock:097fdeb4d8",
+     "title": "SBBS: Muốn thay đổi kế hoạch tăng vốn vừa mới thông qua"
+    },
+    {
+     "ref": "vietstock:672aa43c0d",
+     "title": "HAG: Chủ tịch Đoàn Nguyên Đức đăng ký mua thêm 50 triệu cổ phiếu HAG"
+    },
+    {
+     "ref": "vietstock:9d2701498a",
+     "title": "TTC Land hoàn tất nhận chuyển nhượng 51% cổ phần Tín Nghĩa - Á Châu"
+    },
+    {
+     "ref": "vietstock:370efdd494",
+     "title": "OCB: Bổ nhiệm và tái bổ nhiệm Phó Tổng Giám đốc"
+    },
+    {
+     "ref": "vietstock:0860ac081c",
+     "title": "QNS: Đường Quảng Ngãi sắp tạm ứng cổ tức đợt 2, cổ đông lớn dự thu hàng chục tỷ"
+    },
+    {
+     "ref": "vietstock:c353bbe691",
+     "title": "STB: Bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng Giám đốc Sacombank"
+    },
+    {
+     "ref": "vietstock:e69758bbde",
+     "title": "KDH: TPHCM thông qua thu hồi 133 ha đất Tân Tạo để thanh toán dự án BT Mả Lạng của Khang Điền"
+    },
+    {
+     "ref": "vietstock:061121dd3b",
+     "title": "HAH: Dự chi 71 triệu USD đóng thêm 2 tàu container"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:2c532367a6",
+     "title": "Sunshine Group vào bảng Prime Board của HoSE: Vốn hóa gần 2,3 tỷ USD, đón chu kỳ bàn giao hàng chục ngàn sản phẩm trong 3 năm tới"
+    },
+    {
+     "ref": "vneconomy:ca032d1e9f",
+     "title": "Quỹ trái phiếu hụt hơi trước lãi suất tiết kiệm: 10/28 quỹ có hiệu suất thấp hơn gửi ngân hàng"
+    },
+    {
+     "ref": "vneconomy:f4f2cba6ff",
+     "title": "\"Cơn khát\" điện trong năm 2027: Việt Nam cần thêm 42 tỷ kWh, nhiệt điện đứng trước cơ hội lớn"
+    },
+    {
+     "ref": "vneconomy:59f7c2d067",
+     "title": "Một năm đầy biến động tại thị trường chứng khoán \"nóng\" nhất thế giới"
+    },
+    {
+     "ref": "vneconomy:26f8df9732",
+     "title": "Dragon Capital: \"Có những cơ hội hiếm khi xuất hiện, chúng tôi đang tập trung giải ngân\""
+    },
+    {
+     "ref": "vneconomy:d6a2872da1",
+     "title": "10,2 triệu tỷ tiền gửi trước ngã rẽ quý 1/2027: Tiếp tục gửi với lãi suất hạ nhiệt hay mua cổ phiếu giá rẻ?"
+    },
+    {
+     "ref": "vneconomy:d8f1f82f73",
+     "title": "Dòng tiền quá yếu, cổ phiếu HNX chuyển sàn khó thay đổi cục diện điểm số"
+    },
+    {
+     "ref": "vneconomy:92ce0ac6d9",
+     "title": "299 mã cổ phiếu HNX chính thức chuyển sang HOSE"
+    },
+    {
+     "ref": "vneconomy:02c2d0f222",
+     "title": "Gần 38.600 tỷ đồng bị rút khỏi các quỹ đầu tư trong 11 tháng, ETF trở thành tâm điểm tháo vốn"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:9b615bb85b",
+     "title": "LCG: Dừng tham gia liên danh triển khai dự án quy mô 198 ha tại Thái Nguyên"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:cf08c3c288",
+     "title": "Lãi suất trái phiếu doanh nghiệp neo cao"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:6b6ea66e46",
+     "title": "HoREA chỉ ra những thách thức với doanh nghiệp địa ốc"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:ccbc9bcd8e",
+     "title": "Xuất khẩu phân bón tăng gần 70%, lần đầu vượt 1,4 tỷ USD"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:fef4c66cd2",
+     "title": "C47: Bên liên quan Chủ tịch HĐQT tiếp tục đăng ký mua 1 triệu cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e3204d51a7",
+     "title": "HDC: Được xác định hơn 72 tỷ đồng tiền sử dụng đất tại dự án The Light City"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:b56d0c1440",
+     "title": "PNJ: Giảm sàn"
+    },
+    {
+     "ref": "markettimes:fd7f7a8345",
+     "title": "Sau ông Nguyễn Đăng Quang, thêm một doanh nhân Việt vừa rớt khỏi danh sách tỷ phú USD"
+    },
+    {
+     "ref": "markettimes:aa7eebfe80",
+     "title": "Nghịch lý huy động vốn 2026: Lãi suất điều hành giữ nguyên, chi phí vay vẫn neo cao"
+    },
+    {
+     "ref": "markettimes:871f9a3f72",
+     "title": "Ngay trong tuần này, loạt chính sách mới về thuế, tiền lương, BHXH... sẽ chính thức có hiệu lực, người lao động lưu ý!"
+    },
+    {
+     "ref": "markettimes:21c0ba83d6",
+     "title": "Núi tiền \"khổng lồ\" đang chờ thời điểm đổ bộ thị trường chứng khoán"
+    },
+    {
+     "ref": "markettimes:380db0d36c",
+     "title": "MB Global vốn 3.000 tỷ đồng chính thức được cấp phép, tiên phong gia nhập VIFC - HCMC"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:8a9b48a2eb",
+     "title": "Cục Hàng không yêu cầu siết quản lý giá vé, hạn chế chậm hủy chuyến dịp Tết"
+    },
+    {
+     "ref": "vnbusiness:8b2bde4bc0",
+     "title": "Roman E&C: Lãi trái phiếu 540 tỷ đồng gấp 105 lần lợi nhuận năm 2025"
+    },
+    {
+     "ref": "vnbusiness:8665e85e1d",
+     "title": "Vatgia.com chính thức dừng hoạt động sau gần 20 năm"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:53ccf8463c",
+     "title": "Vì sao doanh nghiệp xăng dầu lãi kỷ lục?"
+    },
+    {
+     "ref": "ti-n-phong:e6886f33c9",
+     "title": "QNP: Cảng Quy Nhơn lập kỷ lục kép về sản lượng năm 2026"
+    },
+    {
+     "ref": "ti-n-phong:adc8750ffa",
+     "title": "Biến động nhân sự cấp cao tại nhiều ngân hàng"
+    },
+    {
+     "ref": "ti-n-phong:fc626d777a",
+     "title": "Chứng khoán \"đỏ lửa\" phiên đầu tuần, 70 mã nằm sàn"
+    },
+    {
+     "ref": "ti-n-phong:f2f48cd44c",
+     "title": "BSR: Lập ba kỷ lục trong năm 2026, kiến tạo động lực tăng trưởng dài hạn"
+    },
+    {
+     "ref": "ti-n-phong:c016b5e3e2",
+     "title": "Lãnh đạo doanh nghiệp đua nhau mua cổ phiếu dịp cuối năm"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "th-i-b-o-ng-n-h-ng:fdc406a7c8",
+     "title": "153 cổ phiếu vào bảng chính: Ngân hàng áp đảo, nhiều \"ông lớn\" lỡ hẹn"
+    }
+   ],
+   "source": "Thời báo Ngân hàng"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:ade8577dfe",
+     "title": "OCB: Báo cáo kết quả giao dịch cổ phiếu của người có liên quan đến người nội bộ Nguyễn Việt Triều"
+    },
+    {
+     "ref": "hose:be464ab20d",
+     "title": "TCH: Báo cáo thay đổi sở hữu của nhóm nhà đầu tư nước ngoài có liên quan là cổ đông lớn"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "tg-marketfeed:1102598",
+   "title": "Hãng tin Saba (do Houthi kiểm soát): Ít nhất 10 người thiệt mạng trong cuộc không kích của Saudi Arabia vào Mocha, Yemen",
+   "translated": true,
+   "original_title": "YEMEN'S HOUTHI-RUN SABA NEWS AGENCY: AT LEAST 10 KILLED IN SAUDI STRIKE ON YEMEN'S MOCHA, NO IMMEDIATE RIYADH RESPONSE ...",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111123",
+   "title": "Hai tàu chở dầu trúng đạn gần Oman tại eo biển Hormuz, thử thách sự bình tĩnh của thị trường dầu",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Hai tàu chở dầu trúng đạn gần Oman tại eo biển Hormuz, thử thách sự bình tĩnh của thị trường dầu Chi tiết xem tại: https://dubaotiente.net/tieu-diem/hai-tau-cho-dau-trung-dan-gan-oman-tai-eo-bien-hormuz-115733.html",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:429fa7e5b9",
+   "title": "Tin tức và phân tích mới nhất về thị trường dầu ngày 29/12",
+   "translated": true,
+   "original_title": "Latest Oil Market News and Analysis for Dec. 29",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29"
+  },
+  {
+   "ref": "bloomberg:0d60d18baa",
+   "title": "Chứng khoán châu Á chuẩn bị tăng khi lo ngại về Cuba hạ nhiệt",
+   "translated": true,
+   "original_title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "tg-marketfeed:1102596",
+   "title": "SK Hynix đặt mục tiêu ra mẫu thử DRAM xếp chồng 3D vào năm 2027",
+   "translated": true,
+   "original_title": "SK HYNIX TARGETS 3D-STACKED DRAM PROTOTYPE IN 2027, DAILY REPORTS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111122",
+   "title": "Trung Quốc dọa trả đũa luật chip Mỹ, ngày 10/1 là phép thử đầu tiên về đất hiếm",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Trung Quốc dọa trả đũa luật chip Mỹ, ngày 10/1 là phép thử đầu tiên về đất hiếm Chi tiết xem tại: https://dubaotiente.net/tieu-diem/trung-quoc-doa-tra-dua-luat-chip-my-ngay-10-1-la-phep-thu-dau-tien-ve-dat-hiem-115732.html",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:f1b893f5b0",
+   "title": "Mỹ không kích chính xác vào Cuba: Liệu có bùng phát leo thang mới?",
+   "translated": false,
+   "original_title": "Mỹ không kích chính xác vào Cuba: Liệu có bùng phát leo thang mới?",
+   "link": "https://bbw.vn/my-khong-kich-chinh-xac-vao-cuba-lieu-co-bung-phat-leo-thang-moi-62571.html"
+  },
+  {
+   "ref": "tg-dubaotiente:111121",
+   "title": "Điểm tin phiên Mỹ 28/12: Chứng khoán giảm do lo ngại về chip, USD tăng trên diện rộng",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Điểm tin phiên Mỹ 28/12: Chứng khoán giảm do lo ngại về chip, USD tăng trên diện rộng Chi tiết xem tại: https://dubaotiente.net/tieu-diem/diem-tin-phien-my-28-12-chung-khoan-giam-do-lo-ngai-ve-chip-usd-tang-tren-dien-rong-115731.html",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421356",
+   "title": "Chốt phiên 28/12 (giờ Việt Nam rạng sáng 29/12): Dow Jones giảm 0,11% xuống 50.482,13 điểm, S&P 500 giảm 0,16% còn 7.418,96 điểm, Nasdaq Composite giảm 0,38% xuống 25.090,63 điểm",
+   "translated": false,
+   "original_title": "▫️ Chốt phiên 28/12 (giờ Việt Nam rạng sáng 29/12), chỉ số Dow Jones giảm 57,02 điểm, tương đương 0,11%, xuống 50.482,13 điểm. S&P 500 giảm 11,97 điểm, tương đương 0,16%, còn 7.418,96 điểm. Nasdaq Composite giảm 96,52 điểm, tương đương 0,38%, xuống 25.090,63 điểm.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421355",
+   "title": "Cựu nhân viên OpenAI và Anthropic cáo buộc công ty hạ thấp tiêu chuẩn an toàn AI để chạy đua tiến độ, theo lời khai tuyên thệ nộp lên tòa án của các tổng chưởng lý bang tại Mỹ",
+   "translated": false,
+   "original_title": "▫️ Cựu nhân viên OpenAI và Anthropic cáo buộc công ty hạ thấp tiêu chuẩn an toàn AI để chạy tiến độ Theo lời khai có tuyên thệ nộp lên tòa án của các tổng chưởng lý bang tại Mỹ, các cựu nhân viên nghiên cứu của OpenAI và Anthropic cáo buộc hai công ty đã làm suy yếu khâu kiểm tra an toàn và nới lỏng các tiêu chuẩn bảo vệ nội bộ nhằm đẩy nhanh việc ra mắt sản phẩm. Một cựu nhân viên nghiên cứu của ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102588",
+   "title": "Nhà máy lọc dầu Citgo Corpus Christi mất điện, phải dừng nhiều thiết bị, phát thải SO2 vượt ngưỡng báo cáo",
+   "translated": true,
+   "original_title": "CITGO - CORPUS CHRISTI REFINERY'S WEST PLANT EXPERIENCES POWER LOSS, SHUTTING DOWN MULTIPLE EQUIPMENT UNITS AND CAUSING FLARING; SO2 EMISSIONS EXCEED REPORTABLE LEVELS, WITH OPERATORS REDUCING UNIT RATES TO LIMIT EMISSIONS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102583",
+   "title": "Thị trường toàn cầu bán tháo: Mỹ không kích Cuba và căng thẳng thương mại chip Mỹ-Trung leo thang khiến S&P 500 giảm 0,2%, Nasdaq 100 giảm 0,3%, Dow Jones giảm 0,1%; chỉ số USD tăng 0,3%",
+   "translated": true,
+   "original_title": "GLOBAL MARKETS – RISK-OFF SENTIMENT US STRIKE ON CUBA AND ESCALATING US-CHINA CHIP TRADE TENSIONS TRIGGER SELLING ACROSS GLOBAL MARKETS. S&P 500 FALLS 0.2%; NASDAQ 100 DECLINES 0.3%; DOW JONES SLIPS 0.1%. US DOLLAR INDEX RISES 0.3%, WHILE MOST EMERGING-MARKET CURRENCIES WEAKEN. BITCOIN DROPS 2% BELOW $50,000 TO $48,628; ETHER FALLS 1.9%. GOLD DECLINES 1.2% TO $3,594/OZ AS DOLLAR STRENGTH WEIGHS ON",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102564",
+   "title": "Vàng giảm mạnh khi USD mạnh lên sau vụ Mỹ không kích Cuba, có lúc mất 1,6% xuống 3.581 USD/oz; vàng giảm khoảng 17% từ đầu năm, tệ nhất kể từ 2013",
+   "translated": true,
+   "original_title": "GOLD IN FOCUS – NEGATIVE GOLD FALLS AS US DOLLAR STRENGTHENS FOLLOWING US STRIKE ON CUBA. SPOT GOLD DROPS AS MUCH AS 1.6% TO $3,581/OZ, EXTENDING LOSSES FOR A THIRD CONSECUTIVE WEEK. BULLION IS DOWN AROUND 17% YTD, ON TRACK FOR ITS WORST ANNUAL PERFORMANCE SINCE 2013. RISING ENERGY PRICES AND EXPECTATIONS OF FURTHER CENTRAL BANK RATE HIKES CONTINUE TO WEIGH ON GOLD. HIGHER INTEREST RATES REDUCE TH",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:7274098651",
+   "title": "Lạm phát, AI và chính trị chi phối triển vọng Phố Wall năm 2027",
+   "translated": false,
+   "original_title": "Lạm phát, AI và chính trị chi phối triển vọng Phố Wall năm 2027",
+   "link": "https://bbw.vn/lam-phat-ai-va-chinh-tri-chi-phoi-trien-vong-pho-wall-nam-2027-62567.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:7e1e9618bc",
+   "title": "Khi AI tiếp sức cho tấn công mạng",
+   "translated": false,
+   "original_title": "Khi AI tiếp sức cho tấn công mạng",
+   "link": "https://bbw.vn/khi-ai-tiep-suc-cho-tan-cong-mang-62564.html"
+  },
+  {
+   "ref": "vneconomy:0817ffbef1",
+   "title": "Tổng thống Trump lại chỉ trích Fed, kêu gọi cắt giảm lãi suất",
+   "translated": false,
+   "original_title": "Tổng thống Trump lại chỉ trích Fed, kêu gọi cắt giảm lãi suất",
+   "link": "https://vneconomy.vn/tong-thong-trump-lai-chi-trich-fed-keu-goi-cat-giam-lai-suat.htm"
+  },
+  {
+   "ref": "bnews:766ad39723",
+   "title": "Tổng thống Mỹ thay đổi lập trường về việc ký dự luật kiểm soát xuất khẩu chip",
+   "translated": false,
+   "original_title": "Tổng thống Mỹ thay đổi lập trường về việc ký dự luật kiểm soát xuất khẩu chip - Bnews.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTFKUXpBSmRkWTZLYktVX1VoOElqeENOUDFSelJkZTFVMjVQb0cxcVVZM1QtY0tmX1dNV29JTHcwXzlnaU84UUNwWUxSTGh6ZUVuQWFBTmpnVWRHbjB6OTRXaTdzUkVWa3JPYmlnZ3B3VGh2MUNITl9QRnd4UHhwbEkweVZGcUdidGZ6NHhKZzFqeUZYUHRGNllmYkFlUE1pcXRsRVRESURiQQ?oc=5"
+  }
+ ],
+ "content_sha": "75a1bc93773e93809fa0e702b89a030fc4c672228726427119687e6143545bf6"
+}
