@@ -1,0 +1,499 @@
+{
+ "date": "2026-12-30",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Vietstock",
+   "text": "VN-Index phục hồi mạnh phiên 29/12, đóng cửa tăng 14,72 điểm (+0,95%) lên 1.571,66 điểm; khối ngoại mua ròng hơn 554 tỷ đồng."
+  },
+  {
+   "source": "CafeF",
+   "text": "Bà Mai Kiều Liên rời ghế CEO và Thành viên HĐQT Vinamilk (VNM) sau hơn 34 năm điều hành."
+  },
+  {
+   "source": "Bloomberg Businessweek VN",
+   "text": "Mỹ hạn chế xuất khẩu chip AI sang Trung Quốc, dấy lên nguy cơ đình chiến thương mại Mỹ-Trung đổ vỡ."
+  },
+  {
+   "source": "CafeF",
+   "text": "Chủ tịch Novaland (NVL) Bùi Cao Nhật Quân bị công ty chứng khoán bán giải chấp 5 triệu cổ phiếu."
+  },
+  {
+   "source": "Tiền Phong",
+   "text": "Việt Nam được nhận định có thể vượt Thái Lan, trở thành nền kinh tế lớn thứ 2 Đông Nam Á."
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:7a07a481a5",
+     "title": "Đề xuất giảm áp lực xử phạt, tăng động lực tuân thủ thuế"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:3905f5eb40",
+     "title": "Rà soát 100 dự án \"mắc kẹt\", Thanh tra TP HCM chỉ ra sai sót của nhiều đơn vị"
+    },
+    {
+     "ref": "vnexpress:e8c8a14f8d",
+     "title": "Dựng chuyện để bán tiền ảo QFS, hứa hẹn mỗi đồng sẽ lên 2 triệu USD"
+    }
+   ],
+   "source": "VnExpress"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+14,72 (+0,95%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.571,66 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "HNX-Index",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~14.200 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng hơn 554 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "26.150 đồng/USD"
+   }
+  ],
+  "summary": "Phố Wall giảm điểm trong phiên 29/12 (giờ Mỹ): Dow Jones giảm 0,05%, S&P 500 giảm 0,34% và Nasdaq giảm 0,61%, trong bối cảnh giá dầu lao dốc sau báo cáo tồn kho dầu thô Mỹ (API) tăng vọt ngoài dự báo và đồng USD neo ở mức cao. Tại thị trường trong nước, VN-Index phục hồi tích cực phiên 29/12, đóng cửa tăng 14,72 điểm (+0,95%) lên 1.571,66 điểm nhờ lực cầu bắt đáy nhóm bluechip và cổ phiếu ngân hàng. Thanh khoản khớp lệnh toàn thị trường đạt khoảng 15.200 tỷ đồng, riêng sàn HOSE hơn 14.200 tỷ đồng; khối ngoại đảo chiều mua ròng hơn 554 tỷ đồng. Tỷ giá USD/VND tại Vietcombank niêm yết mua chuyển khoản 25.770 - bán ra 26.150 đồng.",
+  "tiles": [
+   {
+    "change_pct": -0.34,
+    "label": "S&P 500",
+    "value": "7.393,4"
+   },
+   {
+    "change_pct": -0.05,
+    "label": "Dow Jones",
+    "value": "50.455,9"
+   },
+   {
+    "change_pct": -0.61,
+    "label": "Nasdaq",
+    "value": "24.936,3"
+   },
+   {
+    "change_pct": -1.49,
+    "label": "Dầu WTI",
+    "value": "78,7 USD"
+   },
+   {
+    "change_pct": -3.59,
+    "label": "Dầu Brent",
+    "value": "86,9 USD"
+   },
+   {
+    "change_pct": -1.3,
+    "label": "Vàng thế giới",
+    "value": "3.556 USD"
+   },
+   {
+    "change_pct": -1.81,
+    "label": "Bitcoin",
+    "value": "48.079 USD"
+   },
+   {
+    "change_pct": 0.35,
+    "label": "DXY",
+    "value": "106,77"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:710a988f55",
+     "title": "VNM: Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk"
+    },
+    {
+     "ref": "cafef:bc7b303918",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027"
+    },
+    {
+     "ref": "cafef:cd3cddc821",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày \"mở cửa\""
+    },
+    {
+     "ref": "cafef:e705e1d99f",
+     "title": "VJC: Máy bay Boeing đầu tiên của Vietjet Australia đến Melbourne, chuẩn bị cạnh tranh với hai \"ông lớn\" hàng không nội địa"
+    },
+    {
+     "ref": "cafef:9f1a2961ef",
+     "title": "VND: Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn"
+    },
+    {
+     "ref": "cafef:0fa721ac98",
+     "title": "Việt Nam đưa ra loạt điều kiện trong thương vụ 1,3 tỷ USD liên quan hệ thống trường quốc tế có gần 8.000 học sinh, học phí tới 609 triệu đồng/năm"
+    },
+    {
+     "ref": "cafef:84a483f3f2",
+     "title": "NVL: Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu"
+    },
+    {
+     "ref": "cafef:1d2dd8de07",
+     "title": "VNM: Bà Mai Kiều Liên rời ghế CEO và Thành viên HĐQT Vinamilk sau hơn 34 năm điều hành"
+    },
+    {
+     "ref": "cafef:a4c83c1e80",
+     "title": "Chủ tịch Đặng Hồng Anh đề xuất Tổng Công ty SCIC mua lại cổ phần các thương hiệu di sản Việt trên 50 năm, tránh rơi vào tay khối ngoại"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:629e75341c",
+     "title": "DIG hoàn tất chuyển nhượng thêm hơn 15 ha tại siêu dự án Đại Phước"
+    },
+    {
+     "ref": "vietstock:5be6cb6f2f",
+     "title": "Thủ tướng: Mỗi chính sách tài chính phải góp phần khơi thông nguồn lực, thúc đẩy sản xuất, kinh doanh"
+    },
+    {
+     "ref": "vietstock:c3b0ee98c5",
+     "title": "Phó Thủ tướng Thường trực Phạm Gia Túc: Năm 2027, củng cố và phát triển doanh nghiệp trong nước"
+    },
+    {
+     "ref": "vietstock:5fca2e96e9",
+     "title": "Ngân hàng Chính sách xã hội không được huy động lãi suất cao hơn Big 4"
+    },
+    {
+     "ref": "vietstock:0a11a6a588",
+     "title": "BCM muốn huy động thêm 1.400 tỷ đồng trái phiếu để trả nợ và rót vốn vào hai dự án giao thông"
+    },
+    {
+     "ref": "vietstock:10b45506ae",
+     "title": "HDC: Hodeco được duyệt giá đất gần 2,8 ha tại The Light City, đất ở hơn 16 triệu đồng/m2"
+    },
+    {
+     "ref": "vietstock:9d8358db1c",
+     "title": "Bộ Khoa học và Công nghệ ban hành thông tư mới về quản lý đo lường, chất lượng trong kinh doanh vàng"
+    },
+    {
+     "ref": "vietstock:c97d142e7b",
+     "title": "PVI: Nội bộ sang tay cổ phiếu chủ dự án Hanoi Time Tower?"
+    },
+    {
+     "ref": "vietstock:facbd999c3",
+     "title": "Năm kỳ lạ của vàng: Tài sản trú ẩn nhưng biến động như cổ phiếu"
+    },
+    {
+     "ref": "vietstock:f68bf42331",
+     "title": "Nhiều doanh nghiệp sớm ước lãi kỷ lục năm 2026"
+    },
+    {
+     "ref": "vietstock:d40a179490",
+     "title": "HHV: Tập đoàn Đèo Cả muốn gom thêm 25 triệu cổ phiếu khi giá về đáy gần 4 năm"
+    },
+    {
+     "ref": "vietstock:ed5febe435",
+     "title": "CTD: BHNT Chubb Việt Nam, KIS, PHFM, Công nghệ Techlab yêu cầu Coteccons mua lại trước hạn gần 445 tỷ đồng trái phiếu"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:d8d2556d07",
+     "title": "Đối mặt khoản lỗ 23 tỷ USD, Strategy tạm dừng mua bitcoin"
+    },
+    {
+     "ref": "vneconomy:83079090b0",
+     "title": "Những dự báo trái ngược về đỉnh và đáy của VN-Index năm 2027"
+    },
+    {
+     "ref": "vneconomy:2291f8c065",
+     "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều"
+    },
+    {
+     "ref": "vneconomy:fbfd76bc72",
+     "title": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027"
+    },
+    {
+     "ref": "vneconomy:940f57b6dd",
+     "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời"
+    },
+    {
+     "ref": "vneconomy:b0023c3d79",
+     "title": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026"
+    },
+    {
+     "ref": "vneconomy:a0b7c91c6e",
+     "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường"
+    },
+    {
+     "ref": "vneconomy:b8a94be3d6",
+     "title": "Tín hiệu dòng tiền trở lại: Hàng loạt \"cá mập\" giảm tỷ trọng tiền mặt"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:a80c8bf926",
+     "title": "Các hãng vận tải dầu hưởng lợi lớn từ căng thẳng địa chính trị"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:c0e8467513",
+     "title": "VND: IPA giảm sở hữu tại VNDirect từ 25,84% xuống 21,9%"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:8383b36581",
+     "title": "ANT: Chủ tịch, Tổng giám đốc và 3 lãnh đạo cấp cao Rau quả Thực phẩm An Giang xin từ nhiệm"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:ac79367d43",
+     "title": "DCL: Dược phẩm Cửu Long lên tiếng về chuỗi giảm sàn thứ hai trong hơn 1 tháng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:181523f53a",
+     "title": "DBV: Bảo hiểm DBV vượt mốc 6.000 tỷ đồng doanh thu bảo hiểm gốc"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:824803aee6",
+     "title": "OFG: Khoáng nóng Thanh Thủy có gì trước khi lên UPCoM?"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e9ee6cbd53",
+     "title": "Guotai Haitong: Cơ hội đầu tư cổ phiếu bất động sản năm 2027 sẽ mang tính chọn lọc"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:bc28363c70",
+     "title": "[Infographic] Nhìn lại tài chính - ngân sách nhà nước năm 2026"
+    },
+    {
+     "ref": "b-o-u-t:e521d7ca3f",
+     "title": "Sửa đổi, bổ sung một số quy định về hoạt động của công ty chứng khoán"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:434161fb5e",
+     "title": "VBB: VietBank bất ngờ \"cháy hàng\", tăng trần sau chuỗi ngày giao dịch ảm đạm"
+    },
+    {
+     "ref": "markettimes:18c67464a7",
+     "title": "Chuyện gì đây: Công ty của ông Phạm Nhật Vượng trực tiếp điều khiển robot hình người xuyên lục địa giữa Việt Nam và Mỹ"
+    },
+    {
+     "ref": "markettimes:3ca8b2edf1",
+     "title": "PNJ: Bất ngờ \"cháy hàng\", dư mua trần gần 2,1 triệu đơn vị"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:ad91a84156",
+     "title": "Việt Nam có cơ hội dẫn đầu thương mại bằng AI"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:003c60811a",
+     "title": "Thủ tướng: Khả năng cao đạt mục tiêu \"kép\" về tăng trưởng và kiểm soát lạm phát"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:9dc7694331",
+     "title": "Việt Nam vượt Thái Lan, trở thành nền kinh tế lớn thứ 2 Đông Nam Á?"
+    },
+    {
+     "ref": "ti-n-phong:903236102f",
+     "title": "HBC: Tập đoàn Hòa Bình thử tải công trình đường cầu cạn \"5 trong 1\" tại Khu công nghiệp Quế Võ 2"
+    },
+    {
+     "ref": "ti-n-phong:beefe69835",
+     "title": "Chế biến sâu cà phê tại Việt Nam phần lớn nằm trong tay doanh nghiệp ngoại"
+    },
+    {
+     "ref": "ti-n-phong:fc7b819424",
+     "title": "Năm được - mất của các tỷ phú Việt Nam"
+    },
+    {
+     "ref": "ti-n-phong:1fe2ab4f1f",
+     "title": "GVR: Tập đoàn Công nghiệp Cao su Việt Nam vào Top 500 doanh nghiệp lớn nhất Đông Nam Á"
+    },
+    {
+     "ref": "ti-n-phong:16cab354e7",
+     "title": "BSR: Triển khai dự án đường dây đấu nối và trạm biến áp 110 kV tại NMLD Dung Quất"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:9b081c3e12",
+     "title": "LHG: Nghị quyết HĐQT về việc tái bổ nhiệm TGĐ"
+    },
+    {
+     "ref": "hose:415e4e26c0",
+     "title": "GMX: CBTT về việc ký kết Hợp đồng giao dịch với Công ty liên quan"
+    },
+    {
+     "ref": "hose:0e484d460b",
+     "title": "CAP: Báo cáo thay đổi sở hữu cổ đông lớn Trương Ngọc Biên"
+    },
+    {
+     "ref": "hose:67a2283460",
+     "title": "ANT: Nghị quyết HĐQT về việc giải thể và đóng mã số thuế của Chi nhánh Trung tâm phân phối - Cửa hàng bán lẻ"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg-businessweek-vn:f85bfbdb18",
+   "title": "Mỹ hạn chế xuất khẩu chip AI sang Trung Quốc: Nguy cơ đình chiến thương mại đổ vỡ?",
+   "translated": false,
+   "original_title": "Mỹ hạn chế xuất khẩu chip AI sang Trung Quốc: Nguy cơ đình chiến thương mại đổ vỡ?",
+   "link": "https://bbw.vn/my-han-che-xuat-khau-chip-ai-sang-trung-quoc-nguy-co-dinh-chien-thuong-mai-do-vo-62598.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:b35ef73295",
+   "title": "Mỹ đánh xưởng UAV ở Cuba: Đòn ép chính trị hay bài toán dàn trải lực lượng?",
+   "translated": false,
+   "original_title": "Mỹ đánh xưởng UAV ở Cuba: Đòn ép chính trị hay bài toán dàn trải lực lượng?",
+   "link": "https://bbw.vn/my-danh-xuong-uav-o-cuba-don-ep-chinh-tri-hay-bai-toan-dan-trai-luc-luong-62597.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:951ed8b9c5",
+   "title": "Mexico chỉ trích Mỹ không kích Cuba",
+   "translated": false,
+   "original_title": "Mexico chỉ trích Mỹ không kích Cuba",
+   "link": "https://bbw.vn/mexico-chi-trich-my-khong-kich-cuba-62595.html"
+  },
+  {
+   "ref": "bloomberg:f4f36ccff2",
+   "title": "Chứng khoán châu Á có nguy cơ giảm điểm, lợi suất trái phiếu kho bạc Mỹ đi xuống",
+   "translated": true,
+   "original_title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:44703eabc9",
+   "title": "Chuyên gia Fidelity: Fed có thể phải đẩy lãi suất lên trên ngưỡng trung lập",
+   "translated": true,
+   "original_title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video"
+  },
+  {
+   "ref": "tg-marketfeed:1102807",
+   "title": "Google bị tấn công mạng: Hacker xâm nhập môi trường thử nghiệm đám mây, đánh cắp mã nguồn các mô hình AI Gemini (gồm Gemini 4 Hydrogen và Gemini 4 Carbon) bằng cách khai thác lỗ hổng từ thông tin đăng nhập của nhân viên",
+   "translated": true,
+   "original_title": "GOOGLE IN FOCUS – CYBERSECURITY BREACH HACKER BREACHES GOOGLE'S CLOUD-TESTING ENVIRONMENT AND STEALS SOURCE CODE FROM GEMINI AI MODELS. STOLEN CODE INCLUDES VERSIONS OF GEMINI 4 HYDROGEN AND GEMINI 4 CARBON. ATTACKER EXPLOITED A VULNERABILITY INVOLVING AN EMPLOYEE CREDENTIAL TO ACCESS THE SYSTEM. GOOGLE SAYS NO CUSTOMER DATA OR AI TRAINING DATA WAS ACCESSED; NO MODEL TAMPERING DETECTED. GOOGLE HAS",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102829",
+   "title": "Lãnh đạo Triều Tiên Kim Jong Un: Sở hữu vũ khí hạt nhân là lợi ích cốt lõi, gọi Nhóm tham vấn hạt nhân Hàn-Mỹ là mối đe dọa hạt nhân nghiêm trọng nhất",
+   "translated": true,
+   "original_title": "NORTH KOREA'S KIM, IN A SPEECH AT THE SUPREME PEOPLE'S ASSEMBLY, SAYS POSSESSION OF NUCLEAR WEAPONS IS A CORE INTEREST, AND CALLS THE SOUTH KOREA-US NUCLEAR CONSULTATIVE GROUP THE MOST SERIOUS NUCLEAR THREAT, KCNA REPORTS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421443",
+   "title": "Houthi tuyên bố thực hiện 4 chiến dịch quân sự, tấn công nhiều mục tiêu tại Saudi Arabia",
+   "translated": false,
+   "original_title": "▫️ Houthi tuyên bố thực hiện 4 chiến dịch quân sự, tấn công nhiều mục tiêu tại Saudi Arabia Ngày 30/12, phát ngôn viên lực lượng Houthi tại Yemen, Yahya Saree, ra tuyên bố cho biết nhằm đáp trả các cuộc không kích của Saudi Arabia vào Yemen và các cuộc tấn công nhằm vào cơ sở dầu khí của Yemen, lực lượng này đã thực hiện 4 chiến dịch quân sự, đánh trúng nhiều mục tiêu trong lãnh thổ Saudi Arabia. ",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421445",
+   "title": "Tồn kho dầu thô của Mỹ theo báo cáo API tuần đến ngày 25/12 tăng 8,508 triệu thùng, trái ngược hoàn toàn với dự báo giảm 2,1 triệu thùng và sau mức tăng 2,484 triệu thùng của tuần trước đó",
+   "translated": false,
+   "original_title": "🔴 Tồn kho dầu thô của Mỹ theo báo cáo API tuần đến ngày 25/12 tăng 8,508 triệu thùng, trái ngược hoàn toàn với dự báo giảm 2,1 triệu thùng và sau mức tăng 2,484 triệu thùng của tuần trước đó.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421439",
+   "title": "CEO 5 công ty AI hàng đầu Mỹ (Anthropic, OpenAI, Meta, SpaceX, Google) sẽ cùng ra điều trần trước Quốc hội Mỹ ngày 9/2",
+   "translated": false,
+   "original_title": "🔴 CEO 5 công ty AI hàng đầu Mỹ sẽ cùng ra điều trần trước Quốc hội ngày 9/2 Giám đốc điều hành Anthropic, Amodei; CEO OpenAI, Altman; CEO Meta Platforms, Zuckerberg; CEO SpaceX, Musk và CEO Google, Pichai sẽ tham dự phiên điều trần của Ủy ban Năng lượng và Thương mại Hạ viện Mỹ vào ngày 9/2/2027 để làm chứng về phát triển công nghệ AI và các rủi ro liên quan. Hạ nghị sĩ đảng Dân chủ Palone, người ",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421437",
+   "title": "Apple phê duyệt vật liệu OLED thế hệ mới của Samsung cho mẫu iPhone kỷ niệm 20 năm",
+   "translated": false,
+   "original_title": "Apple phê duyệt vật liệu OLED thế hệ mới của Samsung cho mẫu iPhone kỷ niệm 20 năm Theo báo Hàn Quốc The Elec, Apple (AAPL.O) đã phê duyệt vật liệu OLED thế hệ mới M17 của Samsung Display để dùng cho mẫu iPhone kỷ niệm 20 năm. Dự kiến màn hình liên quan sẽ được chấp thuận sản xuất hàng loạt vào tháng 5-6/2027. Vật liệu mới được kỳ vọng cải thiện khả năng hiển thị màu sắc và chất lượng hình ảnh. Ap",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421455",
+   "title": "Sản lượng công nghiệp tháng 11 của Hàn Quốc tăng 8,6% so với cùng kỳ năm trước, thấp hơn mức dự báo 11%",
+   "translated": false,
+   "original_title": "▫️ Sản lượng công nghiệp tháng 11 của Hàn Quốc tăng 8,6% so với cùng kỳ năm trước, thấp hơn mức dự báo 11%. Số liệu của tháng trước đã được điều chỉnh từ 16,10% xuống 16%.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102813",
+   "title": "Tổng thống Ukraine Zelensky: Tình báo xác nhận Nga sắp mở đợt tấn công mới, đêm và ngày tới có thể \"cực kỳ khó khăn\"",
+   "translated": true,
+   "original_title": "UKRAINE'S ZELENSKIY SAYS INTELLIGENCE CONFIRMS IMPENDING RUSSIAN STRIKES, AND THE NEXT NIGHT AND DAY COULD BE \"EXTREMELY DIFFICULT.\" ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1102827",
+   "title": "Thị trường toàn cầu chịu áp lực bán nhóm cổ phiếu AI, S&P 500 phát tín hiệu giảm giá: chứng khoán Mỹ đi xuống giữa lo ngại gia tăng về quản lý AI và rủi ro an ninh mạng; S&P 500 giảm 0,3%, Nasdaq 100 giảm 0,6%, Dow Jones gần như đi ngang",
+   "translated": true,
+   "original_title": "GLOBAL MARKETS – AI SELLING PRESSURE; S&P 500 FLASHES BEARISH SIGNAL MARKET DEVELOPMENTS: US STOCKS DECLINE AMID GROWING CONCERNS OVER AI REGULATION AND CYBERSECURITY RISKS. S&P 500 FALLS 0.3%, NASDAQ 100 DROPS 0.6%; DOW JONES REMAINS LARGELY UNCHANGED. S&P 500 TRIGGERS A BEARISH 'DEATH CROSS' AS ITS 50-DAY MOVING AVERAGE FALLS BELOW ITS 200-DAY AVERAGE. ALPHABET LEADS MEGACAP LOSSES FOLLOWING THE",
+   "link": null
+  }
+ ],
+ "content_sha": "f99413d5d2c5f3bb61b52b194a920172b379144ad4a21b3b2ea593c4728ab4c6"
+}
