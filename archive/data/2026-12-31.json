@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-31",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Biên bản họp Fed cho thấy toàn bộ quan chức ủng hộ nâng lãi suất tháng 12, chuyên gia dự báo có thể thêm 3 lần nâng trong năm 2027."
+  },
+  {
+   "source": "Bloomberg",
+   "text": "Phố Wall giảm phiên thứ ba liên tiếp vì lo ngại AI, Dow Jones mất 493 điểm (-0,98%); chứng khoán châu Á dự báo giảm theo."
+  },
+  {
+   "source": "Vietstock",
+   "text": "VN-Index đóng cửa phiên 30/12 tại 1.574,46 điểm (+0,18%), thanh khoản giảm hơn 30%, khối ngoại mua ròng phiên thứ ba liên tiếp."
+  },
+  {
+   "source": "CafeF",
+   "text": "HD Securities (HDX) niêm yết hơn 1,2 tỷ cổ phiếu, vốn hóa khoảng 1,8 tỷ USD, ngay trong ngày chốt sổ năm 2026."
+  },
+  {
+   "source": "VnExpress",
+   "text": "Cựu lãnh đạo khoáng sản Việt Trung lĩnh án chung thân vì nhận hối lộ 74 tỷ đồng."
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:ab732ef38c",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm"
+    },
+    {
+     "ref": "cafef:efa1122f6d",
+     "title": "Lừa đảo hơn 33 tỷ, Tổng giám đốc Triệu Nụ Cười khai về nguồn tiền 'vu vơ' từ 48 quốc gia"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:104a83488a",
+     "title": "TNI: Dùng 11 tài khoản thao túng cổ phiếu, một cá nhân bị phạt 1,5 tỷ đồng"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:48a2550a2e",
+     "title": "Kế toán dùng con dấu giả rút 54 tỷ đồng từ Quỹ Bảo vệ môi trường"
+    },
+    {
+     "ref": "vnexpress:dd152b6d75",
+     "title": "Nhận hối lộ 74 tỷ, sếp khoáng sản Việt Trung bị tuyên án chung thân"
+    },
+    {
+     "ref": "vnexpress:9175491d00",
+     "title": "Đại gia tố bị lừa mua đất công, rồi bị xét xử vì đưa hối lộ 45,5 tỷ đồng"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:9051873180",
+     "title": "Thanh tra Chính phủ chỉ điểm nghẽn của 16 dự án gần 6.600 tỷ đồng tại Lạng Sơn"
+    },
+    {
+     "ref": "google-news-ph-p-l:d002a799d9",
+     "title": "HPG: Doanh nghiệp vốn 2.040 tỷ đồng của Hòa Phát lọt danh sách thanh tra tại Hưng Yên"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+2,80 (+0,18%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.574,46 điểm"
+   },
+   {
+    "change": "giảm hơn 30% so phiên trước",
+    "direction": "down",
+    "label": "Thanh khoản HOSE",
+    "value": "~7.100 tỷ đồng"
+   },
+   {
+    "change": "mua ròng phiên thứ 3 liên tiếp",
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng ~237 tỷ đồng"
+   },
+   {
+    "change": "-2 triệu đồng/lượng",
+    "direction": "down",
+    "label": "Vàng SJC",
+    "value": "Mua 128,4 - Bán 132,4 triệu đồng/lượng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "26.140 đồng"
+   }
+  ],
+  "summary": "Phố Wall giảm điểm phiên 30/12 sau khi biên bản họp Fed cho thấy toàn bộ quan chức ủng hộ nâng lãi suất tháng 12 và giới phân tích dự báo có thêm nhiều đợt tăng trong năm 2027: Dow Jones giảm 0,98%, S&P 500 giảm 0,84%, Nasdaq giảm 0,83%; đồng USD mạnh lên trong khi dầu và vàng thế giới cùng giảm. Chứng khoán châu Á được dự báo giảm theo tâm lý thận trọng này. Trong nước, VN-Index đóng cửa phiên 30/12 ở 1.574,46 điểm, tăng nhẹ 0,18% giữa thanh khoản sụt giảm hơn 30% so với phiên trước, trong khi khối ngoại tiếp tục mua ròng phiên thứ ba liên tiếp. Giá vàng SJC trong nước giảm 2 triệu đồng/lượng theo đà giảm của giá vàng thế giới, còn tỷ giá USD/VND tại Vietcombank giữ giá bán ở mức 26.140 đồng.",
+  "tiles": [
+   {
+    "change_pct": -0.84,
+    "label": "S&P 500",
+    "value": "7.331,4"
+   },
+   {
+    "change_pct": -0.98,
+    "label": "Dow Jones",
+    "value": "49.962,5"
+   },
+   {
+    "change_pct": -0.83,
+    "label": "Nasdaq",
+    "value": "24.729,8"
+   },
+   {
+    "change_pct": -3.26,
+    "label": "Dầu WTI",
+    "value": "76,36 USD/thùng"
+   },
+   {
+    "change_pct": -2.62,
+    "label": "Dầu Brent",
+    "value": "87,03 USD/thùng"
+   },
+   {
+    "change_pct": -0.4,
+    "label": "Vàng thế giới",
+    "value": "3.527,53 USD/oz"
+   },
+   {
+    "change_pct": 3.63,
+    "label": "Bitcoin",
+    "value": "49.776 USD"
+   },
+   {
+    "change_pct": 0.16,
+    "label": "DXY",
+    "value": "106,98"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:7974f2962e",
+     "title": "GVR: Tập đoàn Việt có hơn 81.000 lao động, quản lý hơn 400.000 ha đất bất ngờ mở rộng kinh doanh sang sản xuất pin, lưu trữ dữ liệu"
+    },
+    {
+     "ref": "cafef:8c899adcba",
+     "title": "Lần đầu tiên 1 doanh nghiệp Việt Nam đạt doanh thu 1 triệu tỷ đồng, mỗi ngày lãi gần 330 tỷ đồng"
+    },
+    {
+     "ref": "cafef:5801e7d834",
+     "title": "HDX: Tân binh 1,8 tỷ USD chào sàn chứng khoán vào ngày chốt sổ năm 2026 có gì đặc biệt?"
+    },
+    {
+     "ref": "cafef:ace6a87320",
+     "title": "HSG: Tập đoàn Hoa Sen của ông Lê Phước Vũ muốn mua lại tối đa 100 triệu cổ phiếu, giảm vốn điều lệ cả nghìn tỷ đồng"
+    },
+    {
+     "ref": "cafef:acc0f4127e",
+     "title": "Áp dụng lại thuế VAT 10%: Doanh nghiệp, người dân chịu tác động ra sao?"
+    },
+    {
+     "ref": "cafef:09f35f7432",
+     "title": "PNJ: Triệu tập Đại hội đồng cổ đông bất thường lần 1"
+    },
+    {
+     "ref": "cafef:0155800936",
+     "title": "VIC: Vinmec của tỷ phú Phạm Nhật Vượng sắp mở phòng khám tại Nhật Bản, đã thực hiện một thương vụ 'bí ẩn'"
+    },
+    {
+     "ref": "cafef:db4445a476",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả"
+    },
+    {
+     "ref": "cafef:f7a4c61c18",
+     "title": "PNJ: “Đắt hàng”"
+    },
+    {
+     "ref": "cafef:c6bb84304b",
+     "title": "VHM: Vinhomes bảo lãnh hơn 255.600 tỷ đồng cho SGC, 7 ngân hàng lớn cùng tham gia"
+    },
+    {
+     "ref": "cafef:32339fc887",
+     "title": "Những doanh nghiệp thuộc Bộ Xây dựng lãi nghìn tỷ"
+    },
+    {
+     "ref": "cafef:46ad026f57",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng"
+    },
+    {
+     "ref": "cafef:5ed3c251d3",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:f87c2e8c76",
+     "title": "Ủy ban Cạnh tranh Quốc: Giao dịch tại Trường Quốc tế Việt Úc phải kèm thoái vốn EQuest"
+    },
+    {
+     "ref": "vietstock:bbf6943421",
+     "title": "One Central Saigon của Saigon Glory được nâng chiều cao tối đa lên 240 m, lần đầu có chỉ tiêu dân số"
+    },
+    {
+     "ref": "vietstock:b96cf3c78b",
+     "title": "HDB: HDBank Global được chấp thuận chủ trương thành lập ngân hàng tại Trung tâm Tài chính quốc tế Việt Nam, sẵn sàng đón dòng vốn toàn cầu"
+    },
+    {
+     "ref": "vietstock:4dc1c2a369",
+     "title": "Thương mại Việt Nam-Indonesia vượt 18 tỷ USD, sớm hai năm so với mục tiêu"
+    },
+    {
+     "ref": "vietstock:fc0a9b935b",
+     "title": "Nhóm Trung Nam và Xuân Cầu được chấp thuận hai dự án điện gần 10.9 ngàn tỷ ở Đắk Lắk"
+    },
+    {
+     "ref": "vietstock:ed5fdc69d8",
+     "title": "TPHCM chuyển chủ thể thuê 102.6 ha đất cảng Cái Mép Hạ từ liên danh Geleximco - ITC - SCIC sang công ty dự án"
+    },
+    {
+     "ref": "vietstock:2d29e0ef8d",
+     "title": "Ông lớn nước ngoài muốn thâu tóm doanh nghiệp đang khai thác hai mỏ dầu tại Việt Nam"
+    },
+    {
+     "ref": "vietstock:373b88287f",
+     "title": "VinaCapital: Kinh tế Việt Nam 2027 chuyển trục từ bùng nổ xuất khẩu sang đầu tư hạ tầng"
+    },
+    {
+     "ref": "vietstock:8257ada576",
+     "title": "Antesco kiện toàn bộ máy: 5 lãnh đạo xin từ nhiệm, 4 người tái ứng cử"
+    },
+    {
+     "ref": "vietstock:53f1091bf6",
+     "title": "BSI: BSC góp 102 tỷ đồng lập công ty quản lý quỹ với đối tác Nhật"
+    },
+    {
+     "ref": "vietstock:6e6eda4b66",
+     "title": "PXL: Phó Tổng PC1 làm Tổng Giám đốc"
+    },
+    {
+     "ref": "vietstock:79b32ba26c",
+     "title": "SMC: Bí ẩn nhóm nhà đầu tư rót gần 500 tỷ đồng vào 4 công ty con"
+    },
+    {
+     "ref": "vietstock:83cad452bd",
+     "title": "VCB: Vietcombank hoàn tất chào bán riêng lẻ, nâng vốn điều lệ lên gần 87.000 tỷ đồng"
+    },
+    {
+     "ref": "vietstock:f0c6712650",
+     "title": "BMS: Thêm loạt giao dịch thỏa thuận, cơ cấu cổ đông tiếp tục biến động"
+    },
+    {
+     "ref": "vietstock:9190612731",
+     "title": "DCM ước lợi nhuận trước thuế đạt 2.600 tỷ đồng năm 2026"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:e58024391c",
+     "title": "Không phải lãi suất, tăng trưởng lợi nhuận và vốn ngoại sẽ hỗ trợ tái định giá thị trường năm 2027"
+    },
+    {
+     "ref": "vneconomy:1c669b9fa7",
+     "title": "Bộ Công an, Bộ Tài chính và Ngân hàng Nhà nước ký kết quy chế phối hợp quản lý thị trường tài sản mã hóa"
+    },
+    {
+     "ref": "vneconomy:23d217aa5d",
+     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền"
+    },
+    {
+     "ref": "vneconomy:f56148af59",
+     "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?"
+    },
+    {
+     "ref": "vneconomy:4326d2c803",
+     "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:81066c024e",
+     "title": "VIFC-HCMC dự kiến triển khai 6 giao dịch trị giá hơn 600 triệu USD trong năm 2027"
+    },
+    {
+     "ref": "b-o-u-t:c9027f8249",
+     "title": "TP.HCM lần đầu thu vượt 1 triệu tỷ đồng, động lực đến từ đâu?"
+    },
+    {
+     "ref": "b-o-u-t:aade053301",
+     "title": "Hải Phòng thu hút hơn 4,45 tỷ USD vốn FDI, mở dư địa từ Khu thương mại tự do"
+    },
+    {
+     "ref": "b-o-u-t:09da289c4c",
+     "title": "Dòng vốn quỹ đầu tư phân hóa trước cơ hội tại thị trường Việt Nam"
+    },
+    {
+     "ref": "b-o-u-t:9194fc1fe1",
+     "title": "Tiêu thụ xăng dầu năm 2026 đạt 27,6 triệu m³/tấn"
+    },
+    {
+     "ref": "b-o-u-t:17a3a9a877",
+     "title": "Khởi công Dự án Tổ hợp công nghệ số CT Group Hi-Tech vùng ĐBSCL vốn hơn 2.109 tỷ đồng"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:4ff0afcf0c",
+     "title": "BAB: Điều gì đang xảy ra với cổ phiếu BacABank?"
+    },
+    {
+     "ref": "markettimes:29a7d332bf",
+     "title": "Sàn giao dịch tài sản mã hóa SACOM (SCEX) của “bầu Thụy” ra mắt ngày 5/1"
+    },
+    {
+     "ref": "markettimes:beb00ada7d",
+     "title": "VN-Index thoát hiểm ngoạn mục, VBB và LPS “cháy hàng”, KLB tiếp đà “thăng hoa”"
+    },
+    {
+     "ref": "markettimes:ebee402295",
+     "title": "71 quỹ cùng “xuống tiền” gom một cổ phiếu ngân hàng, chuyện gì đây?"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:0a7f794f89",
+     "title": "Khi người Việt giàu lên, cần làm gì để giữ tiền và sinh lời?"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:7f117b783e",
+     "title": "Thuận Hải Energy huy động 300 tỷ đồng trái phiếu, lãi suất 7,3%/năm"
+    },
+    {
+     "ref": "vnbusiness:b799ba0c58",
+     "title": "Lãi suất 9%/năm xuất hiện trong đúng 2 ngày cuối năm"
+    },
+    {
+     "ref": "vnbusiness:16c668452c",
+     "title": "Hơn 250.000 trường hợp được gỡ tạm hoãn xuất cảnh do nợ thuế"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:2a86d4d802",
+     "title": "Hút thêm dự án bán dẫn, Bắc Ninh hướng tới trung tâm sản xuất và kiểm thử chip"
+    }
+   ],
+   "source": "BNEWS"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:24827e5351",
+   "title": "Biên bản họp Fed: Toàn bộ quan chức ủng hộ nâng lãi suất trong tháng 12",
+   "translated": true,
+   "original_title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video"
+  },
+  {
+   "ref": "bloomberg:03ac184fe8",
+   "title": "Ông Rosengren: Fed nhiều khả năng nâng lãi suất 3 lần thay vì 2 lần trong năm 2027",
+   "translated": true,
+   "original_title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video"
+  },
+  {
+   "ref": "bloomberg:f92707d28e",
+   "title": "Chứng khoán châu Á chuẩn bị giảm điểm sau biên bản họp diều hâu của Fed",
+   "translated": true,
+   "original_title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates"
+  },
+  {
+   "ref": "bloomberg:d78b56e211",
+   "title": "Chứng khoán Mỹ giảm phiên thứ ba liên tiếp khi cổ phiếu công nghệ lao dốc vì lo ngại AI",
+   "translated": true,
+   "original_title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video"
+  },
+  {
+   "ref": "bloomberg:67a2d4214f",
+   "title": "Lạm phát Hàn Quốc tăng tốc, thách thức Ngân hàng Trung ương sau ba lần nâng lãi suất",
+   "translated": true,
+   "original_title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes"
+  },
+  {
+   "ref": "bloomberg:939d73f7c8",
+   "title": "Thị trường dầu chuẩn bị đối mặt dư cung năm 2027 sau một năm đầy khủng hoảng",
+   "translated": true,
+   "original_title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
+  },
+  {
+   "ref": "tg-marketfeed:1103102",
+   "title": "Thị trường toàn cầu đồng loạt giảm sau biên bản họp Fed diều hâu, cổ phiếu Nvidia giảm 2,5%",
+   "translated": true,
+   "original_title": "GLOBAL MARKETS FALL AS HAWKISH FED MINUTES RAISE RATE-HIKE CONCERNS MARKET PERFORMANCE: S&P 500 DOWN 0.8%; NASDAQ 100 FALLS 0.7%. DOW JONES DECLINES 1%; MSCI WORLD INDEX SLIPS 0.7%. NVIDIA FALLS 2.5% AMID BROADER WEAKNESS IN CHIP STOCKS. DOLLAR SPOT INDEX RISES 0.2% TO AROUND 21-MONTH HIGH. EURO FALLS 0.3% TO ITS LOWEST LEVEL IN ABOUT 22 MONTHS. 10-YEAR US TREASURY YIELD LITTLE CHANGED AT 5.06%. K",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103097",
+   "title": "Bộ Quốc phòng Nga tuyên bố lệnh ngừng bắn dịp năm mới đang có hiệu lực, cảnh báo đáp trả nếu Ukraine vi phạm",
+   "translated": true,
+   "original_title": "RUSSIAN DEFENCE MINISTRY SAYS NEW YEAR CEASEFIRE IS IN EFFECT AND ITS FORCES WILL OBSERVE IT, WHILE VOWING AN \"APPROPRIATE\" RESPONSE TO ANY UKRAINIAN VIOLATIONS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103079",
+   "title": "Ông Trump dự kiến họp cấp nội các về Iran trong ngày",
+   "translated": true,
+   "original_title": "TRUMP TO HOLD CABINET-LEVEL NATIONAL SECURITY MEETING ON IRAN THIS AFTERNOON, CBS REPORTS, CITING SOURCES. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421590",
+   "title": "Ông Trump tuyên bố Mỹ tấn công Cuba nhằm phá hủy chương trình drone và tên lửa tấn công",
+   "translated": false,
+   "original_title": "🔴 Ông Trump tuyên bố Mỹ tấn công Cuba phá chương trình drone và tên lửa Ông Donald J. Trump ra tuyên bố cho biết theo chỉ đạo của ông, quân đội Mỹ và Bộ Chỉ huy Phương Nam đã tiến hành cuộc tấn công chính xác nhắm vào Cuba nhằm loại bỏ chương trình drone và tên lửa tấn công mà ông gọi là đáng kể. Ông nêu rằng cơ sở quân sự và xưởng đóng tàu hải quân tại cảng Havana đã bị phá hủy, nơi ông cáo buộc ",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:3d50a038a2",
+   "title": "Ngoại trưởng Rubio nêu lý do Mỹ tấn công Cuba",
+   "translated": false,
+   "original_title": "Ngoại trưởng Rubio nêu lý do Mỹ tấn công Cuba",
+   "link": "https://bbw.vn/ngoai-truong-rubio-neu-ly-do-my-tan-cong-cuba-62629.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:51b75a00f1",
+   "title": "Hoàng tử Saudi Arabia bán bớt cổ phiếu ở các công ty công nghệ, tài chính",
+   "translated": false,
+   "original_title": "Hoàng tử Saudi Arabia bán bớt cổ phiếu ở các công ty công nghệ, tài chính",
+   "link": "https://bbw.vn/hoang-tu-saudi-arabia-ban-bot-co-phieu-o-cac-cong-ty-cong-nghe-tai-chinh-62630.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:db0d6dd0e9",
+   "title": "Hacker đột nhập môi trường thử nghiệm, đánh cắp mã AI Gemini của Google",
+   "translated": false,
+   "original_title": "Hacker đột nhập môi trường thử nghiệm, đánh cắp mã AI Gemini của Google",
+   "link": "https://bbw.vn/hacker-dot-nhap-moi-truong-thu-nghiem-danh-cap-ma-ai-gemini-cua-google-62628.html"
+  },
+  {
+   "ref": "tg-marketfeed:1103087",
+   "title": "Anthropic đình chỉ quyền truy cập AI của SpaceX và Tesla sau cáo buộc dùng để huấn luyện Grok, phủ bóng thỏa thuận điện toán 3 tỷ USD/tháng",
+   "translated": true,
+   "original_title": "ANTHROPIC SUSPENDED SPACEX AND TESLA ACCESS TO ITS AI MODELS AFTER SPACEX ENGINEERS ALLEGEDLY USED THEM TO TRAIN GROK; DISPUTE CLOUDS ANTHROPIC'S PLAN TO PAY SPACEX $3 BILLION PER MONTH FOR COMPUTING POWER. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103082",
+   "title": "Giá nhôm giảm 1,7% xuống 2.506 USD/tấn, thấp nhất từ tháng 6/2025 do lo ngại dư cung toàn cầu năm 2027",
+   "translated": true,
+   "original_title": "ALUMINUM FELL 1.7% TO $2,506 A TON, ITS LOWEST SINCE JUNE 2025, AND IS HEADING FOR A MORE THAN 16% ANNUAL DECLINE AS EXPECTATIONS OF RISING OUTPUT IN INDONESIA AND ELSEWHERE FUEL CONCERNS OF A GLOBAL SURPLUS IN 2027, OVERSHADOWING THE CURRENT LME SUPPLY SQUEEZE. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421593",
+   "title": "Fujitsu dự kiến đầu tư 300 tỷ yen vào điện toán lượng tử, hướng tới có lãi sau năm 2030",
+   "translated": false,
+   "original_title": "▫️ Fujitsu dự kiến đầu tư 300 tỷ yen vào mảng điện toán lượng tử, hướng tới có lãi sau năm 2030 Theo Nikkei, Chủ tịch Fujitsu Tokita Takahito cho biết công ty dự định đầu tư 300 tỷ yen (khoảng 1,85 tỷ USD) vào điện toán lượng tử trong 5 năm kể từ năm tài chính 2027, nhằm xây dựng nền tảng công nghệ trong nước. Ông Tokita nói rằng nếu không huy động được sức mạnh tập thể, bao gồm cả mạng lưới cung ",
+   "link": null
+  }
+ ],
+ "content_sha": "2fe0f15e19437bfa2eb48360d86e174501b07b9aa26d43709fd3183c3c38f164"
+}
