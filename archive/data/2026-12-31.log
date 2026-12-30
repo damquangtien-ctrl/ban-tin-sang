@@ -1,0 +1,27 @@
+
+########## CHAY LUC 2026-12-31 06:45:11 ##########
+
+=== 1/5 KIEM DINH ===
+KIEM DINH bulletin.json (2026-12-31, ban daily)
+   the gioi 16 tin · Viet Nam 48 tin / 8 bao · phap ly 8 tin · chot quyen 0 ma
+   DAT: khong loi, 0 canh bao
+
+=== 2/5 RENDER ===
+Render xong: 2026-12-31 · the gioi 16 · Viet Nam 48 · phap ly 8
+   /home/user/ban-tin-sang/index.html
+   /home/user/ban-tin-sang/archive/2026-12-31.html
+
+=== 3/5 XUAT BAN ===
+CANH BAO: sau 6 lan kiem, trang phuc vu van chua khop sha noi dung moi.
+  GitHub Pages co the build cham - trang se tu len sau. KHONG chan buoc gui tin.
+Da xuat ban 2026-12-31: commit 993d9968a76c · sha noi dung b1146b375c80656d
+
+=== 4/5 GUI TIN NHAN ===
+Giao nhan: 📈 BẢN TIN SÁNG 31/12 | content_sha 2fe0f15e1943 | commit 993d9968a76c
+   telegram user/928f6fc4179d OK message_id=361
+   zalo     user/593dd2adbb87 OK message_id=b88fd2d0e924df7d8632
+   Bien nhan: /home/user/ban-tin-sang/archive/data/2026-12-31.json
+KET QUA: 2 dich da giao (telegram=sent, zalo=sent)
+HOAN TAT luc 2026-12-31 06:46:32 - trang da len, ca hai kenh da giao
+
+=== 5/5 GHI BIEN NHAN ===
