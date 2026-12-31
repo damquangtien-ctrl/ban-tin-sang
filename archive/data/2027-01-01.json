@@ -1,0 +1,655 @@
+{
+ "date": "2027-01-01",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Bloomberg",
+   "text": "Giá dầu tăng vọt (WTI +5,9%, Brent +7,1%) kéo chứng khoán Mỹ giảm điểm trong phiên cuối năm 2026 giữa lo ngại chiến sự mới."
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Ông Trump ký sắc lệnh nâng thuế nhập khẩu ô tô và phụ tùng Canada từ 25% lên 35%."
+  },
+  {
+   "source": "CafeF",
+   "text": "VNM: Vinamilk chính thức chốt ngày miễn nhiệm Tổng Giám đốc Mai Kiều Liên."
+  },
+  {
+   "source": "CafeF",
+   "text": "HDX: Cổ phiếu HD Securities chào sàn HoSE phiên cuối năm, thanh khoản dẫn đầu thị trường, vốn hóa vượt 2 tỷ USD."
+  },
+  {
+   "source": "Vietstock",
+   "text": "VN-Index chốt phiên 31/12 ở 1.579,95 điểm, khối ngoại mua ròng phiên thứ 4 liên tiếp khoảng 316 tỷ đồng."
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:30e0d00800",
+     "title": "HCM: Vì sao HSC bị xử phạt?"
+    },
+    {
+     "ref": "cafef:94f0af9ef4",
+     "title": "TNI: Một cá nhân dùng 11 tài khoản thao túng cổ phiếu, bị phạt 1,5 tỷ đồng"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:832cd174a5",
+     "title": "Chương Dương, Đức Long Gia Lai và Thủy sản Ngô Quyền bị phạt tổng cộng gần 500 triệu vì loạt lỗi công bố thông tin"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:eb26c4c1b0",
+     "title": "Loạt vi phạm chứng khoán bị xử phạt"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:ceeb4db837",
+     "title": "20 doanh nghiệp khai thác khoáng sản ở Lâm Đồng bị phát hiện sai phạm"
+    },
+    {
+     "ref": "vnexpress:53564a3e4e",
+     "title": "Đại gia bị cáo buộc đưa hối lộ 45,5 tỷ đồng khai không biết cấp dưới 'chạy' thủ tục"
+    },
+    {
+     "ref": "vnexpress:dae8c5be6b",
+     "title": "Dùng hơn 500 công ty 'ma' bán hóa đơn khống 100.000 tỷ đồng"
+    }
+   ],
+   "source": "VnExpress"
+  },
+  {
+   "items": [
+    {
+     "ref": "google-news-ph-p-l:442aba6ee9",
+     "title": "NVL: Công ty con No Va Thảo Điền bị xử phạt vì vi phạm công bố thông tin trái phiếu"
+    },
+    {
+     "ref": "google-news-ph-p-l:81f3b34a8c",
+     "title": "Thanh tra Chính phủ đưa Garena, FPT Play và VieON vào kế hoạch thanh tra chính thức năm 2027 - Báo Pháp Luật Việt Nam"
+    }
+   ],
+   "source": "Google News Pháp lý"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+5,49 (+0,35%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.579,95 điểm"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~11.600 tỷ đồng"
+   },
+   {
+    "change": "phiên mua ròng thứ 4 liên tiếp",
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng ~316 tỷ đồng"
+   },
+   {
+    "change": null,
+    "direction": "flat",
+    "label": "USD/VND (VCB bán)",
+    "value": "26.200 đồng"
+   }
+  ],
+  "summary": "Phố Wall giảm điểm trong phiên giao dịch cuối cùng của năm 2026 khi giá dầu tăng vọt (WTI +5,91% lên 80,87 USD/thùng, Brent +7,13% lên 90,33 USD/thùng) giữa lo ngại leo thang căng thẳng liên quan Iran-Cuba và cảnh báo drone nhắm vào Mar-a-Lago: S&P 500 giảm 0,90%, Dow Jones giảm 0,88%, Nasdaq giảm 0,96%, trong khi USD (DXY) tăng 0,42% và Bitcoin giảm 1,53%. Tính chung cả năm 2026, dầu Brent tăng khoảng 48% - mạnh nhất từ 2021 - trong khi vàng có năm tệ nhất kể từ 2013. Trong nước, VN-Index chốt phiên 31/12 - phiên cuối cùng của năm - ở 1.579,95 điểm, tăng 0,35%; thanh khoản HOSE đạt khoảng 11.600 tỷ đồng; khối ngoại mua ròng phiên thứ 4 liên tiếp với giá trị khoảng 316 tỷ đồng.",
+  "tiles": [
+   {
+    "change_pct": -0.9,
+    "label": "S&P 500",
+    "value": "7.265,6"
+   },
+   {
+    "change_pct": -0.88,
+    "label": "Dow Jones",
+    "value": "49.520,8"
+   },
+   {
+    "change_pct": -0.96,
+    "label": "Nasdaq",
+    "value": "24.493,2"
+   },
+   {
+    "change_pct": 5.91,
+    "label": "Dầu WTI",
+    "value": "80,87"
+   },
+   {
+    "change_pct": 7.13,
+    "label": "Dầu Brent",
+    "value": "90,33"
+   },
+   {
+    "change_pct": null,
+    "label": "Vàng thế giới",
+    "value": "—"
+   },
+   {
+    "change_pct": -1.53,
+    "label": "Bitcoin",
+    "value": "49.175 USD"
+   },
+   {
+    "change_pct": 0.42,
+    "label": "DXY",
+    "value": "107,45"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:52eb641c0e",
+     "title": "Dưới lòng đất một tỉnh miền Bắc có gần 20 tỷ lít nước nóng, nhiệt độ lên tới 53 độ C, đủ đổ đầy gần 8.000 bể bơi Olympic: Doanh nghiệp khai thác sắp lên sàn"
+    },
+    {
+     "ref": "cafef:30098ad35c",
+     "title": "Hai năm liên tiếp, một ông lớn ngành dược Việt Nam thay người điều hành đúng ngày 1/1"
+    },
+    {
+     "ref": "cafef:8a656493cb",
+     "title": "HPG: Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát hụt hơn 2.600 tỷ đồng"
+    },
+    {
+     "ref": "cafef:6c22daa5c6",
+     "title": "MWG: Điện Máy Xanh ước lãi 10.500 tỷ đồng năm 2026, tăng hơn 70% so với năm trước"
+    },
+    {
+     "ref": "cafef:aa6a8ac967",
+     "title": "VNZ: CEO VNG Kelly Wong thay nhà sáng lập Lê Hồng Minh làm Tổng giám đốc CTCP GreenNode"
+    },
+    {
+     "ref": "cafef:6d4f635a11",
+     "title": "Từ hôm nay (1/1), Việt Nam áp dụng quy định mới về tài sản mã hóa, liên quan trực tiếp đến số dư và giao dịch của nhà đầu tư"
+    },
+    {
+     "ref": "cafef:5212f586a6",
+     "title": "BSR: CTCK dự báo bất ngờ về lợi nhuận sau năm bứt tốc"
+    },
+    {
+     "ref": "cafef:33533664de",
+     "title": "Công ty của tỷ phú Phạm Nhật Vượng trúng 3 dự án điện gió hơn 10.500 tỷ đồng, hé lộ giá điện trúng thầu"
+    },
+    {
+     "ref": "cafef:7611cf9446",
+     "title": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam"
+    },
+    {
+     "ref": "cafef:9a7eebf4d3",
+     "title": "Đại gia Trần Kim Chung muốn đưa AI ra đồng ruộng miền Tây, vừa khởi công tổ hợp 2.109 tỷ đồng, đặt mục tiêu quy tụ 5.000 kỹ sư"
+    },
+    {
+     "ref": "cafef:da799c976e",
+     "title": "Kiểm toán Nhà nước ‘vào cuộc’, lợi nhuận một doanh nghiệp bất ngờ tăng gần 30%"
+    },
+    {
+     "ref": "cafef:9f63329930",
+     "title": "PVC: PVChem đạt doanh thu kỷ lục 7.500 tỷ đồng, triển khai tăng vốn gần gấp đôi"
+    },
+    {
+     "ref": "cafef:8c3ad3ac0c",
+     "title": "HPG: Hòa Phát tuyên bố nhận tổng đơn hàng 21.000 tấn thép chất lượng cao trong năm 2026"
+    },
+    {
+     "ref": "cafef:82e547a97b",
+     "title": "Chứng khoán mất hơn 200 điểm trong năm 2026"
+    },
+    {
+     "ref": "cafef:7c8e5c0555",
+     "title": "BCM: Becamex hé lộ kế hoạch đầu tư 353.000 tỷ đồng, tính huy động vốn qua IPO, M&A"
+    },
+    {
+     "ref": "cafef:6baa6ddc04",
+     "title": "DNSE dự kiến thành lập công ty quản lý quỹ"
+    },
+    {
+     "ref": "cafef:fbe9e67ad7",
+     "title": "VNM: Vinamilk chính thức chốt ngày miễn nhiệm Tổng Giám đốc Mai Kiều Liên"
+    },
+    {
+     "ref": "cafef:461a0ac15c",
+     "title": "NVL: Novaland lại rơi"
+    },
+    {
+     "ref": "cafef:727d705555",
+     "title": "Sau 27 phiên không biết giảm, một cổ phiếu ngân hàng bất ngờ nằm sàn đúng ngày cuối năm"
+    },
+    {
+     "ref": "cafef:620b6e8633",
+     "title": "HDX: HD Securities ngày chào sàn, thanh khoản \"vô địch\" thị trường, vốn hóa vượt ngưỡng 2 tỷ USD"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:41faf0bcb8",
+     "title": "HOSE ban hành chỉ số cho Bảng Prime và Standard"
+    },
+    {
+     "ref": "vietstock:804b85c3c1",
+     "title": "EVN triển khai cụm dự án truyền tải điện gần 4,200 tỷ đồng tại Quảng Trị"
+    },
+    {
+     "ref": "vietstock:7c10791c7e",
+     "title": "Giao bổ sung vốn đầu tư công trung hạn cho chương trình mục tiêu quốc gia"
+    },
+    {
+     "ref": "vietstock:a6b0a9e90c",
+     "title": "Sửa quy định quản lý dự trữ ngoại hối, bổ sung hỗ trợ thanh khoản tổ chức tín dụng bị rút tiền hàng loạt"
+    },
+    {
+     "ref": "vietstock:0bd7e601f4",
+     "title": "Tập đoàn Đường sắt Quốc gia Việt Nam được áp dụng cơ chế tài chính đặc thù"
+    },
+    {
+     "ref": "vietstock:86564d01bd",
+     "title": "10 cổ phiếu giảm mạnh nhất năm 2026"
+    },
+    {
+     "ref": "vietstock:b6ffefc792",
+     "title": "Masterise Retail Hà Nội chuyển thành công ty cổ phần, thay Chủ tịch và Tổng Giám đốc"
+    },
+    {
+     "ref": "vietstock:de3c9708bd",
+     "title": "Vốn hóa thị trường chứng khoán Việt Nam năm 2026 đạt 9.3 triệu tỷ đồng"
+    },
+    {
+     "ref": "vietstock:2220df20aa",
+     "title": "TMS: Transimex chưa bỏ cuộc với kế hoạch mua 1,5 triệu cổ phiếu VMT"
+    },
+    {
+     "ref": "vietstock:b9a39aa300",
+     "title": "Chính thức nâng ngưỡng xác định ngân hàng quy mô lớn lên trên 500,000 tỷ từ 2027"
+    },
+    {
+     "ref": "vietstock:88ff44c10f",
+     "title": "Tiếp tục kéo dài thời hạn áp dụng ưu đãi thuế với mặt hàng xăng, dầu đến 31/3/2027"
+    },
+    {
+     "ref": "vietstock:0f7dcad5b0",
+     "title": "Nhìn lại thị trường chứng khoán 2026: Thử thách sức bền trước vị thế mới"
+    },
+    {
+     "ref": "vietstock:2113d0fb05",
+     "title": "TNH: Chuỗi bệnh viện TNH thay Tổng Giám đốc lần thứ 2 trong năm"
+    },
+    {
+     "ref": "vietstock:50c6fb661d",
+     "title": "Sở hữu 49% FE Credit, SMFG tiếp tục mở rộng đế chế ngân hàng tại châu Á bằng thương vụ 8 tỷ USD"
+    },
+    {
+     "ref": "vietstock:91867e1d10",
+     "title": "YBM: Thoái sạch 2 công ty con sau nửa năm, mua 19% vốn Simco - Fansipan từ Chủ tịch"
+    },
+    {
+     "ref": "vietstock:217f5bd26a",
+     "title": "REE: REE Energy lập pháp nhân triển khai cụm điện gió 21 ngàn tỷ tại Vĩnh Long"
+    },
+    {
+     "ref": "vietstock:a7e3f8fd42",
+     "title": "Doanh nghiệp đồng loạt điều chỉnh thuế VAT về 10% từ 1/1/2027"
+    },
+    {
+     "ref": "vietstock:b1900e343d",
+     "title": "SBT: Thành Thành Công - Biên Hòa thông báo chào bán trái phiếu ra công chúng (đợt 1)"
+    },
+    {
+     "ref": "vietstock:c42997acd5",
+     "title": "CLW: Cấp nước Chợ Lớn bị truy thu thuế và chậm nộp hơn 1 tỷ đồng"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:2af5410e55",
+     "title": "Cổ phiếu chứng khoán trước cơ hội tái định giá"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:45ba0c308c",
+     "title": "Sự kiện chứng khoán đáng chú ý ngày 1/1"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:c03ea24d5a",
+     "title": "Cá nhân cho thuê bất động sản từ 1 tỷ đồng trở xuống được miễn thuế"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:77806e0aa8",
+     "title": "Nhận diện động lực khối ngoại trên thị trường M&A địa ốc"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:1db49a6b8a",
+     "title": "VinaCapital dự báo VN-Index tăng 10 - 13% năm 2027, kỳ vọng bước ngoặt lãi suất"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e7f99caacc",
+     "title": "VBB: Chủ tịch Vietbank dự kiến mua hơn 14,2 triệu cổ phiếu"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:cb1e5d06b8",
+     "title": "HD SAISON chia cổ tức bằng tiền 55%, mở ra giai đoạn phát triển mới với mô hình công ty cổ phần"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4d46d43840",
+     "title": "Bảo hiểm phi nhân thọ sớm nhìn sang 2027"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:7b0e06354f",
+     "title": "Xuất nhập khẩu 2027: Mục tiêu cao, áp lực điều hành lớn"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:f5503075f1",
+     "title": "Royal Invest (RYG): Chủ tịch HĐQT không mua vào 1,5 triệu cổ phiếu đăng ký"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:eee26e1a6a",
+     "title": "Thủy điện Hủa Na (HNA) đặt mục tiêu lãi 293 tỷ đồng năm 2027"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e7a73219c0",
+     "title": "Quỹ đầu tư bị rút ròng tháng thứ 25 liên tiếp, áp lực gia tăng tại nhóm ETF"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e28941731e",
+     "title": "Giảm lãi suất cho vay: Cần sức bật từ nội lực ngân hàng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:2c2b7e8c5e",
+     "title": "Đường sắt mở dư địa tăng trưởng cho xây dựng, vật liệu"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:594cfd856a",
+     "title": "Huế: Doanh thu khu vực FDI ước đạt 1,95 tỷ USD"
+    },
+    {
+     "ref": "b-o-u-t:7cbd0bcd8c",
+     "title": "Bắc Ninh gỡ vướng cho doanh nghiệp, định hướng lại phát triển bất động sản"
+    },
+    {
+     "ref": "b-o-u-t:457fce0a9c",
+     "title": "Việt Nam cần gì để công suất trung tâm dữ liệu lên gần 2,7 lần?"
+    },
+    {
+     "ref": "b-o-u-t:2765b2b627",
+     "title": "Cảng hàng không quốc tế Phú Quốc lập kỷ lục với 190 lượt chuyến bay trong ngày 31/12/2026"
+    },
+    {
+     "ref": "b-o-u-t:668339e0d6",
+     "title": "Hé lộ vai trò tư vấn Việt tại siêu Dự án đường sắt tốc độ cao Bắc - Nam"
+    },
+    {
+     "ref": "b-o-u-t:84e8b9dea7",
+     "title": "Đà Nẵng sẽ khởi công Bến cảng Liên Chiểu, phần hạ tầng dùng chung còn lại trong năm 2027"
+    },
+    {
+     "ref": "google-news-ph-p-l:567e124a1a",
+     "title": "[Infographic] Toàn cảnh thị trường cổ phiếu Việt Nam năm 2026"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:060ca30375",
+     "title": "Ngày 1/1, người có tài khoản chứng khoán tại các công ty sau cần đặc biệt lưu ý"
+    },
+    {
+     "ref": "markettimes:855a0dfe8f",
+     "title": "CTG: VietinBank tất toán trước hạn 3.200 tỷ đồng trái phiếu kỳ hạn 5 năm"
+    },
+    {
+     "ref": "markettimes:de090bccfa",
+     "title": "Sàn tài sản mã hóa SCEX của “bầu Thụy” mở cửa từ ngày 5/1, mua bảo hiểm rủi ro tài sản số"
+    },
+    {
+     "ref": "markettimes:4248b927cc",
+     "title": "VinaCapital: Lãi suất giảm 1 điểm phần trăm có thể kích hoạt chu kỳ tái định giá chứng khoán"
+    },
+    {
+     "ref": "markettimes:ef26961132",
+     "title": "Bancassurance đón thêm động lực tăng trưởng trong năm 2027"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:e767de9f26",
+     "title": "Kinh tế 2027: Mục tiêu cao, điều kiện vốn là then chốt"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:87223c6bed",
+     "title": "Chủ tịch ZaloPay: Đừng vội tính ROI khi triển khai AI"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:217deaaa16",
+     "title": "FDI NHẬT BẢN TẠI VIỆT NAM – KỲ 2: Bảy điểm nghẽn và 10 giải pháp để FDI Nhật Bản không dừng lại ở lắp ráp"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:f2d8eedb2f",
+     "title": "Đồng Nai phát triển khu kinh tế, sân bay Long Thành là hạt nhân"
+    },
+    {
+     "ref": "ti-n-phong:86aa1d835c",
+     "title": "Trung Chính thi công 4 nhịp vòm thép cầu Trần Hưng Đạo, kết nối đôi bờ sông Hồng"
+    },
+    {
+     "ref": "ti-n-phong:871a9b62bb",
+     "title": "EVN đầu tư gần 4.200 tỷ đồng xây lưới điện 500 kV, đón nguồn điện từ Lào"
+    },
+    {
+     "ref": "ti-n-phong:787c36a818",
+     "title": "VIC: Vingroup dành hơn 47.000 tỷ đồng triển khai các hoạt động đền ơn đáp nghĩa"
+    },
+    {
+     "ref": "ti-n-phong:0285aa55a4",
+     "title": "Dự báo sắp giảm lãi suất: Dễ thở vay mua nhà, hạ nhiệt áp lực chi tiêu"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:04c1a43c9a",
+     "title": "Cục Thuế cảnh báo hóa đơn tăng đột biến trước khi hết giảm thuế giá trị gia tăng"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:b7d50f749a",
+     "title": "PIT: Nghị quyết HĐQT về việc phê duyệt thực hiện giao dịch với các đối tượng có liên quan năm 2027"
+    },
+    {
+     "ref": "hose:c260f455c2",
+     "title": "VHM: Bổ sung Báo cáo tình hình quản trị công ty"
+    },
+    {
+     "ref": "hose:9632ece3d1",
+     "title": "MSB: Thông báo ngày ĐKCC lấy ý kiến cổ đông bằng văn bản"
+    },
+    {
+     "ref": "hose:c626fd8633",
+     "title": "LBE: Nghị quyết HĐQT về việc miễn nhiệm Giám đốc Tài chính, thông báo thay đổi nhân sự và đơn xin miễn nhiệm"
+    },
+    {
+     "ref": "hose:37f26b93f4",
+     "title": "CKG: Báo cáo kết quả giao dịch cổ phiếu của Người nội bộ Trần Thọ Thắng"
+    },
+    {
+     "ref": "hose:706c99fbc3",
+     "title": "PVT: Thông báo thay đổi nhân sự (kèm Quyết định HĐQT)"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:ec9d008453",
+   "title": "Chứng khoán Mỹ lao dốc khi giá dầu tăng vọt vì lo ngại chiến sự mới",
+   "translated": true,
+   "original_title": "Stocks Slide as Oil Surges on Fresh War Worries",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video"
+  },
+  {
+   "ref": "tg-marketfeed:1103380",
+   "title": "Dầu Brent tăng khoảng 48%, WTI tăng khoảng 41% trong năm 2026 — mức tăng mạnh nhất kể từ 2021",
+   "translated": true,
+   "original_title": "BRENT CRUDE FUTURES RISE ABOUT 48% IN 2026, THEIR BIGGEST ANNUAL GAIN SINCE 2021. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103410",
+   "title": "Ông Trump ký sắc lệnh nâng thuế nhập khẩu ô tô và phụ tùng Canada từ 25% lên 35%",
+   "translated": true,
+   "original_title": "TRUMP RAISES TARIFFS ON CANADIAN CARS AND AUTO PARTS TO 35% PRESIDENT TRUMP HAS SIGNED A PROCLAMATION RAISING U.S. TARIFFS ON CANADIAN PASSENGER VEHICLES FROM 25% TO 35%, REUTERS REPORTS. CANADIAN CORE AUTOMOBILE PARTS WILL ALSO FACE A 35% TARIFF, INTENSIFYING TRADE PRESSURE ON CANADA’S AUTOMOTIVE INDUSTRY. FOR VEHICLES AND PARTS QUALIFYING UNDER THE USMCA TRADE AGREEMENT, THE TARIFF WILL APPLY ON",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103419",
+   "title": "Các phòng thí nghiệm AI thuê kiểm toán an toàn độc lập theo thỏa thuận với Nhà Trắng - Semafor",
+   "translated": true,
+   "original_title": "AI LABS ENGAGE EXTERNAL SAFETY AUDITORS UNDER WHITE HOUSE AGREEMENT - SEMAFOR ...",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421691",
+   "title": "🔴 Trump: Trao đổi 1.400 tù binh Nga-Ukraine, ngừng bắn Năm Mới từ 31/12 Ông Trump tuyên bố 1.400 tù binh cuối cùng trong thỏa thuận do nhóm của ông đàm phán tại Abu Dhabi giữa Nga và Ukraine (700 mỗi bên) sẽ được trao đổi và thả tại Belarus trong ngày 30 và 31/12, dự kiến về nhà…",
+   "translated": false,
+   "original_title": "🔴 Trump: Trao đổi 1.400 tù binh Nga-Ukraine, ngừng bắn Năm Mới từ 31/12 Ông Trump tuyên bố 1.400 tù binh cuối cùng trong thỏa thuận do nhóm của ông đàm phán tại Abu Dhabi giữa Nga và Ukraine (700 mỗi bên) sẽ được trao đổi và thả tại Belarus trong ngày 30 và 31/12, dự kiến về nhà kịp đón Năm Mới. Ông cho biết đây là cuộc trao đổi tù binh lớn nhất của cuộc chiến này, nhờ nỗ lực ngoại giao của Mỹ và ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103415",
+   "title": "Ông Trump xác nhận cảnh báo tình báo Israel về nguy cơ Cuba dùng drone tấn công dinh thự Mar-a-Lago",
+   "translated": true,
+   "original_title": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO PRESIDENT TRUMP CONFIRMED HE WAS BRIEFED ON ISRAELI INTELLIGENCE SUGGESTING DRONES BASED IN CUBA COULD TARGET HIS MAR-A-LAGO ESTATE IN FLORIDA, NBC NEWS REPORTS. “WE HAVE GREAT DEFENSE. IF WE DIDN’T KNOW ABOUT IT, IT WOULD HAVE BEEN DANGEROUS. BUT WE KNEW ABOUT IT,” TRUMP SAID. REUTERS PREVIOUSLY REPORTED THAT ISRAE",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103394",
+   "title": "Iran bác bỏ cáo buộc cung cấp drone hoặc vũ khí tấn công cho Cuba",
+   "translated": true,
+   "original_title": "IRAN DENIES CLAIMS THAT IT SUPPLIED CUBA WITH DRONES OR OFFENSIVE WEAPONS, CALLING THEM A LIE. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103393",
+   "title": "Liên quân do Saudi Arabia dẫn đầu đánh chặn tên lửa hành trình và drone Houthi nhắm vào Riyadh",
+   "translated": true,
+   "original_title": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED A HOUTHI CRUISE MISSILE AND DRONE TARGETING RIYADH, AS WELL AS ANOTHER DRONE HEADED TOWARD WESTERN SAUDI ARABIA. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-dubaotiente:111160",
+   "title": "(Tiêu điểm) Tổng kết 2026: Lạm phát trở lại, lợi suất tăng vọt và giao dịch AI mất đà Chi tiết xem tại: https://dubaotiente.net/tieu-diem/tong-ket-2026-lam-phat-tro-lai-loi-suat-tang-vot-va-giao-dich-ai-mat-da-115760.html",
+   "translated": false,
+   "original_title": "(Tiêu điểm) Tổng kết 2026: Lạm phát trở lại, lợi suất tăng vọt và giao dịch AI mất đà Chi tiết xem tại: https://dubaotiente.net/tieu-diem/tong-ket-2026-lam-phat-tro-lai-loi-suat-tang-vot-va-giao-dich-ai-mat-da-115760.html",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103396",
+   "title": "Nvidia giảm 28% trong năm 2026, thổi bay 1.300 tỷ USD vốn hóa",
+   "translated": true,
+   "original_title": "*NVIDIA DROPS 28% FOR THE YEAR, ERASING $1.3 TRILLION IN VALUE $NVDA ...",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:1c4d8612b1",
+   "title": "Gary Gensler: Lo ngại sức ép của ông Trump lên hoạt động thương mại AI",
+   "translated": true,
+   "original_title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video"
+  },
+  {
+   "ref": "bloomberg:dc00a67b78",
+   "title": "Chiến lược đầu tư đa dạng hoá lại thua thị trường chứng khoán trong năm biến động",
+   "translated": true,
+   "original_title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year"
+  },
+  {
+   "ref": "tg-vnwallstreet:421698",
+   "title": "▫️ Peso Mexico giảm 10% so với đồng USD trong cả năm 2026, đóng cửa ở mức 20,0140 peso đổi 1 USD.",
+   "translated": false,
+   "original_title": "▫️ Peso Mexico giảm 10% so với đồng USD trong cả năm 2026, đóng cửa ở mức 20,0140 peso đổi 1 USD.",
+   "link": null
+  },
+  {
+   "ref": "tg-vnwallstreet:421697",
+   "title": "▫️ Trong tuần kết thúc ngày 30/12, lượng trái phiếu Mỹ do các ngân hàng trung ương nước ngoài nắm giữ giảm 1,979 tỷ USD, sau mức tăng 5,086 tỷ USD của tuần trước đó.",
+   "translated": false,
+   "original_title": "▫️ Trong tuần kết thúc ngày 30/12, lượng trái phiếu Mỹ do các ngân hàng trung ương nước ngoài nắm giữ giảm 1,979 tỷ USD, sau mức tăng 5,086 tỷ USD của tuần trước đó.",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103409",
+   "title": "Tổng kết tài sản 2026: Bitcoin giảm 44%, Nvidia mất 28%, AMD tăng 118%, Apple tăng 24%",
+   "translated": true,
+   "original_title": "CRYPTO & STOCK RETURNS IN 2026: CRYPTO: 🔴 XRP: -60% 🔴 BNB: -47% 🟢 HYPE: +179% 🔴 SOLANA: -52% 🔴 BITCOIN: -44% 🟢 ZCASH: +101% 🔴 TRUMP: -85% 🔴 ETHEREUM: -47% STOCKS: 🟢 META: +7% 🔴 TESLA: -13% 🟢 AMD: +118% 🟢 APPLE: +24% 🔴 NVIDIA: -28% 🔴 GOOGLE: -10% 🟢 SPACEX: +13% 🟢 AMAZON: +17% 🔴 MICROSOFT: -5% 🟢 ANTHROPIC: +74% 🟢 MODERNA: +765% OTHER: 🔴 GOLD: -17% 🔴 SILVER: -39% 🟢 COPPER: +6% 🟢 NASDAQ: +5% 🟢 S&P 500",
+   "link": null
+  },
+  {
+   "ref": "tin-nhanh-ch-ng-kho-n:e47e5d0f48",
+   "title": "Xuất khẩu dầu diesel từ Trung Đông giảm xuống mức thấp nhất trong nhiều năm",
+   "translated": false,
+   "original_title": "Xuất khẩu dầu diesel từ Trung Đông giảm xuống mức thấp nhất trong nhiều năm - Tin nhanh chứng khoán",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ0NfWkhZVmNkWmlpVFM2Znc3NEFZY3hMTDNVUHJqWDQ2SFBNSTdTb1VONTJiRjVybE1NbnRHVHZraTJwS1lQU2xDa1Y0SXBjR1R0ekQwRWctRkh6MXd5LUV2SVo3SmwwSjVNWUdYeVNSWkFQZDloQ1pYcTBVY3VGNG5jQWZ6WEluYUVtb3VJTHBMWkdvTnpIZW1KWGF4bWUyMndJanlrc0dQUzRYUVZ0UmM5VkdYMi10QVhRUkVna1lSVE0?oc=5"
+  },
+  {
+   "ref": "tin-nhanh-ch-ng-kho-n:9fb072cad3",
+   "title": "Mỹ sẽ áp thuế 15% lên đồng tinh luyện nhập khẩu",
+   "translated": false,
+   "original_title": "Mỹ sẽ áp thuế 15% lên đồng tinh luyện nhập khẩu - Tin nhanh chứng khoán",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV09RVmp5eVY4OFNUN2k4T1A5Zng3SkRwSWctcF9QWHpIeWlZOWlKQ0RGRzFkSURibXFBakxSbGNuVzBoWWtVZnAyVUZWM2dub2hsQlBXanlQSzk0cXRkZDh6T2V6Y2hfS1ZIVWVDczZ3bWYxSXowbFdrRWFpLTViUlJoR3doaXdYNWJHR2hXMGFpdnFtdVJ5NkQzN3nSAZgBQVVfeXFMTk1qYkVJMDRtN0NpdmZOWHBSZHBxVV9zQlhmZHd2cUxXLVN1OWh0bVlJUFo1MHo4bWNWNk1lazVmMTdIRE1weDBKYUhhUkRIQXdEUnd2NUV0cjMzNEJ1eXhHczBxTDYzR3NIOGxmbWpKSG8ybE95OEJMY0NpR01UanREc0d0MngxQlBtZDFEcUo5V2d2VUE3VXQ?oc=5"
+  }
+ ],
+ "content_sha": "3e86dc0335a6d9e4bbe271a03b3a87e78fd40ebce90370b3cc24e68f0cc1fc8b"
+}
