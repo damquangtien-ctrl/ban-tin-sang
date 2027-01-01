@@ -770,5 +770,44 @@
    "link": "https://bbw.vn/yardeni-du-bao-chung-khoan-my-se-tiep-tuc-tang-trong-nam-2027-62670.html"
   }
  ],
- "content_sha": "10c0bfabc5a0081b25d524f2bc0b28dcb17f053c7f1492c9fa93332f688d8bb9"
+ "content_sha": "10c0bfabc5a0081b25d524f2bc0b28dcb17f053c7f1492c9fa93332f688d8bb9",
+ "delivery": {
+  "publish": {
+   "ok": true,
+   "commit": "5e8b0b09e4c2c057713d73ab89c05786e5aa2d28",
+   "published_at": "2027-01-02T06:47:54+07:00"
+  },
+  "telegram": {
+   "ok": true,
+   "message_id": "363",
+   "sent_at": "2027-01-02T06:47:55+07:00",
+   "content_sha": "10c0bfabc5a0081b25d524f2bc0b28dcb17f053c7f1492c9fa93332f688d8bb9",
+   "targets": [
+    {
+     "target_id": "928f6fc4179d",
+     "kind": "user",
+     "ok": true,
+     "message_id": "363",
+     "sent_at": "2027-01-02T06:47:55+07:00",
+     "content_sha": "10c0bfabc5a0081b25d524f2bc0b28dcb17f053c7f1492c9fa93332f688d8bb9"
+    }
+   ]
+  },
+  "zalo": {
+   "ok": true,
+   "message_id": "8c5962cff5dcfd85a4ca",
+   "sent_at": "2027-01-02T06:47:56+07:00",
+   "content_sha": "10c0bfabc5a0081b25d524f2bc0b28dcb17f053c7f1492c9fa93332f688d8bb9",
+   "targets": [
+    {
+     "target_id": "593dd2adbb87",
+     "kind": "user",
+     "ok": true,
+     "message_id": "8c5962cff5dcfd85a4ca",
+     "sent_at": "2027-01-02T06:47:56+07:00",
+     "content_sha": "10c0bfabc5a0081b25d524f2bc0b28dcb17f053c7f1492c9fa93332f688d8bb9"
+    }
+   ]
+  }
+ }
 }
