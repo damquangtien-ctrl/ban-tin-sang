@@ -1,0 +1,774 @@
+{
+ "date": "2027-01-02",
+ "dividends": [],
+ "edition": "daily",
+ "highlights": [
+  {
+   "source": "Market News Feed",
+   "text": "Mỹ và Israel bất ngờ mở đợt không kích mới vào Iran đêm 1/1, Phố Wall và Bitcoin đồng loạt giảm mạnh, dầu thô biến động dữ dội."
+  },
+  {
+   "source": "Vietstock",
+   "text": "VN-Index khép lại năm 2026 ở 1.579,95 điểm (+0,35% phiên cuối), cả năm giảm 11,5%; khối ngoại mua ròng phiên thứ tư liên tiếp."
+  },
+  {
+   "source": "Market News Feed",
+   "text": "Mỹ chuẩn bị luật siết xuất khẩu chip tiên tiến sang Trung Quốc, Bắc Kinh tuyên bố sẽ đáp trả."
+  },
+  {
+   "source": "VnEconomy",
+   "text": "Fed dự báo giảm lãi suất nửa cuối 2027, kỳ vọng thúc đẩy dòng vốn ngoại quay lại thị trường Việt Nam."
+  },
+  {
+   "source": "Báo Đầu tư",
+   "text": "EU tăng hạn ngạch nhập khẩu thép từ Việt Nam kể từ 1/1/2027, mở thêm dư địa xuất khẩu cho doanh nghiệp thép."
+  }
+ ],
+ "legal": [
+  {
+   "items": [
+    {
+     "ref": "cafef:94f0af9ef4",
+     "title": "TNI: Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu, bị phạt 1,5 tỷ đồng"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:1043d18a4f",
+     "title": "HCM: Bị phạt 125 triệu đồng vì không báo cáo trước giao dịch mua 300.000 cổ phiếu NAF"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:eb26c4c1b0",
+     "title": "Loạt vi phạm chứng khoán bị xử phạt"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnexpress:e01139a76d",
+     "title": "Đại gia bất động sản hối lộ 45,5 tỷ đồng lo thủ tục dự án"
+    },
+    {
+     "ref": "vnexpress:ceeb4db837",
+     "title": "20 doanh nghiệp khai thác khoáng sản ở Lâm Đồng bị phát hiện sai phạm"
+    },
+    {
+     "ref": "vnexpress:74cc8ddb12",
+     "title": "Đường dây đánh bạc giao dịch hơn 1.000 tỷ đồng mỗi tháng"
+    },
+    {
+     "ref": "vnexpress:6550eefaa1",
+     "title": "Ba mẹ con lĩnh án trong đường dây bán 4.000 tài khoản ngân hàng cho tội phạm"
+    },
+    {
+     "ref": "vnexpress:dae8c5be6b",
+     "title": "Dùng hơn 500 công ty 'ma' bán hóa đơn khống 100.000 tỷ đồng"
+    }
+   ],
+   "source": "VnExpress"
+  }
+ ],
+ "market_data": {
+  "domestic": [
+   {
+    "change": "+5,49 (+0,35%)",
+    "direction": "up",
+    "label": "VN-Index",
+    "value": "1.579,95"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "HNX-Index",
+    "value": "—"
+   },
+   {
+    "change": "652,6 triệu cổ phiếu",
+    "direction": null,
+    "label": "Thanh khoản HOSE",
+    "value": "~11.600 tỷ đồng"
+   },
+   {
+    "change": "phiên thứ 4 liên tiếp",
+    "direction": "up",
+    "label": "Khối ngoại (HOSE)",
+    "value": "Mua ròng"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "Vàng SJC",
+    "value": "—"
+   },
+   {
+    "change": null,
+    "direction": null,
+    "label": "USD/VND (VCB bán)",
+    "value": "26.200"
+   }
+  ],
+  "summary": "Thị trường tài chính toàn cầu biến động mạnh sau khi Mỹ và Israel bất ngờ mở đợt không kích mới nhằm vào Iran trong đêm 1/1, khiến Phố Wall đóng cửa phiên cuối năm 2026 trong sắc đỏ (S&P 500 giảm 0,9%, Dow Jones giảm 0,88%, Nasdaq giảm 0,96%), Bitcoin lao dốc hơn 4% còn DXY tăng khi dòng tiền tìm nơi trú ẩn. Giá dầu và vàng thế giới biến động quá mạnh quanh thời điểm căng thẳng leo thang nên nguồn dữ liệu máy đọc tạm thời chưa xác định được; giá vàng SJC trong nước cũng chưa cập nhật được sáng nay. Tại Việt Nam, VN-Index đóng cửa phiên cuối năm 2026 (31/12) ở 1.579,95 điểm, tăng 5,49 điểm (+0,35%), nhưng cả năm vẫn giảm khoảng 11,5% so với cuối 2025; thanh khoản HOSE đạt khoảng 11.600 tỷ đồng (652,6 triệu cổ phiếu) và khối ngoại mua ròng phiên thứ tư liên tiếp. Riêng HNX-Index đã ngừng công bố từ 28/12/2026 sau khi 299 mã chuyển niêm yết sang HOSE.",
+  "tiles": [
+   {
+    "change_pct": -0.9,
+    "label": "S&P 500",
+    "value": "7.265,6"
+   },
+   {
+    "change_pct": -0.88,
+    "label": "Dow Jones",
+    "value": "49.520,8"
+   },
+   {
+    "change_pct": -0.96,
+    "label": "Nasdaq",
+    "value": "24.493,2"
+   },
+   {
+    "change_pct": null,
+    "label": "Dầu WTI",
+    "value": "—"
+   },
+   {
+    "change_pct": null,
+    "label": "Dầu Brent",
+    "value": "—"
+   },
+   {
+    "change_pct": null,
+    "label": "Vàng thế giới",
+    "value": "—"
+   },
+   {
+    "change_pct": -4.45,
+    "label": "Bitcoin",
+    "value": "47.130 USD"
+   },
+   {
+    "change_pct": 0.42,
+    "label": "DXY",
+    "value": "107,45"
+   }
+  ]
+ },
+ "vietnam": [
+  {
+   "items": [
+    {
+     "ref": "cafef:b594a7cb5a",
+     "title": "Bị loại khỏi rổ VN-Diamond, một cổ phiếu bất động sản bất ngờ được các quỹ gom ròng gần 30 triệu đơn vị"
+    },
+    {
+     "ref": "cafef:d8aa1b5063",
+     "title": "Một \"cá mập\" đình đám trên thị trường chứng khoán Việt Nam bị rút ròng hơn 19.000 tỷ đồng trong 3 năm"
+    },
+    {
+     "ref": "cafef:aadc284310",
+     "title": "Gần 2 tỷ USD vốn ngoại đang chờ giải ngân vào chứng khoán Việt Nam"
+    },
+    {
+     "ref": "cafef:91998f2a5c",
+     "title": "HDC: Chủ tịch Hodeco và người thân bị bán giải chấp hơn 4 triệu cổ phiếu"
+    },
+    {
+     "ref": "cafef:73563021f5",
+     "title": "DBC: Dabaco đặt mục tiêu lãi sau thuế hơn 1.200 tỷ đồng năm 2027"
+    },
+    {
+     "ref": "cafef:09cd5216b5",
+     "title": "OCBS phát hành lô trái phiếu 200 tỷ đồng"
+    },
+    {
+     "ref": "cafef:4973b3b745",
+     "title": "EVF: Huy động thành công 500 tỷ đồng trái phiếu \"3 không\""
+    },
+    {
+     "ref": "cafef:754a8eaadf",
+     "title": "Từ 1/1/2027, Việt Nam chính thức thống kê tài sản mã hóa"
+    },
+    {
+     "ref": "cafef:b8071d9943",
+     "title": "BSR: Dự kiến lợi nhuận trước thuế năm 2027 vượt 5.000 tỷ đồng"
+    },
+    {
+     "ref": "cafef:66654c6167",
+     "title": "NVL: Chủ tịch Novaland và tổ chức liên quan bị bán giải chấp cổ phiếu"
+    },
+    {
+     "ref": "cafef:fb78696ae8",
+     "title": "Công ty dệt may 69 năm tuổi chính thức đổi tên thành doanh nghiệp bất động sản, vốn điều lệ tăng gấp 11 lần"
+    },
+    {
+     "ref": "cafef:49cf44fd77",
+     "title": "Loạt ghế nóng tại nhiều doanh nghiệp đổi chủ từ ngày đầu năm 2027"
+    },
+    {
+     "ref": "cafef:8f48b68241",
+     "title": "Nhìn lại một năm sóng gió của vàng: Từ đỉnh 191,3 triệu đồng xuống đáy 128 triệu đồng/lượng, nhà đầu tư lỗ hơn 63 triệu đồng"
+    },
+    {
+     "ref": "cafef:dab93423c0",
+     "title": "Dự báo bất ngờ về chứng khoán"
+    },
+    {
+     "ref": "cafef:67548b66bf",
+     "title": "Ngày 1/1, người có tài khoản chứng khoán tại các công ty sau cần đặc biệt lưu ý"
+    },
+    {
+     "ref": "cafef:30098ad35c",
+     "title": "Hai năm liên tiếp, một ông lớn ngành dược Việt Nam thay người điều hành đúng ngày 1/1"
+    },
+    {
+     "ref": "cafef:8a656493cb",
+     "title": "HPG: Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát hụt hơn 2.600 tỷ đồng"
+    },
+    {
+     "ref": "cafef:6c22daa5c6",
+     "title": "MWG: Điện Máy Xanh ước lãi 10.500 tỷ đồng năm 2026, tăng hơn 70% so với năm trước"
+    },
+    {
+     "ref": "cafef:aa6a8ac967",
+     "title": "VNZ: CEO VNG Kelly Wong thay nhà sáng lập Lê Hồng Minh làm Tổng giám đốc CTCP GreenNode"
+    },
+    {
+     "ref": "cafef:5212f586a6",
+     "title": "BSR: CTCK dự báo bất ngờ về lợi nhuận sau năm bứt tốc"
+    }
+   ],
+   "source": "CafeF"
+  },
+  {
+   "items": [
+    {
+     "ref": "vietstock:7f2cf84428",
+     "title": "Hàn Quốc kỳ vọng tăng trưởng GDP tới 4% trong năm 2027 nhờ làn sóng AI"
+    },
+    {
+     "ref": "vietstock:fa35731e87",
+     "title": "Ngân hàng Nhà nước yêu cầu bảo đảm thanh toán an toàn, thông suốt dịp Tết"
+    },
+    {
+     "ref": "vietstock:e3a2d7e847",
+     "title": "Dự trữ dầu mỏ chiến lược của Mỹ giảm xuống mức thấp nhất kể từ năm 1982"
+    },
+    {
+     "ref": "vietstock:0466801af8",
+     "title": "Trung Quốc tuyên bố đáp trả lệnh cấm bán ôtô Trung Quốc tại Mỹ"
+    },
+    {
+     "ref": "vietstock:a2b13d456f",
+     "title": "Việt Nam trước cơ hội tăng trưởng cao trong năm 2027"
+    },
+    {
+     "ref": "vietstock:4d16c76aeb",
+     "title": "NAB: Gần 2.000 tỷ đồng nộp ngân sách năm 2026, ghi dấu mức đóng góp cao nhất trong 5 năm qua"
+    },
+    {
+     "ref": "vietstock:d34ebdb36b",
+     "title": "Thuế nhập khẩu đồng mới của Mỹ làm gia tăng lo ngại về chuỗi cung ứng toàn cầu"
+    },
+    {
+     "ref": "vietstock:4509a3fdb9",
+     "title": "HDX: Xin ý kiến cổ đông chia cổ tức, thưởng cổ phiếu tổng tỷ lệ 50%"
+    },
+    {
+     "ref": "vietstock:537516cb6e",
+     "title": "Những thông tin doanh nghiệp cổ phần hóa bắt buộc phải công bố trước khi đấu giá cổ phần"
+    },
+    {
+     "ref": "vietstock:666a28d796",
+     "title": "Nhìn lại dòng vốn ngoại năm 2026: Rút ròng 140 ngàn tỷ, vì sao nâng hạng rồi vẫn không thể giữ chân?"
+    },
+    {
+     "ref": "vietstock:8ce2cc598a",
+     "title": "Chính thức tăng lương tối thiểu vùng từ hôm nay"
+    },
+    {
+     "ref": "vietstock:7ab542e775",
+     "title": "Nội lực Việt Nam trong năm tăng tốc 2027"
+    },
+    {
+     "ref": "vietstock:7b26403c89",
+     "title": "10 cổ phiếu tăng mạnh nhất năm 2026"
+    },
+    {
+     "ref": "vietstock:b6ffefc792",
+     "title": "Masterise Retail Hà Nội chuyển thành công ty cổ phần, thay Chủ tịch và Tổng Giám đốc"
+    },
+    {
+     "ref": "vietstock:fbf1676cf6",
+     "title": "Chứng khoán Tuần 28-31/12/2026: Khép lại một năm đầy thử thách"
+    },
+    {
+     "ref": "vietstock:d07308780d",
+     "title": "Nhịp đập Thị trường 31/12: Chốt năm 2026 ở gần mốc 1,580"
+    },
+    {
+     "ref": "vietstock:2220df20aa",
+     "title": "TMS: Chưa bỏ cuộc với kế hoạch mua 1,5 triệu cổ phiếu VMT"
+    },
+    {
+     "ref": "vietstock:b9a39aa300",
+     "title": "Chính thức nâng ngưỡng xác định ngân hàng quy mô lớn lên trên 500,000 tỷ từ 2027"
+    },
+    {
+     "ref": "vietstock:88ff44c10f",
+     "title": "Tiếp tục kéo dài thời hạn áp dụng ưu đãi thuế với mặt hàng xăng, dầu đến 31/3/2027"
+    }
+   ],
+   "source": "Vietstock"
+  },
+  {
+   "items": [
+    {
+     "ref": "vneconomy:27ff7bc7d0",
+     "title": "Chứng khoán Mỹ khép lại năm 2026 bằng chuỗi 4 phiên giảm liên tiếp"
+    },
+    {
+     "ref": "vneconomy:9c3d1a36e6",
+     "title": "HOSE công bố chỉ số VNPrime và VNStandard"
+    },
+    {
+     "ref": "vneconomy:b232365b0d",
+     "title": "Bitcoin là tài sản chính giảm giá mạnh nhất thế giới năm nay"
+    },
+    {
+     "ref": "vneconomy:c490f47412",
+     "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027"
+    },
+    {
+     "ref": "vneconomy:6b6c2a3802",
+     "title": "Bán tháo trái phiếu kho bạc Mỹ trong năm 2026 đưa lợi suất lên mức cao nhất 25 năm"
+    },
+    {
+     "ref": "vneconomy:82737afb15",
+     "title": "Dự báo Fed cắt giảm lãi suất vào nửa cuối năm 2027, giúp tái định giá và cải thiện vốn ngoại vào Việt Nam"
+    },
+    {
+     "ref": "vneconomy:e694525d88",
+     "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật"
+    },
+    {
+     "ref": "vneconomy:525fae66b5",
+     "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027"
+    },
+    {
+     "ref": "vneconomy:894c2cbc2a",
+     "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?"
+    },
+    {
+     "ref": "vneconomy:fc49e20f78",
+     "title": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng"
+    },
+    {
+     "ref": "vneconomy:c8fb8ae632",
+     "title": "Điều gì khiến giá cổ phiếu Tesla trượt dốc trong năm 2026?"
+    },
+    {
+     "ref": "vneconomy:033f5b0dc1",
+     "title": "Quỹ ngoại: Định giá rẻ sẽ sớm trở thành động lực hỗ trợ thị trường trong năm 2027?"
+    },
+    {
+     "ref": "vneconomy:f28ac1dfd7",
+     "title": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027"
+    },
+    {
+     "ref": "vneconomy:3eb70f6502",
+     "title": "Các dự báo về giá bitcoin 2027 dao động từ 25.000 USD đến 150.000 USD"
+    },
+    {
+     "ref": "vneconomy:475f378015",
+     "title": "Chứng khoán Trung Quốc sắp khép lại năm tệ nhất 4 năm"
+    },
+    {
+     "ref": "vneconomy:f300b9385e",
+     "title": "Vàng tiếp tục trượt giá sau biên bản cuộc họp Fed, USD không ngừng tăng"
+    }
+   ],
+   "source": "VnEconomy"
+  },
+  {
+   "items": [
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:0beb308281",
+     "title": "Top 10 cổ phiếu tăng/giảm mạnh nhất tuần: Các tân binh chuyển sàn sang HOSE biến động mạnh - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:49d876ed2e",
+     "title": "Những dấu ấn bảo hiểm 2026 - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:3b705673b8",
+     "title": "Thị trường ảm đạm, địa chỉ Bitcoin hoạt động giảm xuống thấp nhất từ năm 2019 - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:9b0155bfd6",
+     "title": "Giảm lãi suất: Giới hạn chia sẻ và bài toán chi phí vốn - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:2debfd0431",
+     "title": "Xung đột địa chính trị và cuộc đua AI phủ bóng triển vọng thị trường năm 2027 - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:a97484b1b6",
+     "title": "Tám nhóm giải pháp cho mục tiêu tăng trưởng hai con số - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:2a2f38513f",
+     "title": "Thị trường Tết 2027: Nhà bán lẻ điều chỉnh cơ cấu hàng theo sức mua - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:e946adbb9f",
+     "title": "Dầu mỏ dẫn đầu đà tăng của giá hàng hóa trong năm 2026 - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4607cc560a",
+     "title": "PC1: Nhóm CII mua thêm 280.000 cổ phiếu Tập đoàn PC1"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:4e37699f40",
+     "title": "BVS: Điều chỉnh giảm kế hoạch lợi nhuận năm 2026 về 189,1 tỷ đồng"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:a99119e95a",
+     "title": "Hé lộ vai trò tư vấn Việt tại siêu Dự án đường sắt tốc độ cao Bắc - Nam - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:6b46774171",
+     "title": "Đà Nẵng sẽ khởi công Bến cảng Liên Chiểu, phần hạ tầng dùng chung còn lại trong năm 2027 - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:658d28276c",
+     "title": "Chủ đầu tư chung tay “vượt khó” thanh khoản - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:188432661a",
+     "title": "“Mưa” cổ tức tiền mặt cuối năm - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:d5fe143b78",
+     "title": "Rào cản của nhiều thương vụ thoái vốn - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:2af5410e55",
+     "title": "Cổ phiếu chứng khoán trước cơ hội tái định giá - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:45ba0c308c",
+     "title": "Sự kiện chứng khoán đáng chú ý ngày 1/1 - Tin nhanh chứng khoán"
+    },
+    {
+     "ref": "tin-nhanh-ch-ng-kho-n:0a1f41372b",
+     "title": "Thị trường tài chính 24h: Chứng khoán hồi nhẹ tuần cuối năm - Tin nhanh chứng khoán"
+    }
+   ],
+   "source": "Tin nhanh Chứng khoán"
+  },
+  {
+   "items": [
+    {
+     "ref": "b-o-u-t:aa66a4bfce",
+     "title": "EU tăng hạn ngạch nhập khẩu thép Việt Nam từ 1/1/2027 - Baodautu.vn"
+    },
+    {
+     "ref": "b-o-u-t:b4b28cb206",
+     "title": "Địa ốc 2027: Cảnh báo nhiều doanh nghiệp nguy cơ mất thanh khoản, HoREA đề xuất lãi vay NOXH 4,8–5%/năm - Baodautu.vn"
+    },
+    {
+     "ref": "b-o-u-t:b402fcc81a",
+     "title": "Trái phiếu doanh nghiệp năm 2027: Từ mở rộng quy mô đến nâng chuẩn thị trường - Baodautu.vn"
+    },
+    {
+     "ref": "b-o-u-t:b9808309b7",
+     "title": "Thách thức trong cung ứng, điều hành xăng dầu năm 2027 - Baodautu.vn"
+    }
+   ],
+   "source": "Báo Đầu tư"
+  },
+  {
+   "items": [
+    {
+     "ref": "markettimes:8cc59bea94",
+     "title": "Sàn tài sản mã hóa SCEX của “bầu Thụy” ấn định ngày mở cửa, mua bảo hiểm rủi ro tài sản số"
+    },
+    {
+     "ref": "markettimes:855a0dfe8f",
+     "title": "CTG: VietinBank tất toán trước hạn 5 năm 3.200 tỷ đồng trái phiếu"
+    },
+    {
+     "ref": "markettimes:11ed731807",
+     "title": "NVL: Novaland lại rơi"
+    },
+    {
+     "ref": "markettimes:5fc3a9758e",
+     "title": "Sau 27 phiên không biết giảm, một cổ phiếu ngân hàng bất ngờ nằm sàn đúng ngày cuối năm"
+    }
+   ],
+   "source": "MarketTimes"
+  },
+  {
+   "items": [
+    {
+     "ref": "bloomberg-businessweek-vn:a24bb95a4c",
+     "title": "Dự đoán bức tranh quản lý tài sản tại Việt Nam vào năm 2027"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:d869d3173c",
+     "title": "Bê bối bủa vây Jensen Huang, Nvidia sẽ đi về đâu?"
+    },
+    {
+     "ref": "bloomberg-businessweek-vn:e767de9f26",
+     "title": "Kinh tế 2027: Mục tiêu cao, điều kiện vốn là then chốt"
+    }
+   ],
+   "source": "Bloomberg Businessweek VN"
+  },
+  {
+   "items": [
+    {
+     "ref": "vnbusiness:c6248f5ba4",
+     "title": "Doanh nghiệp Việt trước phép thử 2027: 'Gia cố nội lực' để vượt sóng"
+    },
+    {
+     "ref": "vnbusiness:d05f207fe3",
+     "title": "Sau năm 2026 ảm đạm, chứng khoán 2027 chờ dòng tiền trở lại"
+    },
+    {
+     "ref": "vnbusiness:cb45279942",
+     "title": "Bài toán vốn năm 2027: Ngân hàng lo nguồn huy động, doanh nghiệp xoay dòng tiền"
+    }
+   ],
+   "source": "VnBusiness"
+  },
+  {
+   "items": [
+    {
+     "ref": "ti-n-phong:d4418c4fdc",
+     "title": "Niềm tin của nhà đầu tư là yếu tố đầu tiên quyết định về dự án"
+    },
+    {
+     "ref": "ti-n-phong:ae32270b89",
+     "title": "Chứng khoán Việt Nam ưu tiên gì để hút vốn ngoại?"
+    },
+    {
+     "ref": "ti-n-phong:dd33c4bd69",
+     "title": "Một ngân hàng tăng lãi suất cho vay mua nhà ở xã hội"
+    },
+    {
+     "ref": "ti-n-phong:04c131516d",
+     "title": "Việt Nam có 6 tỷ phú USD, tài sản biến động ra sao?"
+    },
+    {
+     "ref": "ti-n-phong:29953fa968",
+     "title": "Có tiền nên gửi tiết kiệm hay mua vàng, nhà đất, chứng khoán?"
+    }
+   ],
+   "source": "Tiền Phong"
+  },
+  {
+   "items": [
+    {
+     "ref": "bnews:157044d418",
+     "title": "VFS dự báo kịch bản VN-Index trong tháng 1/2027 - Bnews.vn"
+    }
+   ],
+   "source": "BNEWS"
+  },
+  {
+   "items": [
+    {
+     "ref": "hose:c260f455c2",
+     "title": "VHM: Bổ sung Báo cáo tình hình quản trị công ty"
+    },
+    {
+     "ref": "hose:706c99fbc3",
+     "title": "PVT: Thông báo thay đổi nhân sự (kèm Quyết định HĐQT)"
+    },
+    {
+     "ref": "hose:b7d50f749a",
+     "title": "PIT: Nghị quyết HĐQT về việc phê duyệt thực hiện giao dịch với các đối tượng có liên quan năm 2027"
+    },
+    {
+     "ref": "hose:9632ece3d1",
+     "title": "MSB: Thông báo ngày ĐKCC lấy ý kiến cổ đông bằng văn bản"
+    },
+    {
+     "ref": "hose:c626fd8633",
+     "title": "LBE: Nghị quyết HĐQT về việc miễn nhiệm Giám đốc Tài chính, thông báo thay đổi nhân sự và đơn xin miễn nhiệm"
+    },
+    {
+     "ref": "hose:37f26b93f4",
+     "title": "CKG: Báo cáo kết quả giao dịch cổ phiếu của Người nội bộ Trần Thọ Thắng"
+    }
+   ],
+   "source": "HOSE"
+  }
+ ],
+ "world": [
+  {
+   "ref": "bloomberg:aaa999f5e4",
+   "title": "Mỹ không kích và phóng tên lửa vào Iran, Tổng thống Trump xác nhận",
+   "translated": true,
+   "original_title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+  },
+  {
+   "ref": "tg-marketfeed:1103556",
+   "title": "Quân đội Israel: Phát hiện tên lửa phóng từ Iran nhắm vào lãnh thổ Israel",
+   "translated": true,
+   "original_title": "ISRAELI MILITARY: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARD THE TERRITORY OF THE STATE OF ISRAEL ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103544",
+   "title": "Israel tìm cách ám sát lãnh tụ tối cao Iran Mojtaba Khamenei - phóng viên Axios dẫn nguồn tin",
+   "translated": true,
+   "original_title": "ISRAEL TRIES TO ASSASSINATE IRAN SUPREME LEADER MOJTABA KHAMENEI -AXIOS REPORTER ON X, CITING SOURCES ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103533",
+   "title": "Nóng: Đài truyền hình nhà nước Iran đưa tin khu dân cư ở Mashhad bị nhắm mục tiêu, ba tòa nhà bốc cháy, nghi là vụ ám sát của Israel nhằm vào một quan chức an ninh cấp cao Iran",
+   "translated": true,
+   "original_title": "BREAKING: IRANIAN STATE TV REPORTER: RESIDENTIAL AREA IN MASHHAD TARGETED, THREE BUILDINGS ON FIRE STRIKE WAS AN ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER - AXIOS REPORTER ON X, CITING SOURCES ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103545",
+   "title": "Iran đóng cửa không phận - Hãng thông tấn nhà nước Iraq",
+   "translated": true,
+   "original_title": "IRAN SHUTS DOWN AIRSPACE - IRAQI STATE NEWS AGENCY ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103542",
+   "title": "Không phận Israel đã đóng cửa, Bộ trưởng Giao thông nước này cho biết",
+   "translated": true,
+   "original_title": "ISRAEL'S AIRSPACE IS SHUT, TRANSPORT MINISTER SAYS ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103528",
+   "title": "Anh họp khẩn về tình hình Iran, rút nhân viên ngoại giao vì lo ngại an ninh",
+   "translated": true,
+   "original_title": "UK HOLDS UNSCHEDULED MEETING ON IRAN AMID DIPLOMATIC WITHDRAWAL BRITISH PM ANDY BURNHAM HELD AN UNSCHEDULED MEETING WITH SENIOR MINISTERS AND OFFICIALS TO DISCUSS DEVELOPMENTS IN IRAN AFTER THE UK TEMPORARILY WITHDREW DIPLOMATIC STAFF OVER SECURITY CONCERNS, BLOOMBERG REPORTS, CITING PEOPLE FAMILIAR WITH THE MATTER. REUTERS COULD NOT INDEPENDENTLY VERIFY THE REPORT. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103527",
+   "title": "Mỹ chuẩn bị khả năng mở đợt không kích thứ hai nhằm vào Cuba",
+   "translated": true,
+   "original_title": "US PREPARES FOR POSSIBLE SECOND ROUND OF STRIKES IN CUBA THE PENTAGON IS REPORTEDLY PREPARING MILITARY ASSETS FOR POTENTIAL ADDITIONAL STRIKES AGAINST CUBA, SHOULD PRESIDENT TRUMP AUTHORIZE THEM, ACCORDING TO THE WSJ, CITING US OFFICIALS. WASHINGTON HAS ALSO RENEWED SWEEPING DEMANDS TO CUBA’S LEADERSHIP. REUTERS COULD NOT INDEPENDENTLY VERIFY THE REPORT. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103506",
+   "title": "Ông Trump không loại trừ khả năng đưa bộ binh vào Cuba",
+   "translated": true,
+   "original_title": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA TRUMP SAID “ALL OPTIONS ARE OPEN” WHEN ASKED ABOUT DEPLOYING US GROUND TROOPS TO CUBA, FOLLOWING RECENT US MILITARY STRIKES TARGETING THE ISLAND'S ALLEGED DRONE AND MISSILE CAPABILITIES. TRUMP REITERATED HIS GOAL OF ENDING CUBA’S COMMUNIST REGIME BUT PROVIDED NO TIMELINE FOR FURTHER MILITARY ACTION. MEANWHILE, CUBAN PRESIDENT DÍAZ-CANEL EXPRE",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103509",
+   "title": "Tình báo Mỹ công bố chi tiết chương trình drone của các nước đối địch: Cuba và Nicaragua phát triển thiết bị bay không người lái, phụ thuộc nhiều vào Trung Quốc và có thể cả Nga",
+   "translated": true,
+   "original_title": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A DECLASSIFIED US INTELLIGENCE ASSESSMENT PROVIDED TO REUTERS SAYS: 🔸 CUBA AND NICARAGUA ARE DEVELOPING UNMANNED SYSTEMS, RELYING HEAVILY ON CHINA AND POSSIBLY RUSSIA FOR COMPONENTS AND TRAINING. 🔸 CUBA HAS LIKELY BEEN TESTING UNMANNED SURFACE AND UNDERWATER VESSELS FOR OVER A YEAR. 🔸 NORTH KOREA HAS ORDERED DRONE MODERNIZATION, LIKELY IN RESPONSE ",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103505",
+   "title": "Iran phủ nhận cáo buộc gửi vũ khí cho Cuba, gọi đây là 'lời nói dối hoàn toàn'",
+   "translated": true,
+   "original_title": "IRAN DENIES SENDING WEAPONS TO CUBA FOLLOWING U.S. CLAIM: \"ABSOLUTELY A LIE.\" ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103524",
+   "title": "Bitcoin rơi xuống dưới 48.000 USD sau tin ông Trump chuẩn bị phát động đợt không kích lớn mới nhằm vào Iran",
+   "translated": true,
+   "original_title": "JUST IN: 🇺🇸 🇮🇷 BITCOIN FALLS UNDER $48,000 FOLLOWING REPORTS THAT PRESIDENT TRUMP IS EXPECTED TO LAUNCH A NEW WAVE OF MAJOR STRIKES ON IRAN. OVER $100,000,000 WORTH OF LONGS LIQUIDATED FROM THE CRYPTO MARKET IN THE PAST 15 MINUTES. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103521",
+   "title": "Nhìn lại 2026: Mỹ và Israel phát động chiến tranh với Iran, Iran đóng cửa eo biển Hormuz gây gián đoạn nguồn cung dầu lớn nhất lịch sử",
+   "translated": true,
+   "original_title": "2026 RECAP: • 🇺🇸 🇮🇷 US AND ISRAEL LAUNCH WAR ON IRAN, KILLING SUPREME LEADER KHAMENEI. • 🇮🇷 IRAN CLOSES THE STRAIT OF HORMUZ, TRIGGERING THE LARGEST OIL SUPPLY DISRUPTION IN HISTORY. • NVIDIA $NVDA CEO JENSEN HUANG RESIGNS OVER AFFAIR WITH SUSPECTED CHINESE SPY, REINSTATED 11 DAYS LATER. • ELON MUSK BECOMES THE WORLD'S FIRST TRILLIONAIRE AS SPACEX $SPCX GOES PUBLIC AT $2 TRILLION. • ANTHROPIC $ANT",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103517",
+   "title": "Chủ tịch Hạ viện Mỹ sắp nhậm chức kêu gọi tạm dừng phát triển các mô hình AI tiên tiến",
+   "translated": true,
+   "original_title": "$NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT INCOMING HOUSE SPEAKER HAKEEM JEFFRIES HAS CALLED ON AI COMPANIES TO PAUSE THE DEVELOPMENT OF ADVANCED AI MODELS UNTIL SUFFICIENT SAFETY MEASURES ARE ESTABLISHED, THE FINANCIAL TIMES REPORTS. DEMOCRATS ARE SET TO TAKE CONTROL OF BOTH CHAMBERS OF CONGRESS ON SUNDAY, FOLLOWING THE RELEASE OF THEIR 10-POINT AI REGULATORY P",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103515",
+   "title": "Trung Quốc giảm tỷ trọng USD trong rổ tiền tệ nhân dân tệ, đồng euro vượt USD trở thành đồng tiền lớn nhất trong rổ CFETS từ 1/1/2027",
+   "translated": true,
+   "original_title": "🇨🇳 CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET THE EURO OVERTAKES THE U.S. DOLLAR AS THE LARGEST CURRENCY IN CHINA'S CFETS YUAN BASKET, EFFECTIVE JANUARY 1, 2027. CURRENCY WEIGHTING CHANGES 🔸 EURO: 18.375% (17.862% PRIOR) 🔸 U.S. DOLLAR: 15.946% (18.307% PRIOR) OTHER ADJUSTMENTS 🔸 INCREASED WEIGHTING FOR THE JAPANESE YEN, SOUTH KOREAN WON AND HONG KONG DOLLAR. 🔸 CHANGES ARE PART OF A R",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103507",
+   "title": "Sony, Hitachi và các hãng khác hợp lực hỗ trợ kỹ sư thiết kế chip Nhật Bản",
+   "translated": true,
+   "original_title": "SONY, HITACHI, AND OTHERS TEAM UP TO SUPPORT JAPANESE CHIP DESIGN ENGINEERS. ...",
+   "link": null
+  },
+  {
+   "ref": "tg-marketfeed:1103499",
+   "title": "Các biện pháp hạn chế xuất khẩu chip mới của Mỹ với Trung Quốc sắp có hiệu lực thành luật",
+   "translated": true,
+   "original_title": "$NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW SWEEPING US RESTRICTIONS ON ADVANCED CHIP AND CHIPMAKING EQUIPMENT EXPORTS TO CHINA ARE EXPECTED TO BECOME LAW FRIDAY WITHOUT TRUMP'S SIGNATURE, REUTERS REPORTS. THE LEGISLATION COULD HURT SEMICONDUCTOR SALES AND SLOW CHINA'S AI DEVELOPMENT. BEIJING HAS WARNED OF COUNTERMEASURES AND IS REPORTEDLY CONSIDERING AN OUTRIGHT BAN ON R",
+   "link": null
+  },
+  {
+   "ref": "bloomberg:1958eb83bb",
+   "title": "Thuế quan linh kiện ô tô của ông Trump tạo bài toán hàng tỷ USD cho Thủ tướng Canada Carney",
+   "translated": true,
+   "original_title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney"
+  },
+  {
+   "ref": "bloomberg:18bd54b627",
+   "title": "Các quỹ phòng hộ đa chiến lược của D.E. Shaw lãi tới 35,5% trong năm 2026",
+   "translated": true,
+   "original_title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
+  },
+  {
+   "ref": "tg-vnwallstreet:421720",
+   "title": "Ông Trump nói Nga thả 1.000 tù nhân, trao đổi thêm 1.404 người trước Năm mới",
+   "translated": false,
+   "original_title": "🔴 Ông Trump nói Nga thả 1.000 tù nhân, trao đổi thêm 1.404 người trước Năm mới Ông Donald J. Trump cho biết vừa nói chuyện với Tổng thống Vladimir Putin về cuộc chiến Nga – Ukraine. Theo ông Trump, Nga đã thả 1.000 tù nhân và sẽ trao đổi thêm 1.404 tù binh, mỗi bên 702 người. Ông nói việc này sẽ được thực hiện trước Năm mới, diễn ra vào ngày mai, để những người đã chịu nhiều đau khổ có thể về nhà ",
+   "link": null
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:a4de7e5700",
+   "title": "Bùng nổ chip AI 2027: Doanh thu tăng 44% nhưng rủi ro siết chặt bủa vây",
+   "translated": false,
+   "original_title": "Bùng nổ chip AI 2027: Doanh thu tăng 44% nhưng rủi ro siết chặt bủa vây",
+   "link": "https://bbw.vn/bung-no-chip-ai-2027-doanh-thu-tang-44-nhung-rui-ro-siet-chat-bua-vay-62671.html"
+  },
+  {
+   "ref": "bloomberg-businessweek-vn:b64ca982d5",
+   "title": "Yardeni dự báo chứng khoán Mỹ sẽ tiếp tục tăng trong năm 2027",
+   "translated": false,
+   "original_title": "Yardeni dự báo chứng khoán Mỹ sẽ tiếp tục tăng trong năm 2027",
+   "link": "https://bbw.vn/yardeni-du-bao-chung-khoan-my-se-tiep-tuc-tang-trong-nam-2027-62670.html"
+  }
+ ],
+ "content_sha": "10c0bfabc5a0081b25d524f2bc0b28dcb17f053c7f1492c9fa93332f688d8bb9"
+}
